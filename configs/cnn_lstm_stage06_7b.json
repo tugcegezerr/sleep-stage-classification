@@ -1,0 +1,18 @@
+{
+  "parent_sha256": "e12e72e970c89ce9967e631b00be5a9701ccb51473c501c71b7f019c32255967",
+  "candidate": "experiments/cnn_lstm_stage06_7a/candidate.json",
+  "candidate_sha256": "502d778bc8b1f1c9b62606343030fa3f6436ef079574ff86c2664e1af015ee44",
+  "arms": [
+    "ce",
+    "focal"
+  ],
+  "gamma": 2,
+  "alpha": 1,
+  "formula": "mean(-alpha * (1-p_t)^gamma * log(p_t))",
+  "class_weight": false,
+  "weighted_sampling": false,
+  "scheduler": false,
+  "validation_loss": "ce",
+  "extra_epochs": 5,
+  "patience": 3
+}

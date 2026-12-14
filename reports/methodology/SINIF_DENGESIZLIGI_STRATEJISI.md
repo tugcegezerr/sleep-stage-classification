@@ -1,0 +1,10 @@
+# Sınıf dengesizliği stratejisi
+
+Tam beş sınıfta W %68,03 ve N1 %2,63. ±30 dakika eğitim senaryosu W sayısını 72.391’den 8.284’e, en büyük/en küçük oranını 25,82’den 6,35’e indirir. İlk ve son uyku epoch'undan önce/sonra 60 adet 30 saniyelik konum tutulur. İç uyanıklık korunur. M/? hedef dışı kalır. Uyku başlangıcı/sonu bulunmayan gece tam kapsamda kalır ve raporlanır. Kırpma uzman etiketleriyle yalnızca eğitim katında uygulanır. Ortak birincil test ve doğrulama tam geçerli zaman çizgisini korur. Etiket kırpılan test karşılaştırması ayrı ikincil literatür senaryosudur. [MNE](https://mne.tools/stable/auto_tutorials/clinical/60_sleep.html) · [U-Time](https://arxiv.org/abs/1910.11162)
+
+- **D01** tam eğitim, ağırlıksız. **D02** kırpılmış eğitim, ağırlıksız. **D03** tam eğitim, class weight. **D04** kırpılmış eğitim, class weight. D04 isteğe bağlı etkileşim kontrolü, D02’ye göre yalnızca ağırlık değişir.
+- **Class Weight** örnek kaybını yeniden ölçekler ve zamansal bağlamı korur. Başlangıç adayı w_c=N/(5·n_c), her katın uygulanmış eğitim kapsamından. Aşırı N1 yanlış pozitifleri, Wake kaybı ve olasılık kalibrasyonu izlenir. Sıfır destekli eğitim katı geçersiz.
+- **Random Oversampling** azınlığı tekrar gösterir, aynı kişiye aşırı uyum ve hesap artışı yaratabilir. **Undersampling** yükü azaltır, Wake geçişleri ve çeşitliliği kaybedebilir. Sıra modelinde epoch atlama, yapay komşuluk yaratabilir.
+- **SMOTE** özellik uzayında komşular arasında interpolasyon yapar. Ham EEG’de faz, morfoloji ve sıra bağlamı karışabilir, yapay sinyal fizyolojik olarak anlamlı olmayabilir. Ham EEG ve zorunlu kapsam dışı. **Focal loss** kolay örneklerin ağırlığını azaltır fakat hatalı/zor etiketleri fazla vurgulayabilir ve ek hiperparametre gerektirir. [SMOTE](https://doi.org/10.1613/jair.953) · [Focal Loss](https://openaccess.thecvf.com/content_ICCV_2017/html/Lin_Focal_Loss_for_ICCV_2017_paper.html)
+- Sınıf ağırlıkları ve tüm örnekleme yaklaşımları yalnızca eğitim katına ait. Ölçümde doğal destek korunur. D01–D03 onay adayı, D04 yalnızca yeterli zaman ve etkileşim gerekçesi ile.
+

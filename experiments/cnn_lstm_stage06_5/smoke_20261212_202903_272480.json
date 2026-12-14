@@ -1,0 +1,179 @@
+{
+  "summary": {
+    "seconds": 25.894260799999756,
+    "peak_bytes": 909787136,
+    "signal_bytes": 9994176000,
+    "normalization_seconds": 11.609484199998406,
+    "epoch_seconds": {
+      "single": 205.6084539655944,
+      "dual": 216.1496151477352
+    },
+    "six_run_minutes": {
+      "3": 65.123010184362,
+      "5": 107.29881709569494
+    }
+  },
+  "protocol": {
+    "selection": "experiments/cnn_lstm_stage06_4/selection.json",
+    "selection_sha256": "49c35c2cee31cc5167d048336e0033a022103b583e21644d1b62910edbc3a6f4",
+    "split_sha256": "b074bdc25c7a33d9f24d76df0f1dd3f78ba4fa8decb922f9cb47ceb9ebb56ac0",
+    "seeds": [
+      20261210,
+      20261211,
+      20261212
+    ],
+    "arms": {
+      "single": [
+        "EEG Fpz-Cz"
+      ],
+      "dual": [
+        "EEG Fpz-Cz",
+        "EEG Pz-Oz"
+      ]
+    },
+    "scenario": "wake30",
+    "sequence_length": 5,
+    "hidden_size": 32,
+    "dropout": 0.15,
+    "cpu_threads": 4,
+    "batch_size": 32,
+    "validation_batch": 48,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "extra_epochs": 5,
+    "patience": 3,
+    "save_interval": 250,
+    "smoke": {
+      "atol": 1e-05,
+      "rtol": 1e-05,
+      "timed_batches": 32,
+      "validation_examples": 1200
+    }
+  },
+  "normalization": {
+    "mean": [
+      0.03668597628212307,
+      0.08934701116765957
+    ],
+    "std": [
+      21.343535628889203,
+      11.399316464735913
+    ],
+    "samples_per_channel": 399927000,
+    "row_sha256": "d4123a1678b6da7536b6d8454089cb73f78d4e49c4613e87d99025d52f2080ec"
+  },
+  "results": [
+    {
+      "seed": 20261210,
+      "source": {
+        "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261210/best.pt",
+        "epoch": 5,
+        "sha256": "4ae2c7fb9491bd0bd5bdc37ef0d4562a1ddb6da8461e9c3dec0c49ecd56dbb2a"
+      },
+      "initial": {
+        "examples": 192,
+        "max_abs": 0.0,
+        "same_argmax": true
+      },
+      "order_sha256": [
+        "da30198d65ba309c349613c2933aedcf987fee659156154c5456a7c0d1de8e68",
+        "6b36baab751843ae52090c09e74e3320171554a7dd2c8f0adcf42426db250a4a",
+        "bd268fadcab14d7a06e7f92cf838e523c4613b15be0358e0418ac9cfd0742223",
+        "140163c4dcfeba4fcb433db8d4e126e41557707e4243d8173f1039a34c9d4485",
+        "7da1d52c229c1680aadee343571cbb491d65dfe9f8d6cdb69c3cb7ecc6877f56"
+      ],
+      "single": {
+        "parameters": 15605,
+        "first_loss": 0.6181949377059937,
+        "step_seconds": 0.054119512500051314,
+        "validation_seconds_est": 11.479428911325721,
+        "epoch_seconds_est": 236.9413179865395
+      },
+      "dual": {
+        "parameters": 15977,
+        "first_loss": 0.6181949377059937,
+        "pz_nonzero": 372,
+        "pz_max_update": 0.0009999998146668077,
+        "pz_gradient_norm": 0.43426790833473206,
+        "step_seconds": 0.04970593125005962,
+        "validation_seconds_est": 16.28172664501235,
+        "epoch_seconds_est": 223.35663623276074
+      }
+    },
+    {
+      "seed": 20261211,
+      "source": {
+        "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261211/best.pt",
+        "epoch": 8,
+        "sha256": "0315df835d4b0f3c82af94a8bd0dc74c7343009608fba7d12e9cafb8b557f392"
+      },
+      "initial": {
+        "examples": 192,
+        "max_abs": 0.0,
+        "same_argmax": true
+      },
+      "order_sha256": [
+        "ad6a50a5cb050e63d99b2592b25d97cab32b1b3a3353884eae26872dfbc8d9ea",
+        "d44b65772d96cff1ad1ce6e0ed75f5863c69298ab89b15d5d81e9202f2c71ef5",
+        "f06f42a5b5c0d8cd07676ad8a460c7e3f67ecc07aa3afd2ed4bfce32f6a1c236",
+        "98acb78ae4339bfc2cebc824fc58aa044fbf853ad5da716c22acff78418ca5a8",
+        "b9894d2b921e56b5508e14551f19737027188b7bed937f98f16630e750dc0760"
+      ],
+      "dual": {
+        "parameters": 15977,
+        "first_loss": 0.44833436608314514,
+        "pz_nonzero": 372,
+        "pz_max_update": 0.0009999999310821295,
+        "pz_gradient_norm": 0.49884486198425293,
+        "step_seconds": 0.054294993750090725,
+        "validation_seconds_est": 8.12964210099566,
+        "epoch_seconds_est": 234.32258606387362
+      },
+      "single": {
+        "parameters": 15605,
+        "first_loss": 0.44833436608314514,
+        "step_seconds": 0.03674654687495149,
+        "validation_seconds_est": 6.0401356795037096,
+        "epoch_seconds_est": 159.12624996055163
+      }
+    },
+    {
+      "seed": 20261212,
+      "source": {
+        "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261212/best.pt",
+        "epoch": 5,
+        "sha256": "e9d11d906443edbee37b5e903d91edbbfe9035dfccbe560555a6c1b71ad2316f"
+      },
+      "initial": {
+        "examples": 192,
+        "max_abs": 0.0,
+        "same_argmax": true
+      },
+      "order_sha256": [
+        "73de4f135fcab0b552763058e01dc37d79d92ce9f263faf9370860d7130b2fa1",
+        "49e4a96191af2a2edd6c08bfea0283d986e726004228ad969897a128bc68883e",
+        "20537e609686ed03e2563c3831cc3cbdde6099c2d729e8d9df8e812e8f612574",
+        "514189adc469d09e23afa7ea54d3743e4988496df3c79812998cbaa83f356900",
+        "88065ef32f6fa4535e8e0f0195ad53ea8f5d60074a29007496e66221c06bf50a"
+      ],
+      "single": {
+        "parameters": 15605,
+        "first_loss": 0.3021620810031891,
+        "step_seconds": 0.05154096874991865,
+        "validation_seconds_est": 6.038118137531001,
+        "epoch_seconds_est": 220.7577939496921
+      },
+      "dual": {
+        "parameters": 15977,
+        "first_loss": 0.3021620810031891,
+        "pz_nonzero": 372,
+        "pz_max_update": 0.0009999996982514858,
+        "pz_gradient_norm": 0.1995324343442917,
+        "step_seconds": 0.043917350000015176,
+        "validation_seconds_est": 7.809943046508051,
+        "epoch_seconds_est": 190.76962314657126
+      }
+    }
+  ]
+}

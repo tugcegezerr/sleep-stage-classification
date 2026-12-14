@@ -1,0 +1,262 @@
+{
+  "cv": {
+    "macro_f1": [
+      0.7679647967119655,
+      0.008023232599137887
+    ],
+    "accuracy": [
+      0.9120223724711851,
+      0.005200756453614185
+    ],
+    "kappa": [
+      0.8211120897069422,
+      0.009226437800232119
+    ],
+    "W_f1": [
+      0.9791174658483264,
+      0.003409381038697783
+    ],
+    "N1_f1": [
+      0.4428732691532654,
+      0.03633280080105794
+    ],
+    "N2_f1": [
+      0.8453887699687069,
+      0.009605757734572744
+    ],
+    "N3_f1": [
+      0.8032247124455466,
+      0.02415894606208478
+    ],
+    "REM_f1": [
+      0.7692197661439818,
+      0.014603394847619746
+    ]
+  },
+  "baseline": {
+    "macro_f1": [
+      0.6499658092613823,
+      0.01880403153592655
+    ],
+    "accuracy": [
+      0.8542179672652012,
+      0.006482482861432546
+    ],
+    "kappa": [
+      0.7065410339577198,
+      0.011052048455655493
+    ],
+    "W_f1": [
+      0.944040163639822,
+      0.005690619276822475
+    ],
+    "N1_f1": [
+      0.24713188250058063,
+      0.041388495196864925
+    ],
+    "N2_f1": [
+      0.7967064527211724,
+      0.016400509111537395
+    ],
+    "N3_f1": [
+      0.7263279776738878,
+      0.05459672221476874
+    ],
+    "REM_f1": [
+      0.5356225697714486,
+      0.029837770669124783
+    ]
+  },
+  "paired_subjects": {
+    "n": 78,
+    "mean_diff": 0.12493302771893429,
+    "cnn_lstm_better": 76,
+    "wilcoxon_p": 2.890786765852224e-14,
+    "cv_subject_range": [
+      0.4855407124493233,
+      0.8560854480137184
+    ]
+  },
+  "shap": {
+    "mean_by_class": {
+      "W": {
+        "delta": 0.2677,
+        "theta": -0.115,
+        "alpha": 0.1707,
+        "sigma": -0.0945,
+        "beta": 0.1346,
+        "gamma": 0.2486
+      },
+      "N1": {
+        "delta": -0.0788,
+        "theta": -0.067,
+        "alpha": 0.0316,
+        "sigma": -0.0614,
+        "beta": 0.1112,
+        "gamma": 0.0336
+      },
+      "N2": {
+        "delta": 0.5657,
+        "theta": -0.0176,
+        "alpha": -0.1305,
+        "sigma": 0.3397,
+        "beta": -0.0914,
+        "gamma": -0.0373
+      },
+      "N3": {
+        "delta": 0.773,
+        "theta": -0.0157,
+        "alpha": -0.0013,
+        "sigma": -0.0068,
+        "beta": -0.0221,
+        "gamma": -0.0068
+      },
+      "REM": {
+        "delta": 0.1534,
+        "theta": 0.493,
+        "alpha": -0.0636,
+        "sigma": -0.0365,
+        "beta": 0.036,
+        "gamma": -0.0258
+      }
+    },
+    "summary": {
+      "method": "exact Shapley values over 6 frequency bands (64 coalitions), removal = zeroing FFT bins in all 5 context epochs; output = softmax probability",
+      "bands_hz": {
+        "delta": [
+          0.5,
+          4
+        ],
+        "theta": [
+          4,
+          8
+        ],
+        "alpha": [
+          8,
+          12
+        ],
+        "sigma": [
+          12,
+          15
+        ],
+        "beta": [
+          15,
+          30
+        ],
+        "gamma": [
+          30,
+          50.1
+        ]
+      },
+      "folds_explained": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "epochs_explained": 800,
+      "per_class_per_fold": 40,
+      "accuracy_on_explained": 0.75625,
+      "top_band_by_class": {
+        "W": "delta",
+        "N1": "beta",
+        "N2": "delta",
+        "N3": "delta",
+        "REM": "theta"
+      }
+    }
+  },
+  "sweep": [
+    {
+      "arm": "ref",
+      "learning_rate": 0.001,
+      "hidden_size": 32,
+      "dropout": 0.15,
+      "parameters": 15605,
+      "best_epoch": 3,
+      "best_val_macro_f1": 0.7637,
+      "final_train_loss": 0.4157,
+      "final_val_loss": 0.2434,
+      "gap_val_minus_train_loss": -0.1722,
+      "minutes": 33.5665
+    },
+    {
+      "arm": "lr3e-4",
+      "learning_rate": 0.0003,
+      "hidden_size": 32,
+      "dropout": 0.15,
+      "parameters": 15605,
+      "best_epoch": 3,
+      "best_val_macro_f1": 0.7367,
+      "final_train_loss": 0.4369,
+      "final_val_loss": 0.2891,
+      "gap_val_minus_train_loss": -0.1478,
+      "minutes": 33.5386
+    },
+    {
+      "arm": "lr3e-3",
+      "learning_rate": 0.003,
+      "hidden_size": 32,
+      "dropout": 0.15,
+      "parameters": 15605,
+      "best_epoch": 1,
+      "best_val_macro_f1": 0.7627,
+      "final_train_loss": 0.4145,
+      "final_val_loss": 0.2599,
+      "gap_val_minus_train_loss": -0.1546,
+      "minutes": 33.5311
+    },
+    {
+      "arm": "h16",
+      "learning_rate": 0.001,
+      "hidden_size": 16,
+      "dropout": 0.15,
+      "parameters": 9253,
+      "best_epoch": 3,
+      "best_val_macro_f1": 0.7592,
+      "final_train_loss": 0.4351,
+      "final_val_loss": 0.2616,
+      "gap_val_minus_train_loss": -0.1735,
+      "minutes": 33.2547
+    },
+    {
+      "arm": "h64",
+      "learning_rate": 0.001,
+      "hidden_size": 64,
+      "dropout": 0.15,
+      "parameters": 34453,
+      "best_epoch": 3,
+      "best_val_macro_f1": 0.7548,
+      "final_train_loss": 0.4055,
+      "final_val_loss": 0.2788,
+      "gap_val_minus_train_loss": -0.1267,
+      "minutes": 33.3732
+    },
+    {
+      "arm": "drop0",
+      "learning_rate": 0.001,
+      "hidden_size": 32,
+      "dropout": 0.0,
+      "parameters": 15605,
+      "best_epoch": 3,
+      "best_val_macro_f1": 0.7618,
+      "final_train_loss": 0.4031,
+      "final_val_loss": 0.265,
+      "gap_val_minus_train_loss": -0.138,
+      "minutes": 33.1949
+    },
+    {
+      "arm": "drop0.3",
+      "learning_rate": 0.001,
+      "hidden_size": 32,
+      "dropout": 0.3,
+      "parameters": 15605,
+      "best_epoch": 1,
+      "best_val_macro_f1": 0.754,
+      "final_train_loss": 0.4294,
+      "final_val_loss": 0.2695,
+      "gap_val_minus_train_loss": -0.1599,
+      "minutes": 12.0252
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[theme]
+# Projector-friendly light theme: white surfaces, bright accents, black text.
+base = "light"
+primaryColor = "#FF8C42"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FFF4E8"
+textColor = "#000000"
+font = "sans serif"
+
+[server]
+maxUploadSize = 400
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false

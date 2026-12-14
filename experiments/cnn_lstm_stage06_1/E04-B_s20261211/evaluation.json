@@ -1,0 +1,315 @@
+{
+  "encoder_mode": "frozen",
+  "cache_shared": true,
+  "train_cache_seconds": 35.42417580005713,
+  "validation_cache_seconds": 16.692520800046623,
+  "cnn_sha256": "1925cdbad0f04ddfde529d4d4f7e4861818c5b6a9050f084892c36a9b42ab140",
+  "reused_pilot": false,
+  "seed": 20261211,
+  "context": 5,
+  "steps": 2000,
+  "target_order_sha256": "8d8d11b725c5703e4a6fd7ab473789098955ea5363759afabef4cdade925ef1d",
+  "fit_row_sha256": "d4123a1678b6da7536b6d8454089cb73f78d4e49c4613e87d99025d52f2080ec",
+  "validation_row_sha256": "1a3c36e8805c447040e59a38ed8e42173263319b36a5cb594f9938cea676d7bf",
+  "initial_state_sha256": "b4de2b7c9f58d1e041407e673e811e2dedc486d53c9fe4b9189c0834b841abca",
+  "examples": 64000,
+  "training_targets": 133309,
+  "seen_fraction": 0.48008761598991817,
+  "parameters": 15605,
+  "trainable_parameters": 10661,
+  "peak_sampled_rss_bytes": 3682787328,
+  "optimizer_seconds": 8.762172900140285,
+  "initial": {
+    "accuracy": 0.11992563227927845,
+    "macro_f1": 0.09698329522354437,
+    "weighted_f1": 0.08901503624532042,
+    "balanced_accuracy": 0.17887465095121136,
+    "kappa": 0.027234499058218887,
+    "classes": [
+      {
+        "label": "W",
+        "support": 44749,
+        "precision": 0.9880749574105622,
+        "recall": 0.012961183490133858,
+        "f1": 0.025586730192341627
+      },
+      {
+        "label": "N1",
+        "support": 3600,
+        "precision": 0.015102481121898598,
+        "recall": 0.0038888888888888888,
+        "f1": 0.006185111552904793
+      },
+      {
+        "label": "N2",
+        "support": 11054,
+        "precision": 0.31969819455672327,
+        "recall": 0.5366383209697847,
+        "f1": 0.4006889797021176
+      },
+      {
+        "label": "N3",
+        "support": 1927,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "label": "REM",
+        "support": 3752,
+        "precision": 0.028414013729367072,
+        "recall": 0.34088486140724944,
+        "f1": 0.052455654670357836
+      }
+    ],
+    "confusion": [
+      [
+        580,
+        3,
+        8743,
+        0,
+        35423
+      ],
+      [
+        0,
+        14,
+        1422,
+        0,
+        2164
+      ],
+      [
+        6,
+        789,
+        5932,
+        0,
+        4327
+      ],
+      [
+        1,
+        13,
+        93,
+        0,
+        1820
+      ],
+      [
+        0,
+        108,
+        2365,
+        0,
+        1279
+      ]
+    ],
+    "participants": [
+      {
+        "subject": "SC425",
+        "epochs": 5425,
+        "macro_f1": 0.14552968479286307
+      },
+      {
+        "subject": "SC427",
+        "epochs": 5310,
+        "macro_f1": 0.06046327655001269
+      },
+      {
+        "subject": "SC430",
+        "epochs": 5452,
+        "macro_f1": 0.09806239891918578
+      },
+      {
+        "subject": "SC441",
+        "epochs": 5493,
+        "macro_f1": 0.08376858877253704
+      },
+      {
+        "subject": "SC448",
+        "epochs": 5760,
+        "macro_f1": 0.11217170222967762
+      },
+      {
+        "subject": "SC450",
+        "epochs": 5520,
+        "macro_f1": 0.1178106512101011
+      },
+      {
+        "subject": "SC454",
+        "epochs": 5419,
+        "macro_f1": 0.12433798524749815
+      },
+      {
+        "subject": "SC460",
+        "epochs": 5530,
+        "macro_f1": 0.041846216053290614
+      },
+      {
+        "subject": "SC464",
+        "epochs": 5470,
+        "macro_f1": 0.1021939345043313
+      },
+      {
+        "subject": "SC470",
+        "epochs": 5303,
+        "macro_f1": 0.0818090068554918
+      },
+      {
+        "subject": "SC480",
+        "epochs": 5584,
+        "macro_f1": 0.0977035856943446
+      },
+      {
+        "subject": "SC481",
+        "epochs": 4816,
+        "macro_f1": 0.0899158731024161
+      }
+    ],
+    "loss": 1.5979373892379127,
+    "seconds": 1.3970269998535514
+  },
+  "final": {
+    "accuracy": 0.9006791432346886,
+    "macro_f1": 0.7478169334344575,
+    "weighted_f1": 0.9008046524043172,
+    "balanced_accuracy": 0.748393272909491,
+    "kappa": 0.7974736998622755,
+    "classes": [
+      {
+        "label": "W",
+        "support": 44749,
+        "precision": 0.9722995390678929,
+        "recall": 0.9757759949943016,
+        "f1": 0.9740346650605635
+      },
+      {
+        "label": "N1",
+        "support": 3600,
+        "precision": 0.45352344392651495,
+        "recall": 0.45944444444444443,
+        "f1": 0.45646474403201326
+      },
+      {
+        "label": "N2",
+        "support": 11054,
+        "precision": 0.8507831039392502,
+        "recall": 0.8108377058078524,
+        "f1": 0.8303302607809533
+      },
+      {
+        "label": "N3",
+        "support": 1927,
+        "precision": 0.7594366197183099,
+        "recall": 0.6995329527763363,
+        "f1": 0.7282549972987574
+      },
+      {
+        "label": "REM",
+        "support": 3752,
+        "precision": 0.7087286527514232,
+        "recall": 0.7963752665245203,
+        "f1": 0.75
+      }
+    ],
+    "confusion": [
+      [
+        43665,
+        829,
+        104,
+        4,
+        147
+      ],
+      [
+        766,
+        1654,
+        767,
+        11,
+        402
+      ],
+      [
+        253,
+        774,
+        8963,
+        408,
+        656
+      ],
+      [
+        84,
+        2,
+        470,
+        1348,
+        23
+      ],
+      [
+        141,
+        388,
+        231,
+        4,
+        2988
+      ]
+    ],
+    "participants": [
+      {
+        "subject": "SC425",
+        "epochs": 5425,
+        "macro_f1": 0.7683419578117888
+      },
+      {
+        "subject": "SC427",
+        "epochs": 5310,
+        "macro_f1": 0.7580558914386378
+      },
+      {
+        "subject": "SC430",
+        "epochs": 5452,
+        "macro_f1": 0.676949176676589
+      },
+      {
+        "subject": "SC441",
+        "epochs": 5493,
+        "macro_f1": 0.7622528195737562
+      },
+      {
+        "subject": "SC448",
+        "epochs": 5760,
+        "macro_f1": 0.6775222878173357
+      },
+      {
+        "subject": "SC450",
+        "epochs": 5520,
+        "macro_f1": 0.6247891539119834
+      },
+      {
+        "subject": "SC454",
+        "epochs": 5419,
+        "macro_f1": 0.6970562328122575
+      },
+      {
+        "subject": "SC460",
+        "epochs": 5530,
+        "macro_f1": 0.6851110066617201
+      },
+      {
+        "subject": "SC464",
+        "epochs": 5470,
+        "macro_f1": 0.6751971244754147
+      },
+      {
+        "subject": "SC470",
+        "epochs": 5303,
+        "macro_f1": 0.5255395785242609
+      },
+      {
+        "subject": "SC480",
+        "epochs": 5584,
+        "macro_f1": 0.6917892835377264
+      },
+      {
+        "subject": "SC481",
+        "epochs": 4816,
+        "macro_f1": 0.7942933604373652
+      }
+    ],
+    "loss": 0.2687836968326557,
+    "seconds": 0.8342390998732299
+  },
+  "checkpoint": "models/stage06_1_E04-B_s20261211.pt",
+  "checkpoint_sha256": "8538149be8afad07d44b1f5816a69c90ee9a62c9fa5deb48420d9efac145331a",
+  "checkpoint_reload_verified": true
+}

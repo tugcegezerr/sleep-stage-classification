@@ -1,0 +1,162 @@
+{
+  "arm": "weighted",
+  "weights": [
+    0.5939759612083435,
+    1.8528006076812744,
+    0.5647250413894653,
+    2.9196014404296875,
+    1.507338285446167
+  ],
+  "seed": 20261210,
+  "length": 5,
+  "source": {
+    "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261210/best.pt",
+    "sha256": "418ca942a51dcf48064e6b2bf07ff67e3c6140df54689c031f062319fcff82cb",
+    "source_epoch": 5,
+    "extra_epoch": 0,
+    "epoch": 5,
+    "macro_f1": 0.7708590388093157
+  },
+  "protocol": {
+    "candidate": "experiments/cnn_lstm_stage06_5/candidate.json",
+    "candidate_sha256": "c156b26914348bce9d6e095da79f33b866071a75f09173fd850cd34318c43542",
+    "parent": "configs/cnn_lstm_stage06_5.json",
+    "parent_sha256": "6688f60e5aef069bd47dabfe369971da07fdd5315144929fecaeb889efbd76b6",
+    "contexts": [
+      5,
+      10
+    ],
+    "channel": "EEG Fpz-Cz",
+    "seeds": [
+      20261210,
+      20261211,
+      20261212
+    ],
+    "scenario": "wake30",
+    "hidden_size": 32,
+    "dropout": 0.15,
+    "cpu_threads": 4,
+    "batch_size": 32,
+    "validation_batch": 48,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "extra_epochs": 5,
+    "patience": 3,
+    "save_interval": 250,
+    "timed_batches": 32,
+    "validation_examples": 1200,
+    "stage06_7a": {
+      "parent_sha256": "fe3501370fd35afe1480ea98849fee9ab6fb75c352d1110ee12a0fd0731235a8",
+      "candidate_sha256": "502d778bc8b1f1c9b62606343030fa3f6436ef079574ff86c2664e1af015ee44",
+      "checkpoints_sha256": "730c1c68cf6494854b1c80980646d64113f41a89d72c4dc88457895c2ae0ec78",
+      "arms": [
+        "ce",
+        "weighted"
+      ],
+      "context": 5,
+      "labels": [
+        "W",
+        "N1",
+        "N2",
+        "N3",
+        "REM"
+      ],
+      "formula": "N/(K*n_c)",
+      "extra_epochs": 5,
+      "patience": 3
+    }
+  },
+  "mini": false,
+  "epoch_limit": 5,
+  "reference_macro_f1": 0.7708590388093157,
+  "train": "d4123a1678b6da7536b6d8454089cb73f78d4e49c4613e87d99025d52f2080ec",
+  "validation": "1a3c36e8805c447040e59a38ed8e42173263319b36a5cb594f9938cea676d7bf",
+  "normalization": {
+    "fit_role": "train",
+    "subjects": [
+      "SC400",
+      "SC401",
+      "SC402",
+      "SC403",
+      "SC404",
+      "SC405",
+      "SC406",
+      "SC407",
+      "SC408",
+      "SC409",
+      "SC410",
+      "SC411",
+      "SC412",
+      "SC413",
+      "SC414",
+      "SC415",
+      "SC416",
+      "SC417",
+      "SC418",
+      "SC419",
+      "SC420",
+      "SC421",
+      "SC423",
+      "SC424",
+      "SC429",
+      "SC432",
+      "SC433",
+      "SC434",
+      "SC435",
+      "SC436",
+      "SC437",
+      "SC438",
+      "SC442",
+      "SC443",
+      "SC445",
+      "SC447",
+      "SC449",
+      "SC451",
+      "SC452",
+      "SC455",
+      "SC456",
+      "SC457",
+      "SC458",
+      "SC459",
+      "SC463",
+      "SC465",
+      "SC466",
+      "SC467",
+      "SC471",
+      "SC472",
+      "SC473",
+      "SC475",
+      "SC476",
+      "SC477"
+    ],
+    "epochs": 133309,
+    "row_sha256": "d4123a1678b6da7536b6d8454089cb73f78d4e49c4613e87d99025d52f2080ec",
+    "mean": [
+      0.03668597628212302,
+      0.08934701116765949
+    ],
+    "std": [
+      21.343535628889235,
+      11.399316464735907
+    ],
+    "class_counts": {
+      "W": 44887,
+      "N1": 14390,
+      "N2": 47212,
+      "N3": 9132,
+      "REM": 17688
+    },
+    "class_weight": {
+      "W": 0.5939759841379464,
+      "N1": 1.852800555941626,
+      "N2": 0.5647250698974837,
+      "N3": 2.9196014016644765,
+      "REM": 1.5073383084577114
+    },
+    "certified_after_quality_gate": true,
+    "reused_identical_signal_moments": true
+  },
+  "data_version": 1797088149598995400,
+  "metadata_version": 1797088295069404900
+}

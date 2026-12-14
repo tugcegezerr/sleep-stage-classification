@@ -1,0 +1,14 @@
+{
+  "base_config": "configs/cnn_lstm_stage06.json",
+  "seeds": [20261210, 20261211, 20261212],
+  "max_epochs": 10,
+  "patience": 3,
+  "save_every_steps": 250,
+  "evaluation_batch_size": 48,
+  "output": "experiments/cnn_lstm_stage06_5_rep",
+  "tag": "stage06_5_rep",
+  "control_stage": "configs/cnn_lstm_stage06_4_rep.json",
+  "control_arms": ["C10", "P10"],
+  "dual_arm": "D2",
+  "channels": ["EEG Fpz-Cz", "EEG Pz-Oz"]
+}

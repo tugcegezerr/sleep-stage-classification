@@ -1,0 +1,20 @@
+{
+  "seed": 20261210,
+  "batch_size": 32,
+  "cpu_threads": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "max_epochs": 3,
+  "patience": 3,
+  "selection": "validation_macro_f1",
+  "validation_examples": 65082,
+  "id": "E01",
+  "scenario": "full",
+  "weighted": false,
+  "train_examples": 284502,
+  "fit_row_sha256": "b83cf43f354a4b81b7a1c5a3c0270be21077fed621a4cf930e5a8f89ec0472af",
+  "validation_row_sha256": "1a3c36e8805c447040e59a38ed8e42173263319b36a5cb594f9938cea676d7bf",
+  "initial_state_sha256": "9d7bb63ec98d80bace4f2ff751268b426d2452510c1a1e90f1866158dae089fa",
+  "applied_class_weights": null,
+  "normalization": "full"
+}

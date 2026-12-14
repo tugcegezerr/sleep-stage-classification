@@ -1,0 +1,288 @@
+{
+  "subjects": 20,
+  "expected_recordings": 39,
+  "recordings": 39,
+  "files": 78,
+  "sha256_ok": 78,
+  "total_bytes": 1958854882,
+  "hours": 894.8333333333334,
+  "epochs": 107380,
+  "usable_epochs": 106414,
+  "wake_removed": 64107,
+  "wake_before": 34825,
+  "wake_after": 33961,
+  "mixed_epochs": 0,
+  "invalid_signal_epochs": 0,
+  "imbalance": {
+    "Orijinal": {
+      "smallest": "Movement time",
+      "largest": "Sleep stage W",
+      "max_min_ratio": 1186.7377049180327
+    },
+    "Beş sınıf": {
+      "smallest": "N1",
+      "largest": "W",
+      "max_min_ratio": 25.817047075606276
+    },
+    "Beş sınıf + 30 dk": {
+      "smallest": "N1",
+      "largest": "N2",
+      "max_min_ratio": 6.34771754636234
+    }
+  },
+  "constant_channels": 0,
+  "invalid_samples": 0,
+  "issues": [
+    "SC4001: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=6900.0 s.",
+    "SC4002: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=1500.0 s.",
+    "SC4011: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=2340.0 s.",
+    "SC4012: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=900.0 s.",
+    "SC4021: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=2280.0 s.",
+    "SC4022: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=3720.0 s.",
+    "SC4031: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=1800.0 s.",
+    "SC4032: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=4440.0 s.",
+    "SC4041: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=9300.0 s.",
+    "SC4042: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=2640.0 s.",
+    "SC4051: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=4740.0 s.",
+    "SC4052: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=2220.0 s.",
+    "SC4061: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=3300.0 s.",
+    "SC4062: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=1500.0 s.",
+    "SC4071: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=2100.0 s.",
+    "SC4072: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=3300.0 s.",
+    "SC4081: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=2520.0 s.",
+    "SC4082: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=7380.0 s.",
+    "SC4091: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=4440.0 s.",
+    "SC4092: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=660.0 s.",
+    "SC4101: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=4800.0 s.",
+    "SC4102: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=660.0 s.",
+    "SC4111: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=7140.0 s.",
+    "SC4112: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=3000.0 s.",
+    "SC4121: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=2820.0 s.",
+    "SC4122: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=8220.0 s.",
+    "SC4131: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=1980.0 s.",
+    "SC4141: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=3720.0 s.",
+    "SC4142: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=3180.0 s.",
+    "SC4151: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=7800.0 s.",
+    "SC4152: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=480.0 s.",
+    "SC4161: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=7620.0 s.",
+    "SC4162: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=3840.0 s.",
+    "SC4171: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=4140.0 s.",
+    "SC4172: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=4680.0 s.",
+    "SC4181: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=3720.0 s.",
+    "SC4182: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=1140.0 s.",
+    "SC4191: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=3180.0 s.",
+    "SC4192: bilinmeyen=[], hizasız anotasyon=0, boşluk=0.0 s, örtüşme=0 s, kayıt dışı=8100.0 s."
+  ],
+  "classes": [
+    {
+      "scenario": "Beş sınıf",
+      "label": "N1",
+      "meaning": "N1",
+      "epochs": 2804,
+      "hours": 23.366666666666667,
+      "percent": 2.6349916364388144,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Beş sınıf",
+      "label": "N2",
+      "meaning": "N2",
+      "epochs": 17799,
+      "hours": 148.325,
+      "percent": 16.72618264514068,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Beş sınıf",
+      "label": "N3",
+      "meaning": "N3",
+      "epochs": 5703,
+      "hours": 47.525,
+      "percent": 5.3592572405886445,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Beş sınıf",
+      "label": "REM",
+      "meaning": "REM",
+      "epochs": 7717,
+      "hours": 64.30833333333334,
+      "percent": 7.251865356062172,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Beş sınıf",
+      "label": "W",
+      "meaning": "W",
+      "epochs": 72391,
+      "hours": 603.2583333333333,
+      "percent": 68.02770312176969,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Beş sınıf + 30 dk",
+      "label": "N1",
+      "meaning": "N1",
+      "epochs": 2804,
+      "hours": 23.366666666666667,
+      "percent": 6.627744817642471,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Beş sınıf + 30 dk",
+      "label": "N2",
+      "meaning": "N2",
+      "epochs": 17799,
+      "hours": 148.325,
+      "percent": 42.07105207176117,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Beş sınıf + 30 dk",
+      "label": "N3",
+      "meaning": "N3",
+      "epochs": 5703,
+      "hours": 47.525,
+      "percent": 13.480038764270688,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Beş sınıf + 30 dk",
+      "label": "REM",
+      "meaning": "REM",
+      "epochs": 7717,
+      "hours": 64.30833333333334,
+      "percent": 18.240480298768524,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Beş sınıf + 30 dk",
+      "label": "W",
+      "meaning": "W",
+      "epochs": 8284,
+      "hours": 69.03333333333333,
+      "percent": 19.580684047557142,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Etiket geçerliliği",
+      "label": "Evre atanmış",
+      "meaning": "Evre atanmış",
+      "epochs": 106414,
+      "hours": 886.7833333333333,
+      "percent": 99.10039113428944,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Etiket geçerliliği",
+      "label": "Movement time",
+      "meaning": "Hareket zamanı",
+      "epochs": 61,
+      "hours": 0.5083333333333333,
+      "percent": 0.056807599180480534,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Etiket geçerliliği",
+      "label": "Sleep stage ?",
+      "meaning": "Puanlanmamış",
+      "epochs": 905,
+      "hours": 7.541666666666667,
+      "percent": 0.8428012665300801,
+      "annotation_runs": "",
+      "annotation_seconds": ""
+    },
+    {
+      "scenario": "Orijinal",
+      "label": "Movement time",
+      "meaning": "Hareket zamanı",
+      "epochs": 61,
+      "hours": 0.5083333333333333,
+      "percent": 0.056807599180480534,
+      "annotation_runs": 57.0,
+      "annotation_seconds": 1830.0
+    },
+    {
+      "scenario": "Orijinal",
+      "label": "Sleep stage 1",
+      "meaning": "Evre 1",
+      "epochs": 2804,
+      "hours": 23.366666666666667,
+      "percent": 2.611287018066679,
+      "annotation_runs": 983.0,
+      "annotation_seconds": 84120.0
+    },
+    {
+      "scenario": "Orijinal",
+      "label": "Sleep stage 2",
+      "meaning": "Evre 2",
+      "epochs": 17799,
+      "hours": 148.325,
+      "percent": 16.57571242317005,
+      "annotation_runs": 1636.0,
+      "annotation_seconds": 533970.0
+    },
+    {
+      "scenario": "Orijinal",
+      "label": "Sleep stage 3",
+      "meaning": "Evre 3",
+      "epochs": 3370,
+      "hours": 28.083333333333332,
+      "percent": 3.1383870366921216,
+      "annotation_runs": 1226.0,
+      "annotation_seconds": 101100.0
+    },
+    {
+      "scenario": "Orijinal",
+      "label": "Sleep stage 4",
+      "meaning": "Evre 4",
+      "epochs": 2333,
+      "hours": 19.441666666666666,
+      "percent": 2.1726578506239522,
+      "annotation_runs": 453.0,
+      "annotation_seconds": 69990.0
+    },
+    {
+      "scenario": "Orijinal",
+      "label": "Sleep stage ?",
+      "meaning": "Puanlanmamış",
+      "epochs": 905,
+      "hours": 7.541666666666667,
+      "percent": 0.8428012665300801,
+      "annotation_runs": 43.0,
+      "annotation_seconds": 175350.0
+    },
+    {
+      "scenario": "Orijinal",
+      "label": "Sleep stage R",
+      "meaning": "REM",
+      "epochs": 7717,
+      "hours": 64.30833333333334,
+      "percent": 7.186626932389644,
+      "annotation_runs": 413.0,
+      "annotation_seconds": 231510.0
+    },
+    {
+      "scenario": "Orijinal",
+      "label": "Sleep stage W",
+      "meaning": "Uyanıklık",
+      "epochs": 72391,
+      "hours": 603.2583333333333,
+      "percent": 67.41571987334699,
+      "annotation_runs": 566.0,
+      "annotation_seconds": 2171730.0
+    }
+  ]
+}

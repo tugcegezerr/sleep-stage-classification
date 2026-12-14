@@ -1,0 +1,49 @@
+{
+  "stage": "configs/cnn_lstm_stage06_4_rep.json",
+  "means": {
+    "C10": 0.7687429639563739,
+    "P10": 0.7702673910062656
+  },
+  "winner": "P10",
+  "scheduler": {
+    "type": "plateau",
+    "mode": "max",
+    "factor": 0.5,
+    "patience": 1,
+    "threshold": 0.0001,
+    "threshold_mode": "rel",
+    "min_lr": 0.0
+  },
+  "runs": {
+    "C10_s20261210": {
+      "best": 0.7629817599590814,
+      "best_step": 16664,
+      "epochs": 7
+    },
+    "C10_s20261211": {
+      "best": 0.7689225929072536,
+      "best_step": 33328,
+      "epochs": 10
+    },
+    "C10_s20261212": {
+      "best": 0.7743245390027869,
+      "best_step": 20830,
+      "epochs": 8
+    },
+    "P10_s20261210": {
+      "best": 0.7675550411087564,
+      "best_step": 20830,
+      "epochs": 8
+    },
+    "P10_s20261211": {
+      "best": 0.7689225929072536,
+      "best_step": 33328,
+      "epochs": 10
+    },
+    "P10_s20261212": {
+      "best": 0.7743245390027869,
+      "best_step": 20830,
+      "epochs": 8
+    }
+  }
+}

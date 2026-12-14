@@ -1,0 +1,4 @@
+﻿final_role,epochs,invalid_epochs,rail_fpz,rail_pz,rail_epochs
+test,65388,11,11105,6469,2379
+train,285854,1352,110454,25739,8701
+validation,65182,100,12358,1787,1895

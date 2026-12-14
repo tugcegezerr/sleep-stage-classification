@@ -1,0 +1,13 @@
+{
+  "best.pt": "4ae2c7fb9491bd0bd5bdc37ef0d4562a1ddb6da8461e9c3dec0c49ecd56dbb2a",
+  "config.json": "4c53878108527de873a3a4cb3637555de05be8637c3eca81acdced09a26a669a",
+  "evaluation.json": "ddc1c53fa75639460ed39f50869cf428f9e8e593f60f84d74f8b3cb75646d0a5",
+  "history.csv": "e9a1b9442fdb0619ef992bdd742d749d27bc37263f2452c50b63ffffb4b52455",
+  "last.pt": "1f120548091159d06e4071b7aaefec140fb376faad29bd375bbbcfb8cc18203d",
+  "resume.pt": "d63dbcfee4b3f4d1f3dfae411d655e7270cb5aa0108bc3bc4933b52c4cadcf54",
+  "run.log": "183392affcbb4ab2e5972d15274a6df93970f068a1cb1c78d1a69e83c7d66a0a",
+  "validation_6.npy": "57c89ff8ea219a8637d62928dc4d5c6b6590571b54a5e956b25f042551d90a89",
+  "validation_7.npy": "34963be48b2a00bf5f70bba8720204849e1669641d78f210dec211ebffe59bba",
+  "validation_8.npy": "88d3665fb0d155ead46149463df4e4d53a78c153f742c234cd90879e3fe8661f",
+  "validation_best.npy": "cb912ac384f5535c70552af7e7bb26b433be5f8b816288a1b50c26cde04dc397"
+}

@@ -1,0 +1,138 @@
+{
+  "seed": 20261210,
+  "arm": "dual",
+  "source": {
+    "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261210/best.pt",
+    "epoch": 5,
+    "sha256": "4ae2c7fb9491bd0bd5bdc37ef0d4562a1ddb6da8461e9c3dec0c49ecd56dbb2a"
+  },
+  "protocol": {
+    "selection": "experiments/cnn_lstm_stage06_4/selection.json",
+    "selection_sha256": "49c35c2cee31cc5167d048336e0033a022103b583e21644d1b62910edbc3a6f4",
+    "split_sha256": "b074bdc25c7a33d9f24d76df0f1dd3f78ba4fa8decb922f9cb47ceb9ebb56ac0",
+    "seeds": [
+      20261210,
+      20261211,
+      20261212
+    ],
+    "arms": {
+      "single": [
+        "EEG Fpz-Cz"
+      ],
+      "dual": [
+        "EEG Fpz-Cz",
+        "EEG Pz-Oz"
+      ]
+    },
+    "scenario": "wake30",
+    "sequence_length": 5,
+    "hidden_size": 32,
+    "dropout": 0.15,
+    "cpu_threads": 4,
+    "batch_size": 32,
+    "validation_batch": 48,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "extra_epochs": 5,
+    "patience": 3,
+    "save_interval": 250,
+    "smoke": {
+      "atol": 1e-05,
+      "rtol": 1e-05,
+      "timed_batches": 32,
+      "validation_examples": 1200
+    }
+  },
+  "normalization": {
+    "fit_role": "train",
+    "subjects": [
+      "SC400",
+      "SC401",
+      "SC402",
+      "SC403",
+      "SC404",
+      "SC405",
+      "SC406",
+      "SC407",
+      "SC408",
+      "SC409",
+      "SC410",
+      "SC411",
+      "SC412",
+      "SC413",
+      "SC414",
+      "SC415",
+      "SC416",
+      "SC417",
+      "SC418",
+      "SC419",
+      "SC420",
+      "SC421",
+      "SC423",
+      "SC424",
+      "SC429",
+      "SC432",
+      "SC433",
+      "SC434",
+      "SC435",
+      "SC436",
+      "SC437",
+      "SC438",
+      "SC442",
+      "SC443",
+      "SC445",
+      "SC447",
+      "SC449",
+      "SC451",
+      "SC452",
+      "SC455",
+      "SC456",
+      "SC457",
+      "SC458",
+      "SC459",
+      "SC463",
+      "SC465",
+      "SC466",
+      "SC467",
+      "SC471",
+      "SC472",
+      "SC473",
+      "SC475",
+      "SC476",
+      "SC477"
+    ],
+    "epochs": 133309,
+    "row_sha256": "d4123a1678b6da7536b6d8454089cb73f78d4e49c4613e87d99025d52f2080ec",
+    "mean": [
+      0.03668597628212302,
+      0.08934701116765949
+    ],
+    "std": [
+      21.343535628889235,
+      11.399316464735907
+    ],
+    "class_counts": {
+      "W": 44887,
+      "N1": 14390,
+      "N2": 47212,
+      "N3": 9132,
+      "REM": 17688
+    },
+    "class_weight": {
+      "W": 0.5939759841379464,
+      "N1": 1.852800555941626,
+      "N2": 0.5647250698974837,
+      "N3": 2.9196014016644765,
+      "REM": 1.5073383084577114
+    },
+    "certified_after_quality_gate": true,
+    "reused_identical_signal_moments": true
+  },
+  "train": "d4123a1678b6da7536b6d8454089cb73f78d4e49c4613e87d99025d52f2080ec",
+  "validation": "1a3c36e8805c447040e59a38ed8e42173263319b36a5cb594f9938cea676d7bf",
+  "optimizer": "fresh AdamW",
+  "loss": "unweighted cross entropy",
+  "signal_version": 1797088149598995400,
+  "metadata_version": 1797088295069404900
+}

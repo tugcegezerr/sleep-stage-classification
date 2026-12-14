@@ -1,0 +1,59 @@
+﻿metric,sc39,full_sc
+subjects,20.0,78.0
+recordings,39.0,153.0
+files,78.0,306.0
+total_bytes,1958854882.0,7596565380.0
+hours,894.8333333333334,3470.2
+epochs,107380.0,416424.0
+usable_epochs,106414.0,414961.0
+wake_removed,64107.0,219492.0
+mixed_epochs,0.0,0.0
+invalid_samples,0.0,0.0
+invalid_signal_epochs,0.0,0.0
+constant_channels,0.0,0.0
+rail_record_channels,44.0,171.0
+rail_samples,30400.0,167971.0
+temperature_flags,11.0,102.0
+temperature_recordings,39.0,153.0
+outside_recordings,39.0,150.0
+outside_seconds,148200.0,726480.0
+outside_scored_seconds,0.0,15120.0
+offset_recordings,0.0,0.0
+gap_seconds,0.0,0.0
+overlap_seconds,0.0,0.0
+partial_seconds,0.0,0.0
+stage_grid_anomalies,0.0,0.0
+unknown_annotation_runs,0.0,0.0
+age_min,25.0,25.0
+age_median,28.0,57.0
+age_max,34.0,101.0
+age_known,20.0,78.0
+sex_f1,10.0,41.0
+sex_code_2,10.0,37.0
+sex_unknown,0.0,0.0
+n1_participants,20.0,78.0
+n1_min,31.0,31.0
+n1_max,303.0,886.0
+n1_median,131.5,242.0
+invalid_epochs,966.0,1463.0
+full_ratio,25.817047075606276,21.890712477950764
+crop_ratio,6.34771754636234,5.301940332847611
+one_eeg_float32_bytes,1276968000.0,4979532000.0
+Orijinal / Movement time,61.0,128.0
+Orijinal / Sleep stage 1,2804.0,21522.0
+Orijinal / Sleep stage 2,17799.0,69132.0
+Orijinal / Sleep stage 3,3370.0,8793.0
+Orijinal / Sleep stage 4,2333.0,4246.0
+Orijinal / Sleep stage ?,905.0,1335.0
+Orijinal / Sleep stage R,7717.0,25835.0
+Orijinal / Sleep stage W,72391.0,285433.0
+Beş sınıf / N1,2804.0,21522.0
+Beş sınıf / N2,17799.0,69132.0
+Beş sınıf / N3,5703.0,13039.0
+Beş sınıf / REM,7717.0,25835.0
+Beş sınıf / W,72391.0,285433.0
+Beş sınıf + 30 dk / N1,2804.0,21522.0
+Beş sınıf + 30 dk / N2,17799.0,69132.0
+Beş sınıf + 30 dk / N3,5703.0,13039.0
+Beş sınıf + 30 dk / REM,7717.0,25835.0
+Beş sınıf + 30 dk / W,8284.0,65941.0

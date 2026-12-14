@@ -1,0 +1,16 @@
+{
+  "seed": 20261210,
+  "pool": "pilot",
+  "scenario": "full",
+  "channel": "EEG Fpz-Cz",
+  "sample_rate": 100,
+  "epoch_seconds": 30,
+  "batch_size": 32,
+  "max_epochs": 3,
+  "epoch_limit_seconds": 600,
+  "cpu_threads": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "selection": "validation_macro_f1",
+  "model": "PilotCNN"
+}

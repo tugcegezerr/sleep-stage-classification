@@ -1,0 +1,31 @@
+{
+  "seed": 20261210,
+  "batch_size": 32,
+  "cpu_threads": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "max_epochs": 3,
+  "patience": 3,
+  "selection": "validation_macro_f1",
+  "runs": [
+    {
+      "id": "E01",
+      "scenario": "full",
+      "weighted": false,
+      "train_examples": 284502
+    },
+    {
+      "id": "E02",
+      "scenario": "wake30",
+      "weighted": false,
+      "train_examples": 133309
+    },
+    {
+      "id": "E03",
+      "scenario": "full",
+      "weighted": true,
+      "train_examples": 284502
+    }
+  ],
+  "validation_examples": 65082
+}

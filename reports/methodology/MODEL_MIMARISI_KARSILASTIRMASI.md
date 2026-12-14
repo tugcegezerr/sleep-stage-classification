@@ -1,0 +1,14 @@
+# Model mimarileri ve maliyet
+
+Ölçülen 100 Hz × 30 s sinyal, doğrudan beş logit için uygun kısa girdi. Çoğunluk referansı yalnızca eğitim katı modunu tahmin eder. Tam kohorttaki %68,03 Wake payı betimsel bir sayı, kişi dışı referans başarısı henüz ölçülmedi.
+
+- **MLP** küçük spektral/istatistiksel özellik vektörü → beş logit. Basit, CPU dostu, elle özellik ve kat bazında ölçekleme gerektirir. Ham 3.000 örnek × 64 ilk kat tek başına 192 bin ağırlık üretir, geçiş bağlamı yok.
+- **Küçük 1D-CNN** [batch, kanal, 3000] → beş logit. Birkaç Conv1D ve havuzlama ile yerel yavaş dalga, iğcik ve ritim benzeri örüntüler öğrenebilir. Global havuzlama parametreyi azaltır. CPU’da makul başlangıç, epoch ötesi bağlam yok.
+- **LSTM** epoch özellik dizisi → son veya her epoch için beş logit. Hücre durumu geçişleri öğrenebilir. Kapı maliyeti yaklaşık 4H(D+H+1) parametre, zaman sıralı hesap. Ham 3.000 adım yerine kompakt özellik tercih edilir. CPU’da kısa dizi mümkün, uzun ham dizide GPU yararlı.
+- **GRU** aynı dizi giriş/çıkış, daha az kapı ile yaklaşık 3H(D+H+1) parametre (bias biçimine göre fark). CPU avantajı olası, yerel dalga biçimi için önce özellik çıkarımı gerekir. Çekirdek karşılaştırma kapsamı dışında.
+- **CNN–LSTM** aynı CNN kodlayıcı + önceki epoch'ların kompakt vektörlerini alan tek yönlü LSTM → beş logit. Aday dört önceki epoch ve mevcut epoch. H=32/D=32 tek bias varsayımında yaklaşık 8.320 LSTM parametresi. Epoch sınırı kuralları ve eş kapsama gerektirir. CPU’da kısa pencere mümkün, gecikme ve bellek ölçülmeli. Çift yönlü alternatif arşiv verisinde değerlendirilebilir, canlı öngörüde gelecek bağlam gerektirir.
+
+Örnek maliyet bütçesi conv kanalları 16/32/32, çekirdek 15/9/7, toplam yaklaşık 12,3 bin ağırlık+bias ve beş çıkış, yaklaşık 5–6 milyon MAC/epoch (stride 2 ve ilk iki blokta /2 pooling varsayımı, aktivasyon maliyeti hariç). Batch 64, ilk kat 16×1500×64×4 ≈ 6,14 MB yalnızca bir aktivasyon. Kısa sırada CNN hesap yükü, örtüşmeli bağlam yeniden hesaplanırsa yaklaşık beş katına çıkabilir. RAM 23,7 GiB ve i5-1235U üzerinde batch 32–64 aday, kesin süre ısınma + tek epoch benchmark ile belirlenecek. Örnek 80 bin eğitim epoch'u ve 100–500 epoch/s ölçülürse bir eğitim turu 2,7–13,3 dk. Bu hız varsayımıdır, GPU gereksinimi saptanmış değildir. 4 zorunlu YSA kontrastı × 4 kat = 16 eğitim, 5–10 tur varsayımıyla yaklaşık 3,6–35,5 saat, erken durdurma ve veri kapsamı bu bütçeyi değiştirir.
+
+Doğrudan 5 sınıf ortak temsil, tek kayıp ve basit gösterim sağlar. Hiyerarşik model ilk kapıda uyku kaçırırsa ikinci model bu hatayı düzeltemez. Birinci basamak W ayrımı kuvvetlenebilir ancak iki model, iki kalibrasyon ve koşullu hata analizi gerekir. Yerel ölçüm yok. Onay adayı tek 5 sınıflı CNN, ikinci model kısa CNN–LSTM. [DeepSleepNet](https://arxiv.org/abs/1703.04046) · [TinySleepNet](https://doi.org/10.1109/EMBC44109.2020.9176741) · [IITNet](https://doi.org/10.1016/j.bspc.2020.102037)
+

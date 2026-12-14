@@ -1,0 +1,56 @@
+{
+  "model": "locked Stage 07 E06 c5 checkpoint (seed 20261212)",
+  "data": "validation subjects (12); test set not used",
+  "per_class": 80,
+  "epochs_explained": 400,
+  "accuracy_on_explained": 0.775,
+  "top_band_by_class": {
+    "W": "delta",
+    "N1": "beta",
+    "N2": "delta",
+    "N3": "delta",
+    "REM": "theta"
+  },
+  "mean_by_class": {
+    "W": {
+      "delta": 0.2277,
+      "theta": -0.1168,
+      "alpha": 0.115,
+      "sigma": -0.1345,
+      "beta": 0.0578,
+      "gamma": 0.2193
+    },
+    "N1": {
+      "delta": -0.0816,
+      "theta": -0.0452,
+      "alpha": 0.0489,
+      "sigma": -0.0629,
+      "beta": 0.1318,
+      "gamma": 0.0276
+    },
+    "N2": {
+      "delta": 0.5254,
+      "theta": -0.0238,
+      "alpha": -0.1283,
+      "sigma": 0.4051,
+      "beta": -0.0266,
+      "gamma": -0.0395
+    },
+    "N3": {
+      "delta": 0.7641,
+      "theta": -0.0123,
+      "alpha": -0.0189,
+      "sigma": 0.0276,
+      "beta": -0.0115,
+      "gamma": -0.0064
+    },
+    "REM": {
+      "delta": 0.3454,
+      "theta": 0.4451,
+      "alpha": -0.0253,
+      "sigma": -0.1094,
+      "beta": 0.0054,
+      "gamma": -0.009
+    }
+  }
+}

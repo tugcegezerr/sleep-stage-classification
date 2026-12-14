@@ -1,0 +1,36 @@
+{
+  "seed": 20261212,
+  "length": 10,
+  "step": 16664,
+  "epoch": 4,
+  "batch": 0,
+  "replay": {
+    "best": {
+      "matches": 65082,
+      "extra_epoch": 1,
+      "seconds": 7.688051599994651,
+      "macro_f1": 0.773564293541343,
+      "state": "906ab2903f737c7c7e971d7b65d443f434bfff6abc4cbd657197601db7eff29f"
+    },
+    "last": {
+      "matches": 65082,
+      "extra_epoch": 4,
+      "seconds": 7.161960800003726,
+      "macro_f1": 0.7568737071988434,
+      "state": "487d29ab5c53e49e867de565626764b04c9a0b3b06c0b24247bd5b9a7aba7257"
+    }
+  },
+  "rng_match": true,
+  "resume_equals_last": true,
+  "optimizer_steps_match": true,
+  "batchnorm_steps_match": true,
+  "hashes": {
+    "best.pt": "b2d89d0b446e18591f80958db693c197e9c77b37cef0b88938b9661130944d06",
+    "last.pt": "04db472c163ef6840ecbea7667de9f79103d23f4525d01d71f4126255640bd13",
+    "resume.pt": "ffad859b9891111016eb69614b0650549184c517f4849669344a0ed8f5f6fe5e"
+  },
+  "evaluation_sha256": "3f7945e0fd1b911c0a017f6c9a71d2a1ab69bb4ca0984f1e24f786efc8791e05",
+  "peak_gib": 3.4782981872558594,
+  "process_seconds": 1721.6868193,
+  "audit_seconds": 15.841952300004777
+}

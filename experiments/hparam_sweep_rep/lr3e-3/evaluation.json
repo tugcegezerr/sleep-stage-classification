@@ -1,0 +1,37 @@
+{
+  "arm": "lr3e-3",
+  "overrides": {
+    "learning_rate": 0.003
+  },
+  "seed": 20261212,
+  "epochs": 3,
+  "parameters": 15605,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5310658044265074,
+      "val_loss": 0.2496539574485208,
+      "val_macro_f1": 0.7627097571837506,
+      "val_accuracy": 0.9088227159583295,
+      "seconds": 681.5968318
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.43722436178360014,
+      "val_loss": 0.2722007147951788,
+      "val_macro_f1": 0.7207400223282769,
+      "val_accuracy": 0.8994038290157033,
+      "seconds": 647.8381348
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.41448133018865907,
+      "val_loss": 0.259858186136879,
+      "val_macro_f1": 0.7611937582993943,
+      "val_accuracy": 0.9039058418610368,
+      "seconds": 682.3990884000002
+    }
+  ],
+  "best_val_macro_f1": 0.7627097571837506,
+  "seconds": 2011.8669857
+}

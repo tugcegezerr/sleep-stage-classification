@@ -1,0 +1,8 @@
+﻿channel,hits,runs,longest_seconds,runs_at_least_100ms,samples,hit_percent,affected_nights
+EEG Fpz-Cz,23332,8018,0.59,644,322140000,0.007242813683491649,26
+EEG Pz-Oz,7068,771,0.8,251,322140000,0.0021940771093313465,18
+EMG submental,0,0,0.0,0,3221400,0.0,0
+EOG horizontal,0,0,0.0,0,322140000,0.0,0
+Event marker,0,0,0.0,0,3221400,0.0,0
+Resp oro-nasal,0,0,0.0,0,3221400,0.0,0
+Temp rectal,0,0,0.0,0,3221400,0.0,0

@@ -1,0 +1,19 @@
+{
+  "seed": 20261210,
+  "cnn_checkpoint": "models/stage05_1_E02_s20261210_best.pt",
+  "channel": "EEG Fpz-Cz",
+  "scenario": "wake30",
+  "sequence_length": 5,
+  "hidden_size": 32,
+  "dropout": 0.15,
+  "batch_size": 32,
+  "encode_batch_size": 128,
+  "cpu_threads": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "benchmark_steps": 150,
+  "max_steps": 2000,
+  "optimizer_budget_seconds": 120,
+  "memory_budget_gib": 6
+}

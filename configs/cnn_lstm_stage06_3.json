@@ -1,0 +1,6 @@
+{
+  "parent": "configs/cnn_lstm_stage06_2.json",
+  "seeds": [20261210, 20261211, 20261212],
+  "reuse_seed": 20261210,
+  "arms": ["E04-B", "E06"]
+}

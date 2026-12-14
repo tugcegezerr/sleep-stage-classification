@@ -1,0 +1,16 @@
+{
+  "stage": "06.7-B",
+  "scope": "validation only",
+  "decision": "retain_prior_E06_c5",
+  "source": "experiments/cnn_lstm_stage06_7a/candidate.json",
+  "candidate": "candidate.json",
+  "candidate_sha256": "a5822ba38067ecfe567820c2076512230e797079ceebf2dae485133edd2dabc3",
+  "selected_macro_f1_mean": 0.772628304699358,
+  "selected_macro_f1_sample_sd": 0.0036675799344183285,
+  "selected_paired_delta": 0,
+  "new_paired_delta": 0.004063369820115311,
+  "new_focal_minus_initial": -0.005598222730955782,
+  "improved_runs": 0,
+  "independent_test": false,
+  "final_selection": false
+}

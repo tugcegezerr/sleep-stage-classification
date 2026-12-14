@@ -1,0 +1,19 @@
+{
+  "base_config": "configs/cnn_lstm_stage06.json",
+  "seeds": [20261210, 20261211, 20261212],
+  "max_epochs": 10,
+  "patience": 3,
+  "save_every_steps": 250,
+  "evaluation_batch_size": 48,
+  "reference": {
+    "20261210": "experiments/cnn_lstm_stage06_2/E06/evaluation.json",
+    "20261211": "experiments/cnn_lstm_stage06_3/E06_s20261211/evaluation.json",
+    "20261212": "experiments/cnn_lstm_stage06_3/E06_s20261212/evaluation.json"
+  },
+  "arms": {
+    "C10": {"mode": "full", "policy": "scratch", "scheduler": {"type": "constant"}},
+    "P10": {"mode": "full", "policy": "scratch", "fork_from": "C10",
+            "scheduler": {"type": "plateau", "mode": "max", "factor": 0.5, "patience": 1,
+                          "threshold": 0.0001, "threshold_mode": "rel", "min_lr": 0.0}}
+  }
+}

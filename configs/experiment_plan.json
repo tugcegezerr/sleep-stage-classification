@@ -1,0 +1,226 @@
+{
+  "status": "aşama_03_veri_hazır_eğitim_bekliyor",
+  "execute": false,
+  "cohort": "Sleep Cassette RECORDS: 78 kişi, 153 gece",
+  "epoch_seconds": 30,
+  "labels": {
+    "W": "W",
+    "S1": "N1",
+    "S2": "N2",
+    "S3": "N3",
+    "S4": "N3",
+    "R": "REM",
+    "M": null,
+    "?": null
+  },
+  "channels": {
+    "C01": [
+      "EEG Fpz-Cz"
+    ],
+    "C02": [
+      "EEG Pz-Oz"
+    ],
+    "C03": [
+      "EEG Fpz-Cz",
+      "EEG Pz-Oz"
+    ],
+    "C04": [
+      "EEG Fpz-Cz",
+      "EEG Pz-Oz",
+      "EOG horizontal"
+    ],
+    "C05": [
+      "EEG Fpz-Cz",
+      "EEG Pz-Oz",
+      "EOG horizontal",
+      "EMG submental"
+    ]
+  },
+  "preprocessing": {
+    "id": "P01",
+    "unit": "uV",
+    "sampling_hz": 100,
+    "software_bandpass": null,
+    "normalization": "eğitim katı kanal z-skoru",
+    "signal_quality_mask": true,
+    "storage": "data/processed/eeg.npy",
+    "epoch_metadata": "data/processed/epochs.csv",
+    "training_statistics": "configs/stage03_training_statistics.json"
+  },
+  "split": {
+    "group": "subject",
+    "outer_folds": null,
+    "inner_validation_approx": null,
+    "assignments": "data/splits/final_subjects.json",
+    "primary_test": "tam geçerli kayıt",
+    "oracle_crop_secondary": true,
+    "optional_development_outer_folds": 4,
+    "independent_test_pool": "Yalnız SC39 dışındaki 58 kişi; önceden mühürlenecek",
+    "independent_test_usage": "final ölçüm, tek kullanım",
+    "test_assignments": "data/splits/final_subjects.json#roles.test",
+    "development": "Kalan kişilerle grup doğrulaması; bütçe uygunsa iki sabit finalist için dört dış geliştirme katı",
+    "seed": 20261210,
+    "train": 54,
+    "validation": 12,
+    "test": 12
+  },
+  "wake_cropping": {
+    "training_only": true,
+    "edge_minutes": 30,
+    "keep_inside_wake": true
+  },
+  "weights": {
+    "formula": "N/(5*n_c)",
+    "scope": "training fold"
+  },
+  "sequence": {
+    "causal": true,
+    "prior_epochs_candidate": 4,
+    "reset_at_signal_gap": true
+  },
+  "metrics": {
+    "primary": "macro-F1",
+    "classes": [
+      "W",
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ],
+    "report": [
+      "accuracy",
+      "weighted-F1",
+      "balanced accuracy",
+      "precision",
+      "recall",
+      "per-class F1",
+      "Cohen's kappa",
+      "confusion matrix",
+      "binary sleep/Wake",
+      "participant variability",
+      "coverage"
+    ]
+  },
+  "experiments": [
+    {
+      "id": "R00",
+      "question": "Çoğunluk referansı",
+      "hypothesis": "CNN sınıf-zayıf referansı geçer",
+      "data": "Tam",
+      "channels": "Yok",
+      "model": "Eğitim modu",
+      "balance": "Yok",
+      "cost": "Çok düşük",
+      "priority": "Zorunlu",
+      "contribution": "Sınıf önceliğinin alt çizgisi",
+      "compare": null
+    },
+    {
+      "id": "D01",
+      "question": "Tek EEG ile evre tahmini",
+      "hypothesis": "Makro F1 R00’dan yüksek",
+      "data": "Tam",
+      "channels": "C01",
+      "model": "1D-CNN",
+      "balance": "Yok",
+      "cost": "Düşük",
+      "priority": "Zorunlu",
+      "contribution": "EEG evre ayrımı",
+      "compare": "R00"
+    },
+    {
+      "id": "D02",
+      "question": "Uyanıklık kırpmasının etkisi",
+      "hypothesis": "N1 F1 artar; Wake recall düşebilir",
+      "data": "±30 dk eğitim",
+      "channels": "C01",
+      "model": "1D-CNN",
+      "balance": "Yok",
+      "cost": "Düşük",
+      "priority": "Zorunlu",
+      "contribution": "Ortak tam testte eğitim kırpması",
+      "compare": "D01"
+    },
+    {
+      "id": "D03",
+      "question": "Sınıf ağırlığı etkisi",
+      "hypothesis": "N1 F1 ve makro F1 artar",
+      "data": "Tam",
+      "channels": "C01",
+      "model": "1D-CNN",
+      "balance": "Class Weight",
+      "cost": "Düşük",
+      "priority": "Zorunlu",
+      "contribution": "Kayıp ağırlığının etkisi",
+      "compare": "D01"
+    },
+    {
+      "id": "D04",
+      "question": "Kırpma-ağırlık etkileşimi",
+      "hypothesis": "N1 artışı ek olabilir; Wake düşebilir",
+      "data": "±30 dk eğitim",
+      "channels": "C01",
+      "model": "1D-CNN",
+      "balance": "Class Weight",
+      "cost": "Düşük",
+      "priority": "Ertelenebilir",
+      "contribution": "D04−D02 ve D03−D01 farkı",
+      "compare": "D02"
+    },
+    {
+      "id": "C03A",
+      "question": "İkinci EEG katkısı",
+      "hypothesis": "Makro F1 artar",
+      "data": "Tam",
+      "channels": "C03",
+      "model": "1D-CNN",
+      "balance": "Yok",
+      "cost": "Düşük–orta",
+      "priority": "Ertelenebilir",
+      "contribution": "Ek EEG’nin marjinal katkısı",
+      "compare": "D01"
+    },
+    {
+      "id": "C04A",
+      "question": "EOG katkısı",
+      "hypothesis": "REM F1 artar",
+      "data": "Tam",
+      "channels": "C04",
+      "model": "1D-CNN",
+      "balance": "Yok",
+      "cost": "Orta",
+      "priority": "Ertelenebilir",
+      "contribution": "EOG’nun marjinal katkısı",
+      "compare": "C03A"
+    },
+    {
+      "id": "T01",
+      "question": "Önceki epoch bağlamı",
+      "hypothesis": "N1 ve makro F1 artar",
+      "data": "Tam",
+      "channels": "C01",
+      "model": "CNN-LSTM",
+      "balance": "Yok",
+      "cost": "Orta–yüksek",
+      "priority": "Finalist karşılaştırması; pilot bütçesine bağlı",
+      "contribution": "Sabit girdide nedensel bağlam",
+      "compare": "D01"
+    }
+  ],
+  "pilot": {
+    "candidate_pool": "RECORDS-v1 SC39",
+    "goal": [
+      "CPU throughput",
+      "RAM",
+      "temel kalite ve metrik denetimi"
+    ],
+    "training_authorized": false,
+    "assignments": "data/splits/pilot_subjects.json"
+  },
+  "order": [
+    "SC39 küçük pilot",
+    "Geniş geliştirme: R00/D01/D02/D03",
+    "En fazla iki finalist: 1D-CNN ve CNN-LSTM",
+    "Mühürlü bağımsız test"
+  ]
+}

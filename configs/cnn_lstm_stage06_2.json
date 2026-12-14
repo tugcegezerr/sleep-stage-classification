@@ -1,0 +1,16 @@
+{
+  "base_config": "configs/cnn_lstm_stage06.json",
+  "seed": 20261210,
+  "max_epochs": 5,
+  "patience": 3,
+  "save_every_steps": 250,
+  "fine_tuning_checks": [250, 750],
+  "fine_tuning_head_lr": 0.0001,
+  "fine_tuning_encoder_lr": 0.00001,
+  "evaluation_batch_size": 48,
+  "arms": {
+    "E04-B": {"mode": "frozen", "source": "models/stage06_cnn_lstm_pilot.pt", "policy": "restart"},
+    "E05": {"mode": "partial", "source": "models/stage06_cnn_lstm_pilot.pt", "policy": "restart"},
+    "E06": {"mode": "full", "source": "models/stage06_1_E06.pt", "policy": "continue"}
+  }
+}

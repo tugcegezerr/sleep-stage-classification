@@ -1,0 +1,11 @@
+{
+  "seeds": [20261210, 20261211, 20261212],
+  "arms": ["fixed", "plateau"],
+  "prior_epochs": 5,
+  "extra_epochs": 5,
+  "patience": 3,
+  "scheduler": {"mode": "max", "factor": 0.5, "patience": 1},
+  "validation_batch": 48,
+  "save_interval": 250,
+  "split_hash": "b074bdc25c7a33d9f24d76df0f1dd3f78ba4fa8decb922f9cb47ceb9ebb56ac0"
+}

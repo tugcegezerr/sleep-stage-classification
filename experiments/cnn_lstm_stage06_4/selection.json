@@ -1,0 +1,17 @@
+{
+  "20261210": {
+    "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261210/best.pt",
+    "epoch": 5,
+    "sha256": "4ae2c7fb9491bd0bd5bdc37ef0d4562a1ddb6da8461e9c3dec0c49ecd56dbb2a"
+  },
+  "20261211": {
+    "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261211/best.pt",
+    "epoch": 8,
+    "sha256": "0315df835d4b0f3c82af94a8bd0dc74c7343009608fba7d12e9cafb8b557f392"
+  },
+  "20261212": {
+    "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261212/best.pt",
+    "epoch": 5,
+    "sha256": "e9d11d906443edbee37b5e903d91edbbfe9035dfccbe560555a6c1b71ad2316f"
+  }
+}

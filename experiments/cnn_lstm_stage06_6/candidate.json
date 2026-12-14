@@ -1,0 +1,35 @@
+{
+  "scope": "next validation experiment only",
+  "context": 5,
+  "channels": [
+    "EEG Fpz-Cz"
+  ],
+  "arm": "c5",
+  "parameters": 15605,
+  "seeds": {
+    "20261210": {
+      "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261210/best.pt",
+      "sha256": "418ca942a51dcf48064e6b2bf07ff67e3c6140df54689c031f062319fcff82cb",
+      "source_epoch": 5,
+      "extra_epoch": 0,
+      "epoch": 5,
+      "macro_f1": 0.7708590388093157
+    },
+    "20261211": {
+      "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261211/best.pt",
+      "sha256": "84e3d13a453bf690b07ad920badde267eec0070d6b525016c26ea607dcb42842",
+      "source_epoch": 8,
+      "extra_epoch": 0,
+      "epoch": 8,
+      "macro_f1": 0.7701807587426548
+    },
+    "20261212": {
+      "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261212/best.pt",
+      "sha256": "858ec738f879da77a0d5caf7a1cf895e60a8e3ee5b163bd642eb9dbbf5c59be4",
+      "source_epoch": 5,
+      "extra_epoch": 1,
+      "epoch": 6,
+      "macro_f1": 0.7768451165461037
+    }
+  }
+}

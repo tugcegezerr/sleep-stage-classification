@@ -1,0 +1,13 @@
+{
+  "best.pt": "4ae2c7fb9491bd0bd5bdc37ef0d4562a1ddb6da8461e9c3dec0c49ecd56dbb2a",
+  "config.json": "1b74f4386bd8104fc5ec08d4f39cce855ee634fb8e7d8e57cd4f858b9c4d9290",
+  "evaluation.json": "20a95b7eb49b42a30c4c664e0f49f6d72bda6984ce0b2f88e2680b2c2057fc12",
+  "history.csv": "739df58be6c6fd7c7d8dd5394d6c8c00d44023d38b10afd9b03f9c528c24bf06",
+  "last.pt": "76bbbd23b29594db41d483a73b7dce2411c7689ad23064122d75b9eba2d3c2bb",
+  "resume.pt": "85dceef938fa7498dbe38d5757714c077c4060cc499d3f53fabe76eefcc6cafc",
+  "run.log": "f4305df1da75b031a3c4802b0f9ebd29f9ed5ffd97e1d1a0bd577172739e2bed",
+  "validation_6.npy": "57c89ff8ea219a8637d62928dc4d5c6b6590571b54a5e956b25f042551d90a89",
+  "validation_7.npy": "34963be48b2a00bf5f70bba8720204849e1669641d78f210dec211ebffe59bba",
+  "validation_8.npy": "93617f79111eb5f8dbb7d84e6080ea6c4995f03575d658c8b4e33c48e47da813",
+  "validation_best.npy": "cb912ac384f5535c70552af7e7bb26b433be5f8b816288a1b50c26cde04dc397"
+}

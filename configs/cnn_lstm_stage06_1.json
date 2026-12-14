@@ -1,0 +1,10 @@
+{
+  "base_config": "configs/cnn_lstm_stage06.json",
+  "paired_seeds": [20261210, 20261211, 20261212],
+  "paired_steps": 2000,
+  "adaptation_seed": 20261210,
+  "adaptation_max_steps": 400,
+  "adaptation_seconds_per_run": 120,
+  "encoder_learning_rate": 0.0001,
+  "raw_evaluation_batch_size": 48
+}

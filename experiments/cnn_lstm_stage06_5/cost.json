@@ -1,0 +1,11 @@
+{
+  "e06_wall": 5518.09581530001,
+  "pilot_optimizer_only": 30.78198909969069,
+  "stage06_4_process": 3826.1670617,
+  "stage06_5_process": 3638.1382605,
+  "cumulative_mixed_seconds": 13013.1831265997,
+  "stage06_5_train_seconds": 3286.7327793000077,
+  "extra_epochs": 18,
+  "audit_only_seconds": 96.38504369999646,
+  "steps": 74988
+}

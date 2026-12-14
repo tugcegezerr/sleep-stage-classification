@@ -1,0 +1,23 @@
+{
+  "candidate": "experiments/cnn_lstm_stage06_5/candidate.json",
+  "candidate_sha256": "c156b26914348bce9d6e095da79f33b866071a75f09173fd850cd34318c43542",
+  "parent": "configs/cnn_lstm_stage06_5.json",
+  "parent_sha256": "6688f60e5aef069bd47dabfe369971da07fdd5315144929fecaeb889efbd76b6",
+  "contexts": [5, 10],
+  "channel": "EEG Fpz-Cz",
+  "seeds": [20261210, 20261211, 20261212],
+  "scenario": "wake30",
+  "hidden_size": 32,
+  "dropout": 0.15,
+  "cpu_threads": 4,
+  "batch_size": 32,
+  "validation_batch": 48,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "extra_epochs": 5,
+  "patience": 3,
+  "save_interval": 250,
+  "timed_batches": 32,
+  "validation_examples": 1200
+}

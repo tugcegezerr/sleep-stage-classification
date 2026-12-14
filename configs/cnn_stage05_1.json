@@ -1,0 +1,31 @@
+{
+  "seeds": [
+    20261210,
+    20261211,
+    20261212
+  ],
+  "batch_size": 32,
+  "cpu_threads": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "total_steps": 40000,
+  "eval_every_steps": 4000,
+  "checkpoint_every_steps": 1000,
+  "selection": "validation_macro_f1",
+  "channel": "EEG Fpz-Cz",
+  "validation_examples": 65082,
+  "conditions": [
+    {
+      "id": "E01",
+      "scenario": "full",
+      "weighted": false,
+      "train_examples": 284502
+    },
+    {
+      "id": "E02",
+      "scenario": "wake30",
+      "weighted": false,
+      "train_examples": 133309
+    }
+  ]
+}

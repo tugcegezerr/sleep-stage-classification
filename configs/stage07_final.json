@@ -1,0 +1,26 @@
+{
+  "stage": "07",
+  "locked": "2026-12-13, before any test-set access",
+  "source_decision": "experiments/cnn_lstm_stage06_7b/decision.json",
+  "candidate": "experiments/cnn_lstm_stage06_7b/candidate.json",
+  "candidate_sha256": "a5822ba38067ecfe567820c2076512230e797079ceebf2dae485133edd2dabc3",
+  "model": {
+    "name": "E06 c5",
+    "architecture": "CNN-LSTM, causal context of 5 x 30 s epochs (150 s), LSTM 32, dropout 0.15, 15,605 parameters",
+    "channels": ["EEG Fpz-Cz"],
+    "context": 5,
+    "scenario_normalization": "final/wake30 training statistics"
+  },
+  "final_seed": 20261212,
+  "final_rule": "highest validation Macro-F1 among the three retained E06 c5 checkpoints",
+  "final_checkpoint": "experiments/cnn_lstm_stage06_6/E06_c5_s20261212/best.pt",
+  "final_checkpoint_sha256": "858ec738f879da77a0d5caf7a1cf895e60a8e3ee5b163bd642eb9dbbf5c59be4",
+  "secondary": "the other two retained seeds are evaluated on the same test targets and reported as mean +- sample SD; test results never change the selection",
+  "primary_metric": "Macro-F1 over all test targets",
+  "secondary_metrics": ["accuracy", "balanced_accuracy", "weighted_f1", "kappa", "per-class precision/recall/F1", "per-participant Macro-F1", "confusion matrix"],
+  "test_targets": "final_role == test and valid (no Wake trimming); causal context from signal_valid epochs of the same night, as in validation",
+  "test_subjects": 12,
+  "evaluation_batch": 48,
+  "cpu_threads": 4,
+  "single_use": "the evaluation script refuses to run if experiments/stage07_final_test/test_results.json exists"
+}

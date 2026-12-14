@@ -1,0 +1,2591 @@
+﻿subject,recording,scenario,label,epochs
+SC400,SC4001,Orijinal,Sleep stage W,1997
+SC400,SC4001,Orijinal,Sleep stage 1,58
+SC400,SC4001,Orijinal,Sleep stage 2,250
+SC400,SC4001,Orijinal,Sleep stage 3,101
+SC400,SC4001,Orijinal,Sleep stage 4,119
+SC400,SC4001,Orijinal,Sleep stage R,125
+SC400,SC4001,Beş sınıf,W,1997
+SC400,SC4001,Beş sınıf,N1,58
+SC400,SC4001,Beş sınıf,N2,250
+SC400,SC4001,Beş sınıf,N3,220
+SC400,SC4001,Beş sınıf,REM,125
+SC400,SC4001,Beş sınıf + 30 dk,W,188
+SC400,SC4001,Beş sınıf + 30 dk,N1,58
+SC400,SC4001,Beş sınıf + 30 dk,N2,250
+SC400,SC4001,Beş sınıf + 30 dk,N3,220
+SC400,SC4001,Beş sınıf + 30 dk,REM,125
+SC400,SC4001,Etiket geçerliliği,Evre atanmış,2650
+SC400,SC4002,Orijinal,Sleep stage W,1885
+SC400,SC4002,Orijinal,Sleep stage 1,59
+SC400,SC4002,Orijinal,Sleep stage 2,373
+SC400,SC4002,Orijinal,Sleep stage 3,94
+SC400,SC4002,Orijinal,Sleep stage 4,203
+SC400,SC4002,Orijinal,Movement time,1
+SC400,SC4002,Orijinal,Sleep stage R,215
+SC400,SC4002,Beş sınıf,W,1885
+SC400,SC4002,Beş sınıf,N1,59
+SC400,SC4002,Beş sınıf,N2,373
+SC400,SC4002,Beş sınıf,N3,297
+SC400,SC4002,Beş sınıf,REM,215
+SC400,SC4002,Beş sınıf + 30 dk,W,183
+SC400,SC4002,Beş sınıf + 30 dk,N1,59
+SC400,SC4002,Beş sınıf + 30 dk,N2,373
+SC400,SC4002,Beş sınıf + 30 dk,N3,297
+SC400,SC4002,Beş sınıf + 30 dk,REM,215
+SC400,SC4002,Etiket geçerliliği,Evre atanmış,2829
+SC400,SC4002,Etiket geçerliliği,Movement time,1
+SC401,SC4011,Orijinal,Sleep stage W,1856
+SC401,SC4011,Orijinal,Sleep stage 1,109
+SC401,SC4011,Orijinal,Sleep stage 2,562
+SC401,SC4011,Orijinal,Sleep stage 3,96
+SC401,SC4011,Orijinal,Sleep stage 4,9
+SC401,SC4011,Orijinal,Sleep stage R,170
+SC401,SC4011,Beş sınıf,W,1856
+SC401,SC4011,Beş sınıf,N1,109
+SC401,SC4011,Beş sınıf,N2,562
+SC401,SC4011,Beş sınıf,N3,105
+SC401,SC4011,Beş sınıf,REM,170
+SC401,SC4011,Beş sınıf + 30 dk,W,157
+SC401,SC4011,Beş sınıf + 30 dk,N1,109
+SC401,SC4011,Beş sınıf + 30 dk,N2,562
+SC401,SC4011,Beş sınıf + 30 dk,N3,105
+SC401,SC4011,Beş sınıf + 30 dk,REM,170
+SC401,SC4011,Etiket geçerliliği,Evre atanmış,2802
+SC401,SC4012,Orijinal,Sleep stage W,1824
+SC401,SC4012,Orijinal,Sleep stage 1,92
+SC401,SC4012,Orijinal,Sleep stage 2,660
+SC401,SC4012,Orijinal,Sleep stage 3,80
+SC401,SC4012,Orijinal,Sleep stage 4,16
+SC401,SC4012,Orijinal,Sleep stage R,176
+SC401,SC4012,Orijinal,Sleep stage ?,2
+SC401,SC4012,Beş sınıf,W,1824
+SC401,SC4012,Beş sınıf,N1,92
+SC401,SC4012,Beş sınıf,N2,660
+SC401,SC4012,Beş sınıf,N3,96
+SC401,SC4012,Beş sınıf,REM,176
+SC401,SC4012,Beş sınıf + 30 dk,W,162
+SC401,SC4012,Beş sınıf + 30 dk,N1,92
+SC401,SC4012,Beş sınıf + 30 dk,N2,660
+SC401,SC4012,Beş sınıf + 30 dk,N3,96
+SC401,SC4012,Beş sınıf + 30 dk,REM,176
+SC401,SC4012,Etiket geçerliliği,Evre atanmış,2848
+SC401,SC4012,Etiket geçerliliği,Sleep stage ?,2
+SC402,SC4021,Orijinal,Sleep stage W,1907
+SC402,SC4021,Orijinal,Sleep stage 1,94
+SC402,SC4021,Orijinal,Sleep stage 2,545
+SC402,SC4021,Orijinal,Sleep stage 3,73
+SC402,SC4021,Orijinal,Sleep stage 4,22
+SC402,SC4021,Orijinal,Sleep stage R,163
+SC402,SC4021,Beş sınıf,W,1907
+SC402,SC4021,Beş sınıf,N1,94
+SC402,SC4021,Beş sınıf,N2,545
+SC402,SC4021,Beş sınıf,N3,95
+SC402,SC4021,Beş sınıf,REM,163
+SC402,SC4021,Beş sınıf + 30 dk,W,128
+SC402,SC4021,Beş sınıf + 30 dk,N1,94
+SC402,SC4021,Beş sınıf + 30 dk,N2,545
+SC402,SC4021,Beş sınıf + 30 dk,N3,95
+SC402,SC4021,Beş sınıf + 30 dk,REM,163
+SC402,SC4021,Etiket geçerliliği,Evre atanmış,2804
+SC402,SC4022,Orijinal,Sleep stage W,1871
+SC402,SC4022,Orijinal,Sleep stage 1,184
+SC402,SC4022,Orijinal,Sleep stage 2,402
+SC402,SC4022,Orijinal,Sleep stage 3,81
+SC402,SC4022,Orijinal,Sleep stage 4,38
+SC402,SC4022,Orijinal,Sleep stage R,179
+SC402,SC4022,Orijinal,Movement time,1
+SC402,SC4022,Beş sınıf,W,1871
+SC402,SC4022,Beş sınıf,N1,184
+SC402,SC4022,Beş sınıf,N2,402
+SC402,SC4022,Beş sınıf,N3,119
+SC402,SC4022,Beş sınıf,REM,179
+SC402,SC4022,Beş sınıf + 30 dk,W,125
+SC402,SC4022,Beş sınıf + 30 dk,N1,184
+SC402,SC4022,Beş sınıf + 30 dk,N2,402
+SC402,SC4022,Beş sınıf + 30 dk,N3,119
+SC402,SC4022,Beş sınıf + 30 dk,REM,179
+SC402,SC4022,Etiket geçerliliği,Evre atanmış,2755
+SC402,SC4022,Etiket geçerliliği,Movement time,1
+SC403,SC4031,Orijinal,Sleep stage W,2008
+SC403,SC4031,Orijinal,Sleep stage 1,61
+SC403,SC4031,Orijinal,Sleep stage 2,485
+SC403,SC4031,Orijinal,Sleep stage 3,56
+SC403,SC4031,Orijinal,Sleep stage 4,1
+SC403,SC4031,Orijinal,Sleep stage R,209
+SC403,SC4031,Beş sınıf,W,2008
+SC403,SC4031,Beş sınıf,N1,61
+SC403,SC4031,Beş sınıf,N2,485
+SC403,SC4031,Beş sınıf,N3,57
+SC403,SC4031,Beş sınıf,REM,209
+SC403,SC4031,Beş sınıf + 30 dk,W,140
+SC403,SC4031,Beş sınıf + 30 dk,N1,61
+SC403,SC4031,Beş sınıf + 30 dk,N2,485
+SC403,SC4031,Beş sınıf + 30 dk,N3,57
+SC403,SC4031,Beş sınıf + 30 dk,REM,209
+SC403,SC4031,Etiket geçerliliği,Evre atanmış,2820
+SC403,SC4032,Orijinal,Sleep stage W,1957
+SC403,SC4032,Orijinal,Sleep stage 1,45
+SC403,SC4032,Orijinal,Sleep stage 2,400
+SC403,SC4032,Orijinal,Sleep stage 3,54
+SC403,SC4032,Orijinal,Sleep stage 4,77
+SC403,SC4032,Orijinal,Sleep stage R,199
+SC403,SC4032,Beş sınıf,W,1957
+SC403,SC4032,Beş sınıf,N1,45
+SC403,SC4032,Beş sınıf,N2,400
+SC403,SC4032,Beş sınıf,N3,131
+SC403,SC4032,Beş sınıf,REM,199
+SC403,SC4032,Beş sınıf + 30 dk,W,136
+SC403,SC4032,Beş sınıf + 30 dk,N1,45
+SC403,SC4032,Beş sınıf + 30 dk,N2,400
+SC403,SC4032,Beş sınıf + 30 dk,N3,131
+SC403,SC4032,Beş sınıf + 30 dk,REM,199
+SC403,SC4032,Etiket geçerliliği,Evre atanmış,2732
+SC404,SC4041,Orijinal,Sleep stage W,1534
+SC404,SC4041,Orijinal,Sleep stage 1,166
+SC404,SC4041,Orijinal,Sleep stage 2,620
+SC404,SC4041,Orijinal,Sleep stage 3,53
+SC404,SC4041,Orijinal,Sleep stage R,196
+SC404,SC4041,Orijinal,Movement time,1
+SC404,SC4041,Beş sınıf,W,1534
+SC404,SC4041,Beş sınıf,N1,166
+SC404,SC4041,Beş sınıf,N2,620
+SC404,SC4041,Beş sınıf,N3,53
+SC404,SC4041,Beş sınıf,REM,196
+SC404,SC4041,Beş sınıf + 30 dk,W,200
+SC404,SC4041,Beş sınıf + 30 dk,N1,166
+SC404,SC4041,Beş sınıf + 30 dk,N2,620
+SC404,SC4041,Beş sınıf + 30 dk,N3,53
+SC404,SC4041,Beş sınıf + 30 dk,REM,196
+SC404,SC4041,Etiket geçerliliği,Evre atanmış,2569
+SC404,SC4041,Etiket geçerliliği,Movement time,1
+SC404,SC4042,Orijinal,Sleep stage W,1773
+SC404,SC4042,Orijinal,Sleep stage 1,137
+SC404,SC4042,Orijinal,Sleep stage 2,514
+SC404,SC4042,Orijinal,Sleep stage 3,88
+SC404,SC4042,Orijinal,Sleep stage R,270
+SC404,SC4042,Orijinal,Movement time,4
+SC404,SC4042,Orijinal,Sleep stage 4,6
+SC404,SC4042,Beş sınıf,W,1773
+SC404,SC4042,Beş sınıf,N1,137
+SC404,SC4042,Beş sınıf,N2,514
+SC404,SC4042,Beş sınıf,N3,94
+SC404,SC4042,Beş sınıf,REM,270
+SC404,SC4042,Beş sınıf + 30 dk,W,185
+SC404,SC4042,Beş sınıf + 30 dk,N1,137
+SC404,SC4042,Beş sınıf + 30 dk,N2,514
+SC404,SC4042,Beş sınıf + 30 dk,N3,94
+SC404,SC4042,Beş sınıf + 30 dk,REM,270
+SC404,SC4042,Etiket geçerliliği,Evre atanmış,2788
+SC404,SC4042,Etiket geçerliliği,Movement time,4
+SC405,SC4051,Orijinal,Sleep stage W,2258
+SC405,SC4051,Orijinal,Sleep stage 1,44
+SC405,SC4051,Orijinal,Sleep stage 2,217
+SC405,SC4051,Orijinal,Sleep stage 3,116
+SC405,SC4051,Orijinal,Sleep stage 4,19
+SC405,SC4051,Orijinal,Sleep stage R,68
+SC405,SC4051,Beş sınıf,W,2258
+SC405,SC4051,Beş sınıf,N1,44
+SC405,SC4051,Beş sınıf,N2,217
+SC405,SC4051,Beş sınıf,N3,135
+SC405,SC4051,Beş sınıf,REM,68
+SC405,SC4051,Beş sınıf + 30 dk,W,208
+SC405,SC4051,Beş sınıf + 30 dk,N1,44
+SC405,SC4051,Beş sınıf + 30 dk,N2,217
+SC405,SC4051,Beş sınıf + 30 dk,N3,135
+SC405,SC4051,Beş sınıf + 30 dk,REM,68
+SC405,SC4051,Etiket geçerliliği,Evre atanmış,2722
+SC405,SC4052,Orijinal,Sleep stage W,1780
+SC405,SC4052,Orijinal,Sleep stage 1,114
+SC405,SC4052,Orijinal,Sleep stage 2,616
+SC405,SC4052,Orijinal,Sleep stage 3,106
+SC405,SC4052,Orijinal,Sleep stage 4,8
+SC405,SC4052,Orijinal,Movement time,2
+SC405,SC4052,Orijinal,Sleep stage R,180
+SC405,SC4052,Beş sınıf,W,1780
+SC405,SC4052,Beş sınıf,N1,114
+SC405,SC4052,Beş sınıf,N2,616
+SC405,SC4052,Beş sınıf,N3,114
+SC405,SC4052,Beş sınıf,REM,180
+SC405,SC4052,Beş sınıf + 30 dk,W,222
+SC405,SC4052,Beş sınıf + 30 dk,N1,114
+SC405,SC4052,Beş sınıf + 30 dk,N2,616
+SC405,SC4052,Beş sınıf + 30 dk,N3,114
+SC405,SC4052,Beş sınıf + 30 dk,REM,180
+SC405,SC4052,Etiket geçerliliği,Evre atanmış,2804
+SC405,SC4052,Etiket geçerliliği,Movement time,2
+SC406,SC4061,Orijinal,Sleep stage W,2069
+SC406,SC4061,Orijinal,Sleep stage 1,56
+SC406,SC4061,Orijinal,Sleep stage 2,407
+SC406,SC4061,Orijinal,Sleep stage 3,35
+SC406,SC4061,Orijinal,Sleep stage 4,101
+SC406,SC4061,Orijinal,Sleep stage R,102
+SC406,SC4061,Beş sınıf,W,2069
+SC406,SC4061,Beş sınıf,N1,56
+SC406,SC4061,Beş sınıf,N2,407
+SC406,SC4061,Beş sınıf,N3,136
+SC406,SC4061,Beş sınıf,REM,102
+SC406,SC4061,Beş sınıf + 30 dk,W,142
+SC406,SC4061,Beş sınıf + 30 dk,N1,56
+SC406,SC4061,Beş sınıf + 30 dk,N2,407
+SC406,SC4061,Beş sınıf + 30 dk,N3,136
+SC406,SC4061,Beş sınıf + 30 dk,REM,102
+SC406,SC4061,Etiket geçerliliği,Evre atanmış,2770
+SC406,SC4062,Orijinal,Sleep stage W,2007
+SC406,SC4062,Orijinal,Sleep stage 1,90
+SC406,SC4062,Orijinal,Sleep stage 2,417
+SC406,SC4062,Orijinal,Sleep stage 3,96
+SC406,SC4062,Orijinal,Sleep stage 4,33
+SC406,SC4062,Orijinal,Sleep stage R,187
+SC406,SC4062,Beş sınıf,W,2007
+SC406,SC4062,Beş sınıf,N1,90
+SC406,SC4062,Beş sınıf,N2,417
+SC406,SC4062,Beş sınıf,N3,129
+SC406,SC4062,Beş sınıf,REM,187
+SC406,SC4062,Beş sınıf + 30 dk,W,193
+SC406,SC4062,Beş sınıf + 30 dk,N1,90
+SC406,SC4062,Beş sınıf + 30 dk,N2,417
+SC406,SC4062,Beş sınıf + 30 dk,N3,129
+SC406,SC4062,Beş sınıf + 30 dk,REM,187
+SC406,SC4062,Etiket geçerliliği,Evre atanmış,2830
+SC407,SC4071,Orijinal,Sleep stage W,1958
+SC407,SC4071,Orijinal,Sleep stage 1,89
+SC407,SC4071,Orijinal,Sleep stage 2,403
+SC407,SC4071,Orijinal,Sleep stage 3,80
+SC407,SC4071,Orijinal,Sleep stage 4,82
+SC407,SC4071,Orijinal,Sleep stage R,198
+SC407,SC4071,Beş sınıf,W,1958
+SC407,SC4071,Beş sınıf,N1,89
+SC407,SC4071,Beş sınıf,N2,403
+SC407,SC4071,Beş sınıf,N3,162
+SC407,SC4071,Beş sınıf,REM,198
+SC407,SC4071,Beş sınıf + 30 dk,W,124
+SC407,SC4071,Beş sınıf + 30 dk,N1,89
+SC407,SC4071,Beş sınıf + 30 dk,N2,403
+SC407,SC4071,Beş sınıf + 30 dk,N3,162
+SC407,SC4071,Beş sınıf + 30 dk,REM,198
+SC407,SC4071,Etiket geçerliliği,Evre atanmış,2810
+SC407,SC4072,Orijinal,Sleep stage W,1904
+SC407,SC4072,Orijinal,Sleep stage 1,84
+SC407,SC4072,Orijinal,Sleep stage 2,392
+SC407,SC4072,Orijinal,Sleep stage 3,59
+SC407,SC4072,Orijinal,Sleep stage 4,163
+SC407,SC4072,Orijinal,Sleep stage R,168
+SC407,SC4072,Beş sınıf,W,1904
+SC407,SC4072,Beş sınıf,N1,84
+SC407,SC4072,Beş sınıf,N2,392
+SC407,SC4072,Beş sınıf,N3,222
+SC407,SC4072,Beş sınıf,REM,168
+SC407,SC4072,Beş sınıf + 30 dk,W,407
+SC407,SC4072,Beş sınıf + 30 dk,N1,84
+SC407,SC4072,Beş sınıf + 30 dk,N2,392
+SC407,SC4072,Beş sınıf + 30 dk,N3,222
+SC407,SC4072,Beş sınıf + 30 dk,REM,168
+SC407,SC4072,Etiket geçerliliği,Evre atanmış,2770
+SC408,SC4081,Orijinal,Sleep stage W,1985
+SC408,SC4081,Orijinal,Sleep stage 1,68
+SC408,SC4081,Orijinal,Sleep stage 2,262
+SC408,SC4081,Orijinal,Sleep stage 3,158
+SC408,SC4081,Orijinal,Sleep stage 4,192
+SC408,SC4081,Orijinal,Sleep stage R,131
+SC408,SC4081,Beş sınıf,W,1985
+SC408,SC4081,Beş sınıf,N1,68
+SC408,SC4081,Beş sınıf,N2,262
+SC408,SC4081,Beş sınıf,N3,350
+SC408,SC4081,Beş sınıf,REM,131
+SC408,SC4081,Beş sınıf + 30 dk,W,323
+SC408,SC4081,Beş sınıf + 30 dk,N1,68
+SC408,SC4081,Beş sınıf + 30 dk,N2,262
+SC408,SC4081,Beş sınıf + 30 dk,N3,350
+SC408,SC4081,Beş sınıf + 30 dk,REM,131
+SC408,SC4081,Etiket geçerliliği,Evre atanmış,2796
+SC408,SC4082,Orijinal,Sleep stage W,1724
+SC408,SC4082,Orijinal,Sleep stage 1,39
+SC408,SC4082,Orijinal,Sleep stage 2,329
+SC408,SC4082,Orijinal,Sleep stage 3,84
+SC408,SC4082,Orijinal,Sleep stage 4,198
+SC408,SC4082,Orijinal,Sleep stage R,260
+SC408,SC4082,Beş sınıf,W,1724
+SC408,SC4082,Beş sınıf,N1,39
+SC408,SC4082,Beş sınıf,N2,329
+SC408,SC4082,Beş sınıf,N3,282
+SC408,SC4082,Beş sınıf,REM,260
+SC408,SC4082,Beş sınıf + 30 dk,W,144
+SC408,SC4082,Beş sınıf + 30 dk,N1,39
+SC408,SC4082,Beş sınıf + 30 dk,N2,329
+SC408,SC4082,Beş sınıf + 30 dk,N3,282
+SC408,SC4082,Beş sınıf + 30 dk,REM,260
+SC408,SC4082,Etiket geçerliliği,Evre atanmış,2634
+SC409,SC4091,Orijinal,Sleep stage W,1739
+SC409,SC4091,Orijinal,Sleep stage 1,19
+SC409,SC4091,Orijinal,Sleep stage 2,561
+SC409,SC4091,Orijinal,Sleep stage 3,87
+SC409,SC4091,Orijinal,Sleep stage 4,83
+SC409,SC4091,Orijinal,Sleep stage R,232
+SC409,SC4091,Orijinal,Movement time,11
+SC409,SC4091,Beş sınıf,W,1739
+SC409,SC4091,Beş sınıf,N1,19
+SC409,SC4091,Beş sınıf,N2,561
+SC409,SC4091,Beş sınıf,N3,170
+SC409,SC4091,Beş sınıf,REM,232
+SC409,SC4091,Beş sınıf + 30 dk,W,150
+SC409,SC4091,Beş sınıf + 30 dk,N1,19
+SC409,SC4091,Beş sınıf + 30 dk,N2,561
+SC409,SC4091,Beş sınıf + 30 dk,N3,170
+SC409,SC4091,Beş sınıf + 30 dk,REM,232
+SC409,SC4091,Etiket geçerliliği,Evre atanmış,2721
+SC409,SC4091,Etiket geçerliliği,Movement time,11
+SC409,SC4092,Orijinal,Sleep stage W,1079
+SC409,SC4092,Orijinal,Sleep stage 1,81
+SC409,SC4092,Orijinal,Sleep stage 2,512
+SC409,SC4092,Orijinal,Sleep stage 3,103
+SC409,SC4092,Orijinal,Sleep stage R,265
+SC409,SC4092,Orijinal,Movement time,12
+SC409,SC4092,Orijinal,Sleep stage 4,4
+SC409,SC4092,Orijinal,Sleep stage ?,802
+SC409,SC4092,Beş sınıf,W,1079
+SC409,SC4092,Beş sınıf,N1,81
+SC409,SC4092,Beş sınıf,N2,512
+SC409,SC4092,Beş sınıf,N3,107
+SC409,SC4092,Beş sınıf,REM,265
+SC409,SC4092,Beş sınıf + 30 dk,W,139
+SC409,SC4092,Beş sınıf + 30 dk,N1,81
+SC409,SC4092,Beş sınıf + 30 dk,N2,512
+SC409,SC4092,Beş sınıf + 30 dk,N3,107
+SC409,SC4092,Beş sınıf + 30 dk,REM,265
+SC409,SC4092,Etiket geçerliliği,Evre atanmış,2044
+SC409,SC4092,Etiket geçerliliği,Movement time,12
+SC409,SC4092,Etiket geçerliliği,Sleep stage ?,802
+SC410,SC4101,Orijinal,Sleep stage W,1770
+SC410,SC4101,Orijinal,Sleep stage 1,65
+SC410,SC4101,Orijinal,Sleep stage 2,671
+SC410,SC4101,Orijinal,Sleep stage 3,6
+SC410,SC4101,Orijinal,Sleep stage R,207
+SC410,SC4101,Orijinal,Movement time,1
+SC410,SC4101,Beş sınıf,W,1770
+SC410,SC4101,Beş sınıf,N1,65
+SC410,SC4101,Beş sınıf,N2,671
+SC410,SC4101,Beş sınıf,N3,6
+SC410,SC4101,Beş sınıf,REM,207
+SC410,SC4101,Beş sınıf + 30 dk,W,155
+SC410,SC4101,Beş sınıf + 30 dk,N1,65
+SC410,SC4101,Beş sınıf + 30 dk,N2,671
+SC410,SC4101,Beş sınıf + 30 dk,N3,6
+SC410,SC4101,Beş sınıf + 30 dk,REM,207
+SC410,SC4101,Etiket geçerliliği,Evre atanmış,2719
+SC410,SC4101,Etiket geçerliliği,Movement time,1
+SC410,SC4102,Orijinal,Sleep stage W,1909
+SC410,SC4102,Orijinal,Sleep stage 1,117
+SC410,SC4102,Orijinal,Sleep stage 2,607
+SC410,SC4102,Orijinal,Sleep stage 3,25
+SC410,SC4102,Orijinal,Sleep stage R,199
+SC410,SC4102,Orijinal,Movement time,1
+SC410,SC4102,Beş sınıf,W,1909
+SC410,SC4102,Beş sınıf,N1,117
+SC410,SC4102,Beş sınıf,N2,607
+SC410,SC4102,Beş sınıf,N3,25
+SC410,SC4102,Beş sınıf,REM,199
+SC410,SC4102,Beş sınıf + 30 dk,W,144
+SC410,SC4102,Beş sınıf + 30 dk,N1,117
+SC410,SC4102,Beş sınıf + 30 dk,N2,607
+SC410,SC4102,Beş sınıf + 30 dk,N3,25
+SC410,SC4102,Beş sınıf + 30 dk,REM,199
+SC410,SC4102,Etiket geçerliliği,Evre atanmış,2857
+SC410,SC4102,Etiket geçerliliği,Movement time,1
+SC411,SC4111,Orijinal,Sleep stage W,1839
+SC411,SC4111,Orijinal,Sleep stage 1,13
+SC411,SC4111,Orijinal,Sleep stage 2,502
+SC411,SC4111,Orijinal,Sleep stage 3,80
+SC411,SC4111,Orijinal,Sleep stage 4,49
+SC411,SC4111,Orijinal,Sleep stage R,158
+SC411,SC4111,Orijinal,Movement time,1
+SC411,SC4111,Beş sınıf,W,1839
+SC411,SC4111,Beş sınıf,N1,13
+SC411,SC4111,Beş sınıf,N2,502
+SC411,SC4111,Beş sınıf,N3,129
+SC411,SC4111,Beş sınıf,REM,158
+SC411,SC4111,Beş sınıf + 30 dk,W,126
+SC411,SC4111,Beş sınıf + 30 dk,N1,13
+SC411,SC4111,Beş sınıf + 30 dk,N2,502
+SC411,SC4111,Beş sınıf + 30 dk,N3,129
+SC411,SC4111,Beş sınıf + 30 dk,REM,158
+SC411,SC4111,Etiket geçerliliği,Evre atanmış,2641
+SC411,SC4111,Etiket geçerliliği,Movement time,1
+SC411,SC4112,Orijinal,Sleep stage W,2104
+SC411,SC4112,Orijinal,Sleep stage 1,18
+SC411,SC4112,Orijinal,Sleep stage 2,396
+SC411,SC4112,Orijinal,Sleep stage 3,90
+SC411,SC4112,Orijinal,Sleep stage 4,21
+SC411,SC4112,Orijinal,Sleep stage R,151
+SC411,SC4112,Beş sınıf,W,2104
+SC411,SC4112,Beş sınıf,N1,18
+SC411,SC4112,Beş sınıf,N2,396
+SC411,SC4112,Beş sınıf,N3,111
+SC411,SC4112,Beş sınıf,REM,151
+SC411,SC4112,Beş sınıf + 30 dk,W,126
+SC411,SC4112,Beş sınıf + 30 dk,N1,18
+SC411,SC4112,Beş sınıf + 30 dk,N2,396
+SC411,SC4112,Beş sınıf + 30 dk,N3,111
+SC411,SC4112,Beş sınıf + 30 dk,REM,151
+SC411,SC4112,Etiket geçerliliği,Evre atanmış,2780
+SC412,SC4121,Orijinal,Sleep stage W,1809
+SC412,SC4121,Orijinal,Sleep stage 1,48
+SC412,SC4121,Orijinal,Sleep stage 2,463
+SC412,SC4121,Orijinal,Sleep stage 3,47
+SC412,SC4121,Orijinal,Sleep stage 4,60
+SC412,SC4121,Orijinal,Sleep stage R,258
+SC412,SC4121,Orijinal,Sleep stage ?,101
+SC412,SC4121,Beş sınıf,W,1809
+SC412,SC4121,Beş sınıf,N1,48
+SC412,SC4121,Beş sınıf,N2,463
+SC412,SC4121,Beş sınıf,N3,107
+SC412,SC4121,Beş sınıf,REM,258
+SC412,SC4121,Beş sınıf + 30 dk,W,176
+SC412,SC4121,Beş sınıf + 30 dk,N1,48
+SC412,SC4121,Beş sınıf + 30 dk,N2,463
+SC412,SC4121,Beş sınıf + 30 dk,N3,107
+SC412,SC4121,Beş sınıf + 30 dk,REM,258
+SC412,SC4121,Etiket geçerliliği,Evre atanmış,2685
+SC412,SC4121,Etiket geçerliliği,Sleep stage ?,101
+SC412,SC4122,Orijinal,Sleep stage W,1919
+SC412,SC4122,Orijinal,Sleep stage 1,121
+SC412,SC4122,Orijinal,Sleep stage 2,287
+SC412,SC4122,Orijinal,Sleep stage R,199
+SC412,SC4122,Orijinal,Sleep stage 3,50
+SC412,SC4122,Orijinal,Sleep stage 4,30
+SC412,SC4122,Beş sınıf,W,1919
+SC412,SC4122,Beş sınıf,N1,121
+SC412,SC4122,Beş sınıf,N2,287
+SC412,SC4122,Beş sınıf,REM,199
+SC412,SC4122,Beş sınıf,N3,80
+SC412,SC4122,Beş sınıf + 30 dk,W,290
+SC412,SC4122,Beş sınıf + 30 dk,N1,121
+SC412,SC4122,Beş sınıf + 30 dk,N2,287
+SC412,SC4122,Beş sınıf + 30 dk,REM,199
+SC412,SC4122,Beş sınıf + 30 dk,N3,80
+SC412,SC4122,Etiket geçerliliği,Evre atanmış,2606
+SC413,SC4131,Orijinal,Sleep stage W,1941
+SC413,SC4131,Orijinal,Sleep stage 1,57
+SC413,SC4131,Orijinal,Sleep stage 2,497
+SC413,SC4131,Orijinal,Sleep stage 3,63
+SC413,SC4131,Orijinal,Sleep stage 4,84
+SC413,SC4131,Orijinal,Sleep stage R,172
+SC413,SC4131,Beş sınıf,W,1941
+SC413,SC4131,Beş sınıf,N1,57
+SC413,SC4131,Beş sınıf,N2,497
+SC413,SC4131,Beş sınıf,N3,147
+SC413,SC4131,Beş sınıf,REM,172
+SC413,SC4131,Beş sınıf + 30 dk,W,155
+SC413,SC4131,Beş sınıf + 30 dk,N1,57
+SC413,SC4131,Beş sınıf + 30 dk,N2,497
+SC413,SC4131,Beş sınıf + 30 dk,N3,147
+SC413,SC4131,Beş sınıf + 30 dk,REM,172
+SC413,SC4131,Etiket geçerliliği,Evre atanmış,2814
+SC414,SC4141,Orijinal,Sleep stage W,1939
+SC414,SC4141,Orijinal,Sleep stage 1,29
+SC414,SC4141,Orijinal,Sleep stage 2,404
+SC414,SC4141,Orijinal,Sleep stage 3,88
+SC414,SC4141,Orijinal,Sleep stage 4,63
+SC414,SC4141,Orijinal,Sleep stage R,233
+SC414,SC4141,Beş sınıf,W,1939
+SC414,SC4141,Beş sınıf,N1,29
+SC414,SC4141,Beş sınıf,N2,404
+SC414,SC4141,Beş sınıf,N3,151
+SC414,SC4141,Beş sınıf,REM,233
+SC414,SC4141,Beş sınıf + 30 dk,W,187
+SC414,SC4141,Beş sınıf + 30 dk,N1,29
+SC414,SC4141,Beş sınıf + 30 dk,N2,404
+SC414,SC4141,Beş sınıf + 30 dk,N3,151
+SC414,SC4141,Beş sınıf + 30 dk,REM,233
+SC414,SC4141,Etiket geçerliliği,Evre atanmış,2756
+SC414,SC4142,Orijinal,Sleep stage W,2003
+SC414,SC4142,Orijinal,Sleep stage 1,27
+SC414,SC4142,Orijinal,Sleep stage 2,386
+SC414,SC4142,Orijinal,Sleep stage 3,67
+SC414,SC4142,Orijinal,Sleep stage 4,78
+SC414,SC4142,Orijinal,Sleep stage R,213
+SC414,SC4142,Beş sınıf,W,2003
+SC414,SC4142,Beş sınıf,N1,27
+SC414,SC4142,Beş sınıf,N2,386
+SC414,SC4142,Beş sınıf,N3,145
+SC414,SC4142,Beş sınıf,REM,213
+SC414,SC4142,Beş sınıf + 30 dk,W,181
+SC414,SC4142,Beş sınıf + 30 dk,N1,27
+SC414,SC4142,Beş sınıf + 30 dk,N2,386
+SC414,SC4142,Beş sınıf + 30 dk,N3,145
+SC414,SC4142,Beş sınıf + 30 dk,REM,213
+SC414,SC4142,Etiket geçerliliği,Evre atanmış,2774
+SC415,SC4151,Orijinal,Sleep stage W,1836
+SC415,SC4151,Orijinal,Sleep stage 1,41
+SC415,SC4151,Orijinal,Sleep stage 2,354
+SC415,SC4151,Orijinal,Movement time,4
+SC415,SC4151,Orijinal,Sleep stage 3,114
+SC415,SC4151,Orijinal,Sleep stage R,208
+SC415,SC4151,Orijinal,Sleep stage 4,63
+SC415,SC4151,Beş sınıf,W,1836
+SC415,SC4151,Beş sınıf,N1,41
+SC415,SC4151,Beş sınıf,N2,354
+SC415,SC4151,Beş sınıf,N3,177
+SC415,SC4151,Beş sınıf,REM,208
+SC415,SC4151,Beş sınıf + 30 dk,W,172
+SC415,SC4151,Beş sınıf + 30 dk,N1,41
+SC415,SC4151,Beş sınıf + 30 dk,N2,354
+SC415,SC4151,Beş sınıf + 30 dk,N3,177
+SC415,SC4151,Beş sınıf + 30 dk,REM,208
+SC415,SC4151,Etiket geçerliliği,Evre atanmış,2616
+SC415,SC4151,Etiket geçerliliği,Movement time,4
+SC415,SC4152,Orijinal,Sleep stage W,1904
+SC415,SC4152,Orijinal,Sleep stage 1,47
+SC415,SC4152,Orijinal,Sleep stage 2,438
+SC415,SC4152,Orijinal,Sleep stage R,292
+SC415,SC4152,Orijinal,Sleep stage 3,113
+SC415,SC4152,Orijinal,Sleep stage 4,65
+SC415,SC4152,Orijinal,Movement time,5
+SC415,SC4152,Beş sınıf,W,1904
+SC415,SC4152,Beş sınıf,N1,47
+SC415,SC4152,Beş sınıf,N2,438
+SC415,SC4152,Beş sınıf,REM,292
+SC415,SC4152,Beş sınıf,N3,178
+SC415,SC4152,Beş sınıf + 30 dk,W,807
+SC415,SC4152,Beş sınıf + 30 dk,N1,47
+SC415,SC4152,Beş sınıf + 30 dk,N2,438
+SC415,SC4152,Beş sınıf + 30 dk,REM,292
+SC415,SC4152,Beş sınıf + 30 dk,N3,178
+SC415,SC4152,Etiket geçerliliği,Evre atanmış,2859
+SC415,SC4152,Etiket geçerliliği,Movement time,5
+SC416,SC4161,Orijinal,Sleep stage W,1693
+SC416,SC4161,Orijinal,Sleep stage 1,55
+SC416,SC4161,Orijinal,Sleep stage 2,448
+SC416,SC4161,Orijinal,Sleep stage 3,123
+SC416,SC4161,Orijinal,Sleep stage 4,42
+SC416,SC4161,Orijinal,Sleep stage R,260
+SC416,SC4161,Orijinal,Movement time,5
+SC416,SC4161,Beş sınıf,W,1693
+SC416,SC4161,Beş sınıf,N1,55
+SC416,SC4161,Beş sınıf,N2,448
+SC416,SC4161,Beş sınıf,N3,165
+SC416,SC4161,Beş sınıf,REM,260
+SC416,SC4161,Beş sınıf + 30 dk,W,216
+SC416,SC4161,Beş sınıf + 30 dk,N1,55
+SC416,SC4161,Beş sınıf + 30 dk,N2,448
+SC416,SC4161,Beş sınıf + 30 dk,N3,165
+SC416,SC4161,Beş sınıf + 30 dk,REM,260
+SC416,SC4161,Etiket geçerliliği,Evre atanmış,2621
+SC416,SC4161,Etiket geçerliliği,Movement time,5
+SC416,SC4162,Orijinal,Sleep stage W,1926
+SC416,SC4162,Orijinal,Sleep stage 1,42
+SC416,SC4162,Orijinal,Sleep stage 2,459
+SC416,SC4162,Orijinal,Sleep stage 3,97
+SC416,SC4162,Orijinal,Sleep stage 4,31
+SC416,SC4162,Orijinal,Sleep stage R,195
+SC416,SC4162,Orijinal,Movement time,2
+SC416,SC4162,Beş sınıf,W,1926
+SC416,SC4162,Beş sınıf,N1,42
+SC416,SC4162,Beş sınıf,N2,459
+SC416,SC4162,Beş sınıf,N3,128
+SC416,SC4162,Beş sınıf,REM,195
+SC416,SC4162,Beş sınıf + 30 dk,W,179
+SC416,SC4162,Beş sınıf + 30 dk,N1,42
+SC416,SC4162,Beş sınıf + 30 dk,N2,459
+SC416,SC4162,Beş sınıf + 30 dk,N3,128
+SC416,SC4162,Beş sınıf + 30 dk,REM,195
+SC416,SC4162,Etiket geçerliliği,Evre atanmış,2750
+SC416,SC4162,Etiket geçerliliği,Movement time,2
+SC417,SC4171,Orijinal,Sleep stage W,1915
+SC417,SC4171,Orijinal,Sleep stage 1,21
+SC417,SC4171,Orijinal,Sleep stage 2,328
+SC417,SC4171,Orijinal,Sleep stage 3,175
+SC417,SC4171,Orijinal,Sleep stage 4,40
+SC417,SC4171,Orijinal,Movement time,1
+SC417,SC4171,Orijinal,Sleep stage R,262
+SC417,SC4171,Beş sınıf,W,1915
+SC417,SC4171,Beş sınıf,N1,21
+SC417,SC4171,Beş sınıf,N2,328
+SC417,SC4171,Beş sınıf,N3,215
+SC417,SC4171,Beş sınıf,REM,262
+SC417,SC4171,Beş sınıf + 30 dk,W,176
+SC417,SC4171,Beş sınıf + 30 dk,N1,21
+SC417,SC4171,Beş sınıf + 30 dk,N2,328
+SC417,SC4171,Beş sınıf + 30 dk,N3,215
+SC417,SC4171,Beş sınıf + 30 dk,REM,262
+SC417,SC4171,Etiket geçerliliği,Evre atanmış,2741
+SC417,SC4171,Etiket geçerliliği,Movement time,1
+SC417,SC4172,Orijinal,Sleep stage W,1636
+SC417,SC4172,Orijinal,Sleep stage 2,687
+SC417,SC4172,Orijinal,Sleep stage 3,139
+SC417,SC4172,Orijinal,Sleep stage 4,49
+SC417,SC4172,Orijinal,Sleep stage 1,44
+SC417,SC4172,Orijinal,Movement time,4
+SC417,SC4172,Orijinal,Sleep stage R,165
+SC417,SC4172,Beş sınıf,W,1636
+SC417,SC4172,Beş sınıf,N2,687
+SC417,SC4172,Beş sınıf,N3,188
+SC417,SC4172,Beş sınıf,N1,44
+SC417,SC4172,Beş sınıf,REM,165
+SC417,SC4172,Beş sınıf + 30 dk,W,689
+SC417,SC4172,Beş sınıf + 30 dk,N2,687
+SC417,SC4172,Beş sınıf + 30 dk,N3,188
+SC417,SC4172,Beş sınıf + 30 dk,N1,44
+SC417,SC4172,Beş sınıf + 30 dk,REM,165
+SC417,SC4172,Etiket geçerliliği,Evre atanmış,2720
+SC417,SC4172,Etiket geçerliliği,Movement time,4
+SC418,SC4181,Orijinal,Sleep stage W,1930
+SC418,SC4181,Orijinal,Sleep stage 1,29
+SC418,SC4181,Orijinal,Sleep stage 2,388
+SC418,SC4181,Orijinal,Sleep stage 3,152
+SC418,SC4181,Orijinal,Sleep stage 4,139
+SC418,SC4181,Orijinal,Sleep stage R,118
+SC418,SC4181,Beş sınıf,W,1930
+SC418,SC4181,Beş sınıf,N1,29
+SC418,SC4181,Beş sınıf,N2,388
+SC418,SC4181,Beş sınıf,N3,291
+SC418,SC4181,Beş sınıf,REM,118
+SC418,SC4181,Beş sınıf + 30 dk,W,138
+SC418,SC4181,Beş sınıf + 30 dk,N1,29
+SC418,SC4181,Beş sınıf + 30 dk,N2,388
+SC418,SC4181,Beş sınıf + 30 dk,N3,291
+SC418,SC4181,Beş sınıf + 30 dk,REM,118
+SC418,SC4181,Etiket geçerliliği,Evre atanmış,2756
+SC418,SC4182,Orijinal,Sleep stage W,2069
+SC418,SC4182,Orijinal,Sleep stage 1,151
+SC418,SC4182,Orijinal,Sleep stage 2,290
+SC418,SC4182,Orijinal,Sleep stage 3,102
+SC418,SC4182,Orijinal,Sleep stage 4,114
+SC418,SC4182,Orijinal,Sleep stage R,116
+SC418,SC4182,Beş sınıf,W,2069
+SC418,SC4182,Beş sınıf,N1,151
+SC418,SC4182,Beş sınıf,N2,290
+SC418,SC4182,Beş sınıf,N3,216
+SC418,SC4182,Beş sınıf,REM,116
+SC418,SC4182,Beş sınıf + 30 dk,W,147
+SC418,SC4182,Beş sınıf + 30 dk,N1,151
+SC418,SC4182,Beş sınıf + 30 dk,N2,290
+SC418,SC4182,Beş sınıf + 30 dk,N3,216
+SC418,SC4182,Beş sınıf + 30 dk,REM,116
+SC418,SC4182,Etiket geçerliliği,Evre atanmış,2842
+SC419,SC4191,Orijinal,Sleep stage W,1427
+SC419,SC4191,Orijinal,Sleep stage 1,118
+SC419,SC4191,Orijinal,Sleep stage 2,833
+SC419,SC4191,Orijinal,Sleep stage 3,80
+SC419,SC4191,Orijinal,Sleep stage 4,30
+SC419,SC4191,Orijinal,Sleep stage R,286
+SC419,SC4191,Beş sınıf,W,1427
+SC419,SC4191,Beş sınıf,N1,118
+SC419,SC4191,Beş sınıf,N2,833
+SC419,SC4191,Beş sınıf,N3,110
+SC419,SC4191,Beş sınıf,REM,286
+SC419,SC4191,Beş sınıf + 30 dk,W,188
+SC419,SC4191,Beş sınıf + 30 dk,N1,118
+SC419,SC4191,Beş sınıf + 30 dk,N2,833
+SC419,SC4191,Beş sınıf + 30 dk,N3,110
+SC419,SC4191,Beş sınıf + 30 dk,REM,286
+SC419,SC4191,Etiket geçerliliği,Evre atanmış,2774
+SC419,SC4192,Orijinal,Sleep stage W,1707
+SC419,SC4192,Orijinal,Sleep stage 1,72
+SC419,SC4192,Orijinal,Sleep stage 2,434
+SC419,SC4192,Orijinal,Sleep stage 3,59
+SC419,SC4192,Orijinal,Sleep stage 4,1
+SC419,SC4192,Orijinal,Sleep stage R,332
+SC419,SC4192,Orijinal,Movement time,5
+SC419,SC4192,Beş sınıf,W,1707
+SC419,SC4192,Beş sınıf,N1,72
+SC419,SC4192,Beş sınıf,N2,434
+SC419,SC4192,Beş sınıf,N3,60
+SC419,SC4192,Beş sınıf,REM,332
+SC419,SC4192,Beş sınıf + 30 dk,W,376
+SC419,SC4192,Beş sınıf + 30 dk,N1,72
+SC419,SC4192,Beş sınıf + 30 dk,N2,434
+SC419,SC4192,Beş sınıf + 30 dk,N3,60
+SC419,SC4192,Beş sınıf + 30 dk,REM,332
+SC419,SC4192,Etiket geçerliliği,Evre atanmış,2605
+SC419,SC4192,Etiket geçerliliği,Movement time,5
+SC420,SC4201,Orijinal,Sleep stage W,2044
+SC420,SC4201,Orijinal,Sleep stage 1,39
+SC420,SC4201,Orijinal,Sleep stage 2,539
+SC420,SC4201,Orijinal,Sleep stage 3,4
+SC420,SC4201,Orijinal,Sleep stage R,177
+SC420,SC4201,Orijinal,Movement time,1
+SC420,SC4201,Beş sınıf,W,2044
+SC420,SC4201,Beş sınıf,N1,39
+SC420,SC4201,Beş sınıf,N2,539
+SC420,SC4201,Beş sınıf,N3,4
+SC420,SC4201,Beş sınıf,REM,177
+SC420,SC4201,Beş sınıf + 30 dk,W,263
+SC420,SC4201,Beş sınıf + 30 dk,N1,39
+SC420,SC4201,Beş sınıf + 30 dk,N2,539
+SC420,SC4201,Beş sınıf + 30 dk,N3,4
+SC420,SC4201,Beş sınıf + 30 dk,REM,177
+SC420,SC4201,Etiket geçerliliği,Evre atanmış,2803
+SC420,SC4201,Etiket geçerliliği,Movement time,1
+SC420,SC4202,Orijinal,Sleep stage W,1864
+SC420,SC4202,Orijinal,Sleep stage 1,120
+SC420,SC4202,Orijinal,Sleep stage 2,479
+SC420,SC4202,Orijinal,Sleep stage R,207
+SC420,SC4202,Beş sınıf,W,1864
+SC420,SC4202,Beş sınıf,N1,120
+SC420,SC4202,Beş sınıf,N2,479
+SC420,SC4202,Beş sınıf,REM,207
+SC420,SC4202,Beş sınıf + 30 dk,W,215
+SC420,SC4202,Beş sınıf + 30 dk,N1,120
+SC420,SC4202,Beş sınıf + 30 dk,N2,479
+SC420,SC4202,Beş sınıf + 30 dk,REM,207
+SC420,SC4202,Etiket geçerliliği,Evre atanmış,2670
+SC421,SC4211,Orijinal,Sleep stage W,1972
+SC421,SC4211,Orijinal,Sleep stage 1,106
+SC421,SC4211,Orijinal,Sleep stage 2,527
+SC421,SC4211,Orijinal,Sleep stage 3,49
+SC421,SC4211,Orijinal,Movement time,5
+SC421,SC4211,Orijinal,Sleep stage R,151
+SC421,SC4211,Beş sınıf,W,1972
+SC421,SC4211,Beş sınıf,N1,106
+SC421,SC4211,Beş sınıf,N2,527
+SC421,SC4211,Beş sınıf,N3,49
+SC421,SC4211,Beş sınıf,REM,151
+SC421,SC4211,Beş sınıf + 30 dk,W,745
+SC421,SC4211,Beş sınıf + 30 dk,N1,106
+SC421,SC4211,Beş sınıf + 30 dk,N2,527
+SC421,SC4211,Beş sınıf + 30 dk,N3,49
+SC421,SC4211,Beş sınıf + 30 dk,REM,151
+SC421,SC4211,Etiket geçerliliği,Evre atanmış,2805
+SC421,SC4211,Etiket geçerliliği,Movement time,5
+SC421,SC4212,Orijinal,Sleep stage W,2075
+SC421,SC4212,Orijinal,Sleep stage 1,87
+SC421,SC4212,Orijinal,Sleep stage 2,402
+SC421,SC4212,Orijinal,Sleep stage 3,43
+SC421,SC4212,Orijinal,Sleep stage R,87
+SC421,SC4212,Beş sınıf,W,2075
+SC421,SC4212,Beş sınıf,N1,87
+SC421,SC4212,Beş sınıf,N2,402
+SC421,SC4212,Beş sınıf,N3,43
+SC421,SC4212,Beş sınıf,REM,87
+SC421,SC4212,Beş sınıf + 30 dk,W,189
+SC421,SC4212,Beş sınıf + 30 dk,N1,87
+SC421,SC4212,Beş sınıf + 30 dk,N2,402
+SC421,SC4212,Beş sınıf + 30 dk,N3,43
+SC421,SC4212,Beş sınıf + 30 dk,REM,87
+SC421,SC4212,Etiket geçerliliği,Evre atanmış,2694
+SC422,SC4221,Orijinal,Sleep stage W,1774
+SC422,SC4221,Orijinal,Sleep stage 1,221
+SC422,SC4221,Orijinal,Sleep stage 2,461
+SC422,SC4221,Orijinal,Sleep stage 3,60
+SC422,SC4221,Orijinal,Sleep stage 4,2
+SC422,SC4221,Orijinal,Sleep stage R,182
+SC422,SC4221,Beş sınıf,W,1774
+SC422,SC4221,Beş sınıf,N1,221
+SC422,SC4221,Beş sınıf,N2,461
+SC422,SC4221,Beş sınıf,N3,62
+SC422,SC4221,Beş sınıf,REM,182
+SC422,SC4221,Beş sınıf + 30 dk,W,173
+SC422,SC4221,Beş sınıf + 30 dk,N1,221
+SC422,SC4221,Beş sınıf + 30 dk,N2,461
+SC422,SC4221,Beş sınıf + 30 dk,N3,62
+SC422,SC4221,Beş sınıf + 30 dk,REM,182
+SC422,SC4221,Etiket geçerliliği,Evre atanmış,2700
+SC422,SC4222,Orijinal,Sleep stage W,1819
+SC422,SC4222,Orijinal,Sleep stage 1,90
+SC422,SC4222,Orijinal,Sleep stage 2,497
+SC422,SC4222,Orijinal,Sleep stage 3,87
+SC422,SC4222,Orijinal,Sleep stage 4,47
+SC422,SC4222,Orijinal,Sleep stage R,220
+SC422,SC4222,Beş sınıf,W,1819
+SC422,SC4222,Beş sınıf,N1,90
+SC422,SC4222,Beş sınıf,N2,497
+SC422,SC4222,Beş sınıf,N3,134
+SC422,SC4222,Beş sınıf,REM,220
+SC422,SC4222,Beş sınıf + 30 dk,W,167
+SC422,SC4222,Beş sınıf + 30 dk,N1,90
+SC422,SC4222,Beş sınıf + 30 dk,N2,497
+SC422,SC4222,Beş sınıf + 30 dk,N3,134
+SC422,SC4222,Beş sınıf + 30 dk,REM,220
+SC422,SC4222,Etiket geçerliliği,Evre atanmış,2760
+SC423,SC4231,Orijinal,Sleep stage W,1966
+SC423,SC4231,Orijinal,Sleep stage 1,139
+SC423,SC4231,Orijinal,Sleep stage 2,414
+SC423,SC4231,Orijinal,Sleep stage 3,12
+SC423,SC4231,Orijinal,Sleep stage R,212
+SC423,SC4231,Orijinal,Movement time,3
+SC423,SC4231,Beş sınıf,W,1966
+SC423,SC4231,Beş sınıf,N1,139
+SC423,SC4231,Beş sınıf,N2,414
+SC423,SC4231,Beş sınıf,N3,12
+SC423,SC4231,Beş sınıf,REM,212
+SC423,SC4231,Beş sınıf + 30 dk,W,127
+SC423,SC4231,Beş sınıf + 30 dk,N1,139
+SC423,SC4231,Beş sınıf + 30 dk,N2,414
+SC423,SC4231,Beş sınıf + 30 dk,N3,12
+SC423,SC4231,Beş sınıf + 30 dk,REM,212
+SC423,SC4231,Etiket geçerliliği,Evre atanmış,2743
+SC423,SC4231,Etiket geçerliliği,Movement time,3
+SC423,SC4232,Orijinal,Sleep stage W,1822
+SC423,SC4232,Orijinal,Sleep stage 1,382
+SC423,SC4232,Orijinal,Sleep stage 2,213
+SC423,SC4232,Orijinal,Sleep stage R,217
+SC423,SC4232,Orijinal,Sleep stage 3,1
+SC423,SC4232,Orijinal,Movement time,5
+SC423,SC4232,Beş sınıf,W,1822
+SC423,SC4232,Beş sınıf,N1,382
+SC423,SC4232,Beş sınıf,N2,213
+SC423,SC4232,Beş sınıf,REM,217
+SC423,SC4232,Beş sınıf,N3,1
+SC423,SC4232,Beş sınıf + 30 dk,W,916
+SC423,SC4232,Beş sınıf + 30 dk,N1,382
+SC423,SC4232,Beş sınıf + 30 dk,N2,213
+SC423,SC4232,Beş sınıf + 30 dk,REM,217
+SC423,SC4232,Beş sınıf + 30 dk,N3,1
+SC423,SC4232,Etiket geçerliliği,Evre atanmış,2635
+SC423,SC4232,Etiket geçerliliği,Movement time,5
+SC424,SC4241,Orijinal,Sleep stage W,1873
+SC424,SC4241,Orijinal,Sleep stage 1,85
+SC424,SC4241,Orijinal,Sleep stage 2,514
+SC424,SC4241,Orijinal,Sleep stage 3,44
+SC424,SC4241,Orijinal,Sleep stage R,184
+SC424,SC4241,Orijinal,Movement time,2
+SC424,SC4241,Beş sınıf,W,1873
+SC424,SC4241,Beş sınıf,N1,85
+SC424,SC4241,Beş sınıf,N2,514
+SC424,SC4241,Beş sınıf,N3,44
+SC424,SC4241,Beş sınıf,REM,184
+SC424,SC4241,Beş sınıf + 30 dk,W,846
+SC424,SC4241,Beş sınıf + 30 dk,N1,85
+SC424,SC4241,Beş sınıf + 30 dk,N2,514
+SC424,SC4241,Beş sınıf + 30 dk,N3,44
+SC424,SC4241,Beş sınıf + 30 dk,REM,184
+SC424,SC4241,Etiket geçerliliği,Evre atanmış,2700
+SC424,SC4241,Etiket geçerliliği,Movement time,2
+SC424,SC4242,Orijinal,Sleep stage W,1879
+SC424,SC4242,Orijinal,Sleep stage 1,94
+SC424,SC4242,Orijinal,Sleep stage 2,556
+SC424,SC4242,Orijinal,Sleep stage 3,5
+SC424,SC4242,Orijinal,Sleep stage R,176
+SC424,SC4242,Beş sınıf,W,1879
+SC424,SC4242,Beş sınıf,N1,94
+SC424,SC4242,Beş sınıf,N2,556
+SC424,SC4242,Beş sınıf,N3,5
+SC424,SC4242,Beş sınıf,REM,176
+SC424,SC4242,Beş sınıf + 30 dk,W,944
+SC424,SC4242,Beş sınıf + 30 dk,N1,94
+SC424,SC4242,Beş sınıf + 30 dk,N2,556
+SC424,SC4242,Beş sınıf + 30 dk,N3,5
+SC424,SC4242,Beş sınıf + 30 dk,REM,176
+SC424,SC4242,Etiket geçerliliği,Evre atanmış,2710
+SC425,SC4251,Orijinal,Sleep stage W,1921
+SC425,SC4251,Orijinal,Sleep stage 1,102
+SC425,SC4251,Orijinal,Sleep stage 2,569
+SC425,SC4251,Orijinal,Sleep stage 3,22
+SC425,SC4251,Orijinal,Sleep stage R,146
+SC425,SC4251,Beş sınıf,W,1921
+SC425,SC4251,Beş sınıf,N1,102
+SC425,SC4251,Beş sınıf,N2,569
+SC425,SC4251,Beş sınıf,N3,22
+SC425,SC4251,Beş sınıf,REM,146
+SC425,SC4251,Beş sınıf + 30 dk,W,133
+SC425,SC4251,Beş sınıf + 30 dk,N1,102
+SC425,SC4251,Beş sınıf + 30 dk,N2,569
+SC425,SC4251,Beş sınıf + 30 dk,N3,22
+SC425,SC4251,Beş sınıf + 30 dk,REM,146
+SC425,SC4251,Etiket geçerliliği,Evre atanmış,2760
+SC425,SC4252,Orijinal,Sleep stage W,1855
+SC425,SC4252,Orijinal,Sleep stage 1,113
+SC425,SC4252,Orijinal,Sleep stage 2,425
+SC425,SC4252,Orijinal,Sleep stage 3,90
+SC425,SC4252,Orijinal,Sleep stage 4,8
+SC425,SC4252,Orijinal,Movement time,1
+SC425,SC4252,Orijinal,Sleep stage R,174
+SC425,SC4252,Beş sınıf,W,1855
+SC425,SC4252,Beş sınıf,N1,113
+SC425,SC4252,Beş sınıf,N2,425
+SC425,SC4252,Beş sınıf,N3,98
+SC425,SC4252,Beş sınıf,REM,174
+SC425,SC4252,Beş sınıf + 30 dk,W,210
+SC425,SC4252,Beş sınıf + 30 dk,N1,113
+SC425,SC4252,Beş sınıf + 30 dk,N2,425
+SC425,SC4252,Beş sınıf + 30 dk,N3,98
+SC425,SC4252,Beş sınıf + 30 dk,REM,174
+SC425,SC4252,Etiket geçerliliği,Evre atanmış,2665
+SC425,SC4252,Etiket geçerliliği,Movement time,1
+SC426,SC4261,Orijinal,Sleep stage W,1830
+SC426,SC4261,Orijinal,Sleep stage 1,245
+SC426,SC4261,Orijinal,Sleep stage 2,405
+SC426,SC4261,Orijinal,Sleep stage 3,85
+SC426,SC4261,Orijinal,Sleep stage R,226
+SC426,SC4261,Orijinal,Sleep stage 4,9
+SC426,SC4261,Beş sınıf,W,1830
+SC426,SC4261,Beş sınıf,N1,245
+SC426,SC4261,Beş sınıf,N2,405
+SC426,SC4261,Beş sınıf,N3,94
+SC426,SC4261,Beş sınıf,REM,226
+SC426,SC4261,Beş sınıf + 30 dk,W,627
+SC426,SC4261,Beş sınıf + 30 dk,N1,245
+SC426,SC4261,Beş sınıf + 30 dk,N2,405
+SC426,SC4261,Beş sınıf + 30 dk,N3,94
+SC426,SC4261,Beş sınıf + 30 dk,REM,226
+SC426,SC4261,Etiket geçerliliği,Evre atanmış,2800
+SC426,SC4262,Orijinal,Sleep stage W,1907
+SC426,SC4262,Orijinal,Sleep stage 1,77
+SC426,SC4262,Orijinal,Sleep stage 2,464
+SC426,SC4262,Orijinal,Sleep stage 3,73
+SC426,SC4262,Orijinal,Sleep stage R,193
+SC426,SC4262,Orijinal,Sleep stage 4,6
+SC426,SC4262,Beş sınıf,W,1907
+SC426,SC4262,Beş sınıf,N1,77
+SC426,SC4262,Beş sınıf,N2,464
+SC426,SC4262,Beş sınıf,N3,79
+SC426,SC4262,Beş sınıf,REM,193
+SC426,SC4262,Beş sınıf + 30 dk,W,167
+SC426,SC4262,Beş sınıf + 30 dk,N1,77
+SC426,SC4262,Beş sınıf + 30 dk,N2,464
+SC426,SC4262,Beş sınıf + 30 dk,N3,79
+SC426,SC4262,Beş sınıf + 30 dk,REM,193
+SC426,SC4262,Etiket geçerliliği,Evre atanmış,2720
+SC427,SC4271,Orijinal,Sleep stage W,1556
+SC427,SC4271,Orijinal,Sleep stage 1,72
+SC427,SC4271,Orijinal,Sleep stage 2,475
+SC427,SC4271,Orijinal,Sleep stage 3,89
+SC427,SC4271,Orijinal,Sleep stage 4,74
+SC427,SC4271,Orijinal,Sleep stage R,174
+SC427,SC4271,Beş sınıf,W,1556
+SC427,SC4271,Beş sınıf,N1,72
+SC427,SC4271,Beş sınıf,N2,475
+SC427,SC4271,Beş sınıf,N3,163
+SC427,SC4271,Beş sınıf,REM,174
+SC427,SC4271,Beş sınıf + 30 dk,W,168
+SC427,SC4271,Beş sınıf + 30 dk,N1,72
+SC427,SC4271,Beş sınıf + 30 dk,N2,475
+SC427,SC4271,Beş sınıf + 30 dk,N3,163
+SC427,SC4271,Beş sınıf + 30 dk,REM,174
+SC427,SC4271,Etiket geçerliliği,Evre atanmış,2440
+SC427,SC4272,Orijinal,Sleep stage W,2003
+SC427,SC4272,Orijinal,Sleep stage 1,87
+SC427,SC4272,Orijinal,Sleep stage 2,379
+SC427,SC4272,Orijinal,Sleep stage 3,48
+SC427,SC4272,Orijinal,Sleep stage 4,130
+SC427,SC4272,Orijinal,Sleep stage R,223
+SC427,SC4272,Beş sınıf,W,2003
+SC427,SC4272,Beş sınıf,N1,87
+SC427,SC4272,Beş sınıf,N2,379
+SC427,SC4272,Beş sınıf,N3,178
+SC427,SC4272,Beş sınıf,REM,223
+SC427,SC4272,Beş sınıf + 30 dk,W,223
+SC427,SC4272,Beş sınıf + 30 dk,N1,87
+SC427,SC4272,Beş sınıf + 30 dk,N2,379
+SC427,SC4272,Beş sınıf + 30 dk,N3,178
+SC427,SC4272,Beş sınıf + 30 dk,REM,223
+SC427,SC4272,Etiket geçerliliği,Evre atanmış,2870
+SC428,SC4281,Orijinal,Sleep stage W,1854
+SC428,SC4281,Orijinal,Sleep stage 1,76
+SC428,SC4281,Orijinal,Sleep stage 2,530
+SC428,SC4281,Orijinal,Sleep stage 3,98
+SC428,SC4281,Orijinal,Sleep stage 4,61
+SC428,SC4281,Orijinal,Sleep stage R,169
+SC428,SC4281,Beş sınıf,W,1854
+SC428,SC4281,Beş sınıf,N1,76
+SC428,SC4281,Beş sınıf,N2,530
+SC428,SC4281,Beş sınıf,N3,159
+SC428,SC4281,Beş sınıf,REM,169
+SC428,SC4281,Beş sınıf + 30 dk,W,193
+SC428,SC4281,Beş sınıf + 30 dk,N1,76
+SC428,SC4281,Beş sınıf + 30 dk,N2,530
+SC428,SC4281,Beş sınıf + 30 dk,N3,159
+SC428,SC4281,Beş sınıf + 30 dk,REM,169
+SC428,SC4281,Etiket geçerliliği,Evre atanmış,2788
+SC428,SC4282,Orijinal,Sleep stage W,1948
+SC428,SC4282,Orijinal,Sleep stage 1,81
+SC428,SC4282,Orijinal,Sleep stage 2,474
+SC428,SC4282,Orijinal,Sleep stage 3,109
+SC428,SC4282,Orijinal,Sleep stage 4,36
+SC428,SC4282,Orijinal,Sleep stage R,166
+SC428,SC4282,Beş sınıf,W,1948
+SC428,SC4282,Beş sınıf,N1,81
+SC428,SC4282,Beş sınıf,N2,474
+SC428,SC4282,Beş sınıf,N3,145
+SC428,SC4282,Beş sınıf,REM,166
+SC428,SC4282,Beş sınıf + 30 dk,W,204
+SC428,SC4282,Beş sınıf + 30 dk,N1,81
+SC428,SC4282,Beş sınıf + 30 dk,N2,474
+SC428,SC4282,Beş sınıf + 30 dk,N3,145
+SC428,SC4282,Beş sınıf + 30 dk,REM,166
+SC428,SC4282,Etiket geçerliliği,Evre atanmış,2814
+SC429,SC4291,Orijinal,Sleep stage W,1869
+SC429,SC4291,Orijinal,Sleep stage 1,181
+SC429,SC4291,Orijinal,Sleep stage 2,427
+SC429,SC4291,Orijinal,Sleep stage 3,47
+SC429,SC4291,Orijinal,Sleep stage 4,57
+SC429,SC4291,Orijinal,Sleep stage R,175
+SC429,SC4291,Beş sınıf,W,1869
+SC429,SC4291,Beş sınıf,N1,181
+SC429,SC4291,Beş sınıf,N2,427
+SC429,SC4291,Beş sınıf,N3,104
+SC429,SC4291,Beş sınıf,REM,175
+SC429,SC4291,Beş sınıf + 30 dk,W,244
+SC429,SC4291,Beş sınıf + 30 dk,N1,181
+SC429,SC4291,Beş sınıf + 30 dk,N2,427
+SC429,SC4291,Beş sınıf + 30 dk,N3,104
+SC429,SC4291,Beş sınıf + 30 dk,REM,175
+SC429,SC4291,Etiket geçerliliği,Evre atanmış,2756
+SC429,SC4292,Orijinal,Sleep stage W,1935
+SC429,SC4292,Orijinal,Sleep stage 1,49
+SC429,SC4292,Orijinal,Sleep stage 2,457
+SC429,SC4292,Orijinal,Sleep stage 3,60
+SC429,SC4292,Orijinal,Sleep stage 4,86
+SC429,SC4292,Orijinal,Sleep stage R,220
+SC429,SC4292,Orijinal,Movement time,3
+SC429,SC4292,Beş sınıf,W,1935
+SC429,SC4292,Beş sınıf,N1,49
+SC429,SC4292,Beş sınıf,N2,457
+SC429,SC4292,Beş sınıf,N3,146
+SC429,SC4292,Beş sınıf,REM,220
+SC429,SC4292,Beş sınıf + 30 dk,W,733
+SC429,SC4292,Beş sınıf + 30 dk,N1,49
+SC429,SC4292,Beş sınıf + 30 dk,N2,457
+SC429,SC4292,Beş sınıf + 30 dk,N3,146
+SC429,SC4292,Beş sınıf + 30 dk,REM,220
+SC429,SC4292,Etiket geçerliliği,Evre atanmış,2807
+SC429,SC4292,Etiket geçerliliği,Movement time,3
+SC430,SC4301,Orijinal,Sleep stage W,1926
+SC430,SC4301,Orijinal,Sleep stage 1,109
+SC430,SC4301,Orijinal,Sleep stage 2,457
+SC430,SC4301,Orijinal,Sleep stage 3,30
+SC430,SC4301,Orijinal,Sleep stage R,122
+SC430,SC4301,Orijinal,Movement time,2
+SC430,SC4301,Beş sınıf,W,1926
+SC430,SC4301,Beş sınıf,N1,109
+SC430,SC4301,Beş sınıf,N2,457
+SC430,SC4301,Beş sınıf,N3,30
+SC430,SC4301,Beş sınıf,REM,122
+SC430,SC4301,Beş sınıf + 30 dk,W,211
+SC430,SC4301,Beş sınıf + 30 dk,N1,109
+SC430,SC4301,Beş sınıf + 30 dk,N2,457
+SC430,SC4301,Beş sınıf + 30 dk,N3,30
+SC430,SC4301,Beş sınıf + 30 dk,REM,122
+SC430,SC4301,Etiket geçerliliği,Evre atanmış,2644
+SC430,SC4301,Etiket geçerliliği,Movement time,2
+SC430,SC4302,Orijinal,Sleep stage W,2127
+SC430,SC4302,Orijinal,Sleep stage 1,96
+SC430,SC4302,Orijinal,Sleep stage 2,418
+SC430,SC4302,Orijinal,Sleep stage 3,32
+SC430,SC4302,Orijinal,Sleep stage R,135
+SC430,SC4302,Beş sınıf,W,2127
+SC430,SC4302,Beş sınıf,N1,96
+SC430,SC4302,Beş sınıf,N2,418
+SC430,SC4302,Beş sınıf,N3,32
+SC430,SC4302,Beş sınıf,REM,135
+SC430,SC4302,Beş sınıf + 30 dk,W,173
+SC430,SC4302,Beş sınıf + 30 dk,N1,96
+SC430,SC4302,Beş sınıf + 30 dk,N2,418
+SC430,SC4302,Beş sınıf + 30 dk,N3,32
+SC430,SC4302,Beş sınıf + 30 dk,REM,135
+SC430,SC4302,Etiket geçerliliği,Evre atanmış,2808
+SC431,SC4311,Orijinal,Sleep stage W,1974
+SC431,SC4311,Orijinal,Sleep stage 1,79
+SC431,SC4311,Orijinal,Sleep stage 2,362
+SC431,SC4311,Orijinal,Sleep stage 3,82
+SC431,SC4311,Orijinal,Sleep stage 4,31
+SC431,SC4311,Orijinal,Sleep stage R,142
+SC431,SC4311,Beş sınıf,W,1974
+SC431,SC4311,Beş sınıf,N1,79
+SC431,SC4311,Beş sınıf,N2,362
+SC431,SC4311,Beş sınıf,N3,113
+SC431,SC4311,Beş sınıf,REM,142
+SC431,SC4311,Beş sınıf + 30 dk,W,358
+SC431,SC4311,Beş sınıf + 30 dk,N1,79
+SC431,SC4311,Beş sınıf + 30 dk,N2,362
+SC431,SC4311,Beş sınıf + 30 dk,N3,113
+SC431,SC4311,Beş sınıf + 30 dk,REM,142
+SC431,SC4311,Etiket geçerliliği,Evre atanmış,2670
+SC431,SC4312,Orijinal,Sleep stage W,1832
+SC431,SC4312,Orijinal,Sleep stage 1,152
+SC431,SC4312,Orijinal,Sleep stage 2,334
+SC431,SC4312,Orijinal,Sleep stage 3,119
+SC431,SC4312,Orijinal,Sleep stage 4,72
+SC431,SC4312,Orijinal,Sleep stage R,191
+SC431,SC4312,Beş sınıf,W,1832
+SC431,SC4312,Beş sınıf,N1,152
+SC431,SC4312,Beş sınıf,N2,334
+SC431,SC4312,Beş sınıf,N3,191
+SC431,SC4312,Beş sınıf,REM,191
+SC431,SC4312,Beş sınıf + 30 dk,W,313
+SC431,SC4312,Beş sınıf + 30 dk,N1,152
+SC431,SC4312,Beş sınıf + 30 dk,N2,334
+SC431,SC4312,Beş sınıf + 30 dk,N3,191
+SC431,SC4312,Beş sınıf + 30 dk,REM,191
+SC431,SC4312,Etiket geçerliliği,Evre atanmış,2700
+SC432,SC4321,Orijinal,Sleep stage W,1775
+SC432,SC4321,Orijinal,Sleep stage 1,204
+SC432,SC4321,Orijinal,Sleep stage 2,424
+SC432,SC4321,Orijinal,Sleep stage R,286
+SC432,SC4321,Orijinal,Movement time,1
+SC432,SC4321,Beş sınıf,W,1775
+SC432,SC4321,Beş sınıf,N1,204
+SC432,SC4321,Beş sınıf,N2,424
+SC432,SC4321,Beş sınıf,REM,286
+SC432,SC4321,Beş sınıf + 30 dk,W,646
+SC432,SC4321,Beş sınıf + 30 dk,N1,204
+SC432,SC4321,Beş sınıf + 30 dk,N2,424
+SC432,SC4321,Beş sınıf + 30 dk,REM,286
+SC432,SC4321,Etiket geçerliliği,Evre atanmış,2689
+SC432,SC4321,Etiket geçerliliği,Movement time,1
+SC432,SC4322,Orijinal,Sleep stage W,1755
+SC432,SC4322,Orijinal,Sleep stage 1,144
+SC432,SC4322,Orijinal,Sleep stage 2,475
+SC432,SC4322,Orijinal,Sleep stage R,241
+SC432,SC4322,Orijinal,Sleep stage 3,1
+SC432,SC4322,Beş sınıf,W,1755
+SC432,SC4322,Beş sınıf,N1,144
+SC432,SC4322,Beş sınıf,N2,475
+SC432,SC4322,Beş sınıf,REM,241
+SC432,SC4322,Beş sınıf,N3,1
+SC432,SC4322,Beş sınıf + 30 dk,W,160
+SC432,SC4322,Beş sınıf + 30 dk,N1,144
+SC432,SC4322,Beş sınıf + 30 dk,N2,475
+SC432,SC4322,Beş sınıf + 30 dk,REM,241
+SC432,SC4322,Beş sınıf + 30 dk,N3,1
+SC432,SC4322,Etiket geçerliliği,Evre atanmış,2616
+SC433,SC4331,Orijinal,Sleep stage W,1976
+SC433,SC4331,Orijinal,Sleep stage 1,212
+SC433,SC4331,Orijinal,Sleep stage 2,453
+SC433,SC4331,Orijinal,Sleep stage R,168
+SC433,SC4331,Orijinal,Movement time,1
+SC433,SC4331,Beş sınıf,W,1976
+SC433,SC4331,Beş sınıf,N1,212
+SC433,SC4331,Beş sınıf,N2,453
+SC433,SC4331,Beş sınıf,REM,168
+SC433,SC4331,Beş sınıf + 30 dk,W,1055
+SC433,SC4331,Beş sınıf + 30 dk,N1,212
+SC433,SC4331,Beş sınıf + 30 dk,N2,453
+SC433,SC4331,Beş sınıf + 30 dk,REM,168
+SC433,SC4331,Etiket geçerliliği,Evre atanmış,2809
+SC433,SC4331,Etiket geçerliliği,Movement time,1
+SC433,SC4332,Orijinal,Sleep stage W,1881
+SC433,SC4332,Orijinal,Sleep stage 1,91
+SC433,SC4332,Orijinal,Sleep stage 2,648
+SC433,SC4332,Orijinal,Sleep stage R,138
+SC433,SC4332,Orijinal,Movement time,2
+SC433,SC4332,Beş sınıf,W,1881
+SC433,SC4332,Beş sınıf,N1,91
+SC433,SC4332,Beş sınıf,N2,648
+SC433,SC4332,Beş sınıf,REM,138
+SC433,SC4332,Beş sınıf + 30 dk,W,435
+SC433,SC4332,Beş sınıf + 30 dk,N1,91
+SC433,SC4332,Beş sınıf + 30 dk,N2,648
+SC433,SC4332,Beş sınıf + 30 dk,REM,138
+SC433,SC4332,Etiket geçerliliği,Evre atanmış,2758
+SC433,SC4332,Etiket geçerliliği,Movement time,2
+SC434,SC4341,Orijinal,Sleep stage W,1867
+SC434,SC4341,Orijinal,Sleep stage 1,150
+SC434,SC4341,Orijinal,Sleep stage 2,561
+SC434,SC4341,Orijinal,Sleep stage R,172
+SC434,SC4341,Beş sınıf,W,1867
+SC434,SC4341,Beş sınıf,N1,150
+SC434,SC4341,Beş sınıf,N2,561
+SC434,SC4341,Beş sınıf,REM,172
+SC434,SC4341,Beş sınıf + 30 dk,W,618
+SC434,SC4341,Beş sınıf + 30 dk,N1,150
+SC434,SC4341,Beş sınıf + 30 dk,N2,561
+SC434,SC4341,Beş sınıf + 30 dk,REM,172
+SC434,SC4341,Etiket geçerliliği,Evre atanmış,2750
+SC434,SC4342,Orijinal,Sleep stage W,1892
+SC434,SC4342,Orijinal,Sleep stage 1,136
+SC434,SC4342,Orijinal,Sleep stage 2,596
+SC434,SC4342,Orijinal,Sleep stage R,166
+SC434,SC4342,Beş sınıf,W,1892
+SC434,SC4342,Beş sınıf,N1,136
+SC434,SC4342,Beş sınıf,N2,596
+SC434,SC4342,Beş sınıf,REM,166
+SC434,SC4342,Beş sınıf + 30 dk,W,684
+SC434,SC4342,Beş sınıf + 30 dk,N1,136
+SC434,SC4342,Beş sınıf + 30 dk,N2,596
+SC434,SC4342,Beş sınıf + 30 dk,REM,166
+SC434,SC4342,Etiket geçerliliği,Evre atanmış,2790
+SC435,SC4351,Orijinal,Sleep stage W,2085
+SC435,SC4351,Orijinal,Sleep stage 1,78
+SC435,SC4351,Orijinal,Sleep stage 2,419
+SC435,SC4351,Orijinal,Sleep stage 3,104
+SC435,SC4351,Orijinal,Sleep stage R,24
+SC435,SC4351,Beş sınıf,W,2085
+SC435,SC4351,Beş sınıf,N1,78
+SC435,SC4351,Beş sınıf,N2,419
+SC435,SC4351,Beş sınıf,N3,104
+SC435,SC4351,Beş sınıf,REM,24
+SC435,SC4351,Beş sınıf + 30 dk,W,351
+SC435,SC4351,Beş sınıf + 30 dk,N1,78
+SC435,SC4351,Beş sınıf + 30 dk,N2,419
+SC435,SC4351,Beş sınıf + 30 dk,N3,104
+SC435,SC4351,Beş sınıf + 30 dk,REM,24
+SC435,SC4351,Etiket geçerliliği,Evre atanmış,2710
+SC435,SC4352,Orijinal,Sleep stage W,1789
+SC435,SC4352,Orijinal,Sleep stage 1,66
+SC435,SC4352,Orijinal,Sleep stage 2,498
+SC435,SC4352,Orijinal,Sleep stage 3,100
+SC435,SC4352,Orijinal,Sleep stage 4,5
+SC435,SC4352,Orijinal,Movement time,2
+SC435,SC4352,Orijinal,Sleep stage R,72
+SC435,SC4352,Beş sınıf,W,1789
+SC435,SC4352,Beş sınıf,N1,66
+SC435,SC4352,Beş sınıf,N2,498
+SC435,SC4352,Beş sınıf,N3,105
+SC435,SC4352,Beş sınıf,REM,72
+SC435,SC4352,Beş sınıf + 30 dk,W,222
+SC435,SC4352,Beş sınıf + 30 dk,N1,66
+SC435,SC4352,Beş sınıf + 30 dk,N2,498
+SC435,SC4352,Beş sınıf + 30 dk,N3,105
+SC435,SC4352,Beş sınıf + 30 dk,REM,72
+SC435,SC4352,Etiket geçerliliği,Evre atanmış,2530
+SC435,SC4352,Etiket geçerliliği,Movement time,2
+SC436,SC4362,Orijinal,Sleep stage W,1598
+SC436,SC4362,Orijinal,Sleep stage 1,53
+SC436,SC4362,Orijinal,Sleep stage 2,499
+SC436,SC4362,Orijinal,Sleep stage 3,48
+SC436,SC4362,Orijinal,Sleep stage R,68
+SC436,SC4362,Beş sınıf,W,1598
+SC436,SC4362,Beş sınıf,N1,53
+SC436,SC4362,Beş sınıf,N2,499
+SC436,SC4362,Beş sınıf,N3,48
+SC436,SC4362,Beş sınıf,REM,68
+SC436,SC4362,Beş sınıf + 30 dk,W,156
+SC436,SC4362,Beş sınıf + 30 dk,N1,53
+SC436,SC4362,Beş sınıf + 30 dk,N2,499
+SC436,SC4362,Beş sınıf + 30 dk,N3,48
+SC436,SC4362,Beş sınıf + 30 dk,REM,68
+SC436,SC4362,Etiket geçerliliği,Evre atanmış,2266
+SC437,SC4371,Orijinal,Sleep stage W,2076
+SC437,SC4371,Orijinal,Sleep stage 1,234
+SC437,SC4371,Orijinal,Sleep stage 2,484
+SC437,SC4371,Orijinal,Sleep stage 3,11
+SC437,SC4371,Orijinal,Sleep stage R,45
+SC437,SC4371,Beş sınıf,W,2076
+SC437,SC4371,Beş sınıf,N1,234
+SC437,SC4371,Beş sınıf,N2,484
+SC437,SC4371,Beş sınıf,N3,11
+SC437,SC4371,Beş sınıf,REM,45
+SC437,SC4371,Beş sınıf + 30 dk,W,144
+SC437,SC4371,Beş sınıf + 30 dk,N1,234
+SC437,SC4371,Beş sınıf + 30 dk,N2,484
+SC437,SC4371,Beş sınıf + 30 dk,N3,11
+SC437,SC4371,Beş sınıf + 30 dk,REM,45
+SC437,SC4371,Etiket geçerliliği,Evre atanmış,2850
+SC437,SC4372,Orijinal,Sleep stage W,2013
+SC437,SC4372,Orijinal,Sleep stage 1,282
+SC437,SC4372,Orijinal,Sleep stage 2,433
+SC437,SC4372,Orijinal,Sleep stage 3,6
+SC437,SC4372,Orijinal,Sleep stage R,106
+SC437,SC4372,Beş sınıf,W,2013
+SC437,SC4372,Beş sınıf,N1,282
+SC437,SC4372,Beş sınıf,N2,433
+SC437,SC4372,Beş sınıf,N3,6
+SC437,SC4372,Beş sınıf,REM,106
+SC437,SC4372,Beş sınıf + 30 dk,W,682
+SC437,SC4372,Beş sınıf + 30 dk,N1,282
+SC437,SC4372,Beş sınıf + 30 dk,N2,433
+SC437,SC4372,Beş sınıf + 30 dk,N3,6
+SC437,SC4372,Beş sınıf + 30 dk,REM,106
+SC437,SC4372,Etiket geçerliliği,Evre atanmış,2840
+SC438,SC4381,Orijinal,Sleep stage W,1867
+SC438,SC4381,Orijinal,Sleep stage 1,95
+SC438,SC4381,Orijinal,Sleep stage 2,612
+SC438,SC4381,Orijinal,Sleep stage 3,16
+SC438,SC4381,Orijinal,Sleep stage R,160
+SC438,SC4381,Beş sınıf,W,1867
+SC438,SC4381,Beş sınıf,N1,95
+SC438,SC4381,Beş sınıf,N2,612
+SC438,SC4381,Beş sınıf,N3,16
+SC438,SC4381,Beş sınıf,REM,160
+SC438,SC4381,Beş sınıf + 30 dk,W,893
+SC438,SC4381,Beş sınıf + 30 dk,N1,95
+SC438,SC4381,Beş sınıf + 30 dk,N2,612
+SC438,SC4381,Beş sınıf + 30 dk,N3,16
+SC438,SC4381,Beş sınıf + 30 dk,REM,160
+SC438,SC4381,Etiket geçerliliği,Evre atanmış,2750
+SC438,SC4382,Orijinal,Sleep stage W,1878
+SC438,SC4382,Orijinal,Sleep stage 1,103
+SC438,SC4382,Orijinal,Sleep stage 2,583
+SC438,SC4382,Orijinal,Sleep stage 3,36
+SC438,SC4382,Orijinal,Sleep stage 4,1
+SC438,SC4382,Orijinal,Sleep stage R,169
+SC438,SC4382,Beş sınıf,W,1878
+SC438,SC4382,Beş sınıf,N1,103
+SC438,SC4382,Beş sınıf,N2,583
+SC438,SC4382,Beş sınıf,N3,37
+SC438,SC4382,Beş sınıf,REM,169
+SC438,SC4382,Beş sınıf + 30 dk,W,979
+SC438,SC4382,Beş sınıf + 30 dk,N1,103
+SC438,SC4382,Beş sınıf + 30 dk,N2,583
+SC438,SC4382,Beş sınıf + 30 dk,N3,37
+SC438,SC4382,Beş sınıf + 30 dk,REM,169
+SC438,SC4382,Etiket geçerliliği,Evre atanmış,2770
+SC440,SC4401,Orijinal,Sleep stage W,1976
+SC440,SC4401,Orijinal,Sleep stage 1,163
+SC440,SC4401,Orijinal,Sleep stage 2,377
+SC440,SC4401,Orijinal,Sleep stage 3,4
+SC440,SC4401,Orijinal,Sleep stage R,110
+SC440,SC4401,Beş sınıf,W,1976
+SC440,SC4401,Beş sınıf,N1,163
+SC440,SC4401,Beş sınıf,N2,377
+SC440,SC4401,Beş sınıf,N3,4
+SC440,SC4401,Beş sınıf,REM,110
+SC440,SC4401,Beş sınıf + 30 dk,W,410
+SC440,SC4401,Beş sınıf + 30 dk,N1,163
+SC440,SC4401,Beş sınıf + 30 dk,N2,377
+SC440,SC4401,Beş sınıf + 30 dk,N3,4
+SC440,SC4401,Beş sınıf + 30 dk,REM,110
+SC440,SC4401,Etiket geçerliliği,Evre atanmış,2630
+SC440,SC4402,Orijinal,Sleep stage W,1927
+SC440,SC4402,Orijinal,Sleep stage 1,92
+SC440,SC4402,Orijinal,Sleep stage 2,375
+SC440,SC4402,Orijinal,Sleep stage 3,137
+SC440,SC4402,Orijinal,Sleep stage 4,5
+SC440,SC4402,Orijinal,Sleep stage R,254
+SC440,SC4402,Beş sınıf,W,1927
+SC440,SC4402,Beş sınıf,N1,92
+SC440,SC4402,Beş sınıf,N2,375
+SC440,SC4402,Beş sınıf,N3,142
+SC440,SC4402,Beş sınıf,REM,254
+SC440,SC4402,Beş sınıf + 30 dk,W,209
+SC440,SC4402,Beş sınıf + 30 dk,N1,92
+SC440,SC4402,Beş sınıf + 30 dk,N2,375
+SC440,SC4402,Beş sınıf + 30 dk,N3,142
+SC440,SC4402,Beş sınıf + 30 dk,REM,254
+SC440,SC4402,Etiket geçerliliği,Evre atanmış,2790
+SC441,SC4411,Orijinal,Sleep stage W,1831
+SC441,SC4411,Orijinal,Sleep stage 1,145
+SC441,SC4411,Orijinal,Sleep stage 2,502
+SC441,SC4411,Orijinal,Sleep stage 3,45
+SC441,SC4411,Orijinal,Sleep stage R,204
+SC441,SC4411,Orijinal,Sleep stage 4,1
+SC441,SC4411,Beş sınıf,W,1831
+SC441,SC4411,Beş sınıf,N1,145
+SC441,SC4411,Beş sınıf,N2,502
+SC441,SC4411,Beş sınıf,N3,46
+SC441,SC4411,Beş sınıf,REM,204
+SC441,SC4411,Beş sınıf + 30 dk,W,181
+SC441,SC4411,Beş sınıf + 30 dk,N1,145
+SC441,SC4411,Beş sınıf + 30 dk,N2,502
+SC441,SC4411,Beş sınıf + 30 dk,N3,46
+SC441,SC4411,Beş sınıf + 30 dk,REM,204
+SC441,SC4411,Etiket geçerliliği,Evre atanmış,2728
+SC441,SC4412,Orijinal,Sleep stage W,2019
+SC441,SC4412,Orijinal,Sleep stage 1,64
+SC441,SC4412,Orijinal,Sleep stage 2,356
+SC441,SC4412,Orijinal,Sleep stage 3,142
+SC441,SC4412,Orijinal,Sleep stage 4,84
+SC441,SC4412,Orijinal,Sleep stage R,100
+SC441,SC4412,Orijinal,Sleep stage ?,93
+SC441,SC4412,Beş sınıf,W,2019
+SC441,SC4412,Beş sınıf,N1,64
+SC441,SC4412,Beş sınıf,N2,356
+SC441,SC4412,Beş sınıf,N3,226
+SC441,SC4412,Beş sınıf,REM,100
+SC441,SC4412,Beş sınıf + 30 dk,W,178
+SC441,SC4412,Beş sınıf + 30 dk,N1,64
+SC441,SC4412,Beş sınıf + 30 dk,N2,356
+SC441,SC4412,Beş sınıf + 30 dk,N3,226
+SC441,SC4412,Beş sınıf + 30 dk,REM,100
+SC441,SC4412,Etiket geçerliliği,Evre atanmış,2765
+SC441,SC4412,Etiket geçerliliği,Sleep stage ?,93
+SC442,SC4421,Orijinal,Sleep stage W,2126
+SC442,SC4421,Orijinal,Sleep stage 1,34
+SC442,SC4421,Orijinal,Sleep stage 2,283
+SC442,SC4421,Orijinal,Sleep stage 3,67
+SC442,SC4421,Orijinal,Sleep stage 4,96
+SC442,SC4421,Orijinal,Sleep stage R,158
+SC442,SC4421,Beş sınıf,W,2126
+SC442,SC4421,Beş sınıf,N1,34
+SC442,SC4421,Beş sınıf,N2,283
+SC442,SC4421,Beş sınıf,N3,163
+SC442,SC4421,Beş sınıf,REM,158
+SC442,SC4421,Beş sınıf + 30 dk,W,147
+SC442,SC4421,Beş sınıf + 30 dk,N1,34
+SC442,SC4421,Beş sınıf + 30 dk,N2,283
+SC442,SC4421,Beş sınıf + 30 dk,N3,163
+SC442,SC4421,Beş sınıf + 30 dk,REM,158
+SC442,SC4421,Etiket geçerliliği,Evre atanmış,2764
+SC442,SC4422,Orijinal,Sleep stage W,2013
+SC442,SC4422,Orijinal,Sleep stage 1,159
+SC442,SC4422,Orijinal,Sleep stage 2,298
+SC442,SC4422,Orijinal,Sleep stage 3,58
+SC442,SC4422,Orijinal,Sleep stage 4,66
+SC442,SC4422,Orijinal,Sleep stage R,88
+SC442,SC4422,Beş sınıf,W,2013
+SC442,SC4422,Beş sınıf,N1,159
+SC442,SC4422,Beş sınıf,N2,298
+SC442,SC4422,Beş sınıf,N3,124
+SC442,SC4422,Beş sınıf,REM,88
+SC442,SC4422,Beş sınıf + 30 dk,W,215
+SC442,SC4422,Beş sınıf + 30 dk,N1,159
+SC442,SC4422,Beş sınıf + 30 dk,N2,298
+SC442,SC4422,Beş sınıf + 30 dk,N3,124
+SC442,SC4422,Beş sınıf + 30 dk,REM,88
+SC442,SC4422,Etiket geçerliliği,Evre atanmış,2682
+SC443,SC4431,Orijinal,Sleep stage W,2166
+SC443,SC4431,Orijinal,Sleep stage 1,63
+SC443,SC4431,Orijinal,Sleep stage 2,331
+SC443,SC4431,Orijinal,Sleep stage 3,74
+SC443,SC4431,Orijinal,Sleep stage 4,8
+SC443,SC4431,Orijinal,Sleep stage R,81
+SC443,SC4431,Orijinal,Sleep stage ?,87
+SC443,SC4431,Beş sınıf,W,2166
+SC443,SC4431,Beş sınıf,N1,63
+SC443,SC4431,Beş sınıf,N2,331
+SC443,SC4431,Beş sınıf,N3,82
+SC443,SC4431,Beş sınıf,REM,81
+SC443,SC4431,Beş sınıf + 30 dk,W,142
+SC443,SC4431,Beş sınıf + 30 dk,N1,63
+SC443,SC4431,Beş sınıf + 30 dk,N2,331
+SC443,SC4431,Beş sınıf + 30 dk,N3,82
+SC443,SC4431,Beş sınıf + 30 dk,REM,81
+SC443,SC4431,Etiket geçerliliği,Evre atanmış,2723
+SC443,SC4431,Etiket geçerliliği,Sleep stage ?,87
+SC443,SC4432,Orijinal,Sleep stage W,1968
+SC443,SC4432,Orijinal,Sleep stage 1,41
+SC443,SC4432,Orijinal,Sleep stage 2,430
+SC443,SC4432,Orijinal,Sleep stage 3,133
+SC443,SC4432,Orijinal,Sleep stage 4,11
+SC443,SC4432,Orijinal,Sleep stage R,197
+SC443,SC4432,Beş sınıf,W,1968
+SC443,SC4432,Beş sınıf,N1,41
+SC443,SC4432,Beş sınıf,N2,430
+SC443,SC4432,Beş sınıf,N3,144
+SC443,SC4432,Beş sınıf,REM,197
+SC443,SC4432,Beş sınıf + 30 dk,W,150
+SC443,SC4432,Beş sınıf + 30 dk,N1,41
+SC443,SC4432,Beş sınıf + 30 dk,N2,430
+SC443,SC4432,Beş sınıf + 30 dk,N3,144
+SC443,SC4432,Beş sınıf + 30 dk,REM,197
+SC443,SC4432,Etiket geçerliliği,Evre atanmış,2780
+SC444,SC4441,Orijinal,Sleep stage W,1841
+SC444,SC4441,Orijinal,Sleep stage 1,183
+SC444,SC4441,Orijinal,Sleep stage 2,405
+SC444,SC4441,Orijinal,Sleep stage 3,69
+SC444,SC4441,Orijinal,Sleep stage 4,22
+SC444,SC4441,Orijinal,Sleep stage R,100
+SC444,SC4441,Beş sınıf,W,1841
+SC444,SC4441,Beş sınıf,N1,183
+SC444,SC4441,Beş sınıf,N2,405
+SC444,SC4441,Beş sınıf,N3,91
+SC444,SC4441,Beş sınıf,REM,100
+SC444,SC4441,Beş sınıf + 30 dk,W,416
+SC444,SC4441,Beş sınıf + 30 dk,N1,183
+SC444,SC4441,Beş sınıf + 30 dk,N2,405
+SC444,SC4441,Beş sınıf + 30 dk,N3,91
+SC444,SC4441,Beş sınıf + 30 dk,REM,100
+SC444,SC4441,Etiket geçerliliği,Evre atanmış,2620
+SC444,SC4442,Orijinal,Sleep stage W,1968
+SC444,SC4442,Orijinal,Sleep stage 1,92
+SC444,SC4442,Orijinal,Sleep stage 2,530
+SC444,SC4442,Orijinal,Sleep stage 3,80
+SC444,SC4442,Orijinal,Sleep stage 4,12
+SC444,SC4442,Orijinal,Sleep stage R,96
+SC444,SC4442,Beş sınıf,W,1968
+SC444,SC4442,Beş sınıf,N1,92
+SC444,SC4442,Beş sınıf,N2,530
+SC444,SC4442,Beş sınıf,N3,92
+SC444,SC4442,Beş sınıf,REM,96
+SC444,SC4442,Beş sınıf + 30 dk,W,282
+SC444,SC4442,Beş sınıf + 30 dk,N1,92
+SC444,SC4442,Beş sınıf + 30 dk,N2,530
+SC444,SC4442,Beş sınıf + 30 dk,N3,92
+SC444,SC4442,Beş sınıf + 30 dk,REM,96
+SC444,SC4442,Etiket geçerliliği,Evre atanmış,2778
+SC445,SC4451,Orijinal,Sleep stage W,1851
+SC445,SC4451,Orijinal,Sleep stage 1,235
+SC445,SC4451,Orijinal,Sleep stage 2,258
+SC445,SC4451,Orijinal,Sleep stage 3,86
+SC445,SC4451,Orijinal,Sleep stage 4,221
+SC445,SC4451,Orijinal,Sleep stage R,139
+SC445,SC4451,Beş sınıf,W,1851
+SC445,SC4451,Beş sınıf,N1,235
+SC445,SC4451,Beş sınıf,N2,258
+SC445,SC4451,Beş sınıf,N3,307
+SC445,SC4451,Beş sınıf,REM,139
+SC445,SC4451,Beş sınıf + 30 dk,W,269
+SC445,SC4451,Beş sınıf + 30 dk,N1,235
+SC445,SC4451,Beş sınıf + 30 dk,N2,258
+SC445,SC4451,Beş sınıf + 30 dk,N3,307
+SC445,SC4451,Beş sınıf + 30 dk,REM,139
+SC445,SC4451,Etiket geçerliliği,Evre atanmış,2790
+SC445,SC4452,Orijinal,Sleep stage W,1695
+SC445,SC4452,Orijinal,Sleep stage 1,162
+SC445,SC4452,Orijinal,Sleep stage 2,358
+SC445,SC4452,Orijinal,Sleep stage 3,124
+SC445,SC4452,Orijinal,Sleep stage 4,143
+SC445,SC4452,Orijinal,Sleep stage R,188
+SC445,SC4452,Beş sınıf,W,1695
+SC445,SC4452,Beş sınıf,N1,162
+SC445,SC4452,Beş sınıf,N2,358
+SC445,SC4452,Beş sınıf,N3,267
+SC445,SC4452,Beş sınıf,REM,188
+SC445,SC4452,Beş sınıf + 30 dk,W,191
+SC445,SC4452,Beş sınıf + 30 dk,N1,162
+SC445,SC4452,Beş sınıf + 30 dk,N2,358
+SC445,SC4452,Beş sınıf + 30 dk,N3,267
+SC445,SC4452,Beş sınıf + 30 dk,REM,188
+SC445,SC4452,Etiket geçerliliği,Evre atanmış,2670
+SC446,SC4461,Orijinal,Sleep stage W,1908
+SC446,SC4461,Orijinal,Sleep stage 1,118
+SC446,SC4461,Orijinal,Sleep stage 2,484
+SC446,SC4461,Orijinal,Sleep stage 3,9
+SC446,SC4461,Orijinal,Sleep stage R,176
+SC446,SC4461,Orijinal,Movement time,1
+SC446,SC4461,Beş sınıf,W,1908
+SC446,SC4461,Beş sınıf,N1,118
+SC446,SC4461,Beş sınıf,N2,484
+SC446,SC4461,Beş sınıf,N3,9
+SC446,SC4461,Beş sınıf,REM,176
+SC446,SC4461,Beş sınıf + 30 dk,W,196
+SC446,SC4461,Beş sınıf + 30 dk,N1,118
+SC446,SC4461,Beş sınıf + 30 dk,N2,484
+SC446,SC4461,Beş sınıf + 30 dk,N3,9
+SC446,SC4461,Beş sınıf + 30 dk,REM,176
+SC446,SC4461,Etiket geçerliliği,Evre atanmış,2695
+SC446,SC4461,Etiket geçerliliği,Movement time,1
+SC446,SC4462,Orijinal,Sleep stage W,1979
+SC446,SC4462,Orijinal,Sleep stage 1,198
+SC446,SC4462,Orijinal,Sleep stage 2,472
+SC446,SC4462,Orijinal,Sleep stage 3,19
+SC446,SC4462,Orijinal,Sleep stage R,186
+SC446,SC4462,Orijinal,Movement time,2
+SC446,SC4462,Beş sınıf,W,1979
+SC446,SC4462,Beş sınıf,N1,198
+SC446,SC4462,Beş sınıf,N2,472
+SC446,SC4462,Beş sınıf,N3,19
+SC446,SC4462,Beş sınıf,REM,186
+SC446,SC4462,Beş sınıf + 30 dk,W,147
+SC446,SC4462,Beş sınıf + 30 dk,N1,198
+SC446,SC4462,Beş sınıf + 30 dk,N2,472
+SC446,SC4462,Beş sınıf + 30 dk,N3,19
+SC446,SC4462,Beş sınıf + 30 dk,REM,186
+SC446,SC4462,Etiket geçerliliği,Evre atanmış,2854
+SC446,SC4462,Etiket geçerliliği,Movement time,2
+SC447,SC4471,Orijinal,Sleep stage W,1917
+SC447,SC4471,Orijinal,Sleep stage 1,78
+SC447,SC4471,Orijinal,Sleep stage 2,349
+SC447,SC4471,Orijinal,Sleep stage 3,128
+SC447,SC4471,Orijinal,Sleep stage 4,147
+SC447,SC4471,Orijinal,Sleep stage R,120
+SC447,SC4471,Orijinal,Movement time,1
+SC447,SC4471,Beş sınıf,W,1917
+SC447,SC4471,Beş sınıf,N1,78
+SC447,SC4471,Beş sınıf,N2,349
+SC447,SC4471,Beş sınıf,N3,275
+SC447,SC4471,Beş sınıf,REM,120
+SC447,SC4471,Beş sınıf + 30 dk,W,365
+SC447,SC4471,Beş sınıf + 30 dk,N1,78
+SC447,SC4471,Beş sınıf + 30 dk,N2,349
+SC447,SC4471,Beş sınıf + 30 dk,N3,275
+SC447,SC4471,Beş sınıf + 30 dk,REM,120
+SC447,SC4471,Etiket geçerliliği,Evre atanmış,2739
+SC447,SC4471,Etiket geçerliliği,Movement time,1
+SC447,SC4472,Orijinal,Sleep stage W,2065
+SC447,SC4472,Orijinal,Sleep stage 1,161
+SC447,SC4472,Orijinal,Sleep stage 2,299
+SC447,SC4472,Orijinal,Sleep stage 3,80
+SC447,SC4472,Orijinal,Sleep stage 4,64
+SC447,SC4472,Orijinal,Sleep stage R,120
+SC447,SC4472,Orijinal,Movement time,1
+SC447,SC4472,Beş sınıf,W,2065
+SC447,SC4472,Beş sınıf,N1,161
+SC447,SC4472,Beş sınıf,N2,299
+SC447,SC4472,Beş sınıf,N3,144
+SC447,SC4472,Beş sınıf,REM,120
+SC447,SC4472,Beş sınıf + 30 dk,W,1437
+SC447,SC4472,Beş sınıf + 30 dk,N1,161
+SC447,SC4472,Beş sınıf + 30 dk,N2,299
+SC447,SC4472,Beş sınıf + 30 dk,N3,144
+SC447,SC4472,Beş sınıf + 30 dk,REM,120
+SC447,SC4472,Etiket geçerliliği,Evre atanmış,2789
+SC447,SC4472,Etiket geçerliliği,Movement time,1
+SC448,SC4481,Orijinal,Sleep stage W,1779
+SC448,SC4481,Orijinal,Sleep stage 1,299
+SC448,SC4481,Orijinal,Sleep stage 2,471
+SC448,SC4481,Orijinal,Sleep stage 3,88
+SC448,SC4481,Orijinal,Sleep stage R,236
+SC448,SC4481,Orijinal,Sleep stage 4,7
+SC448,SC4481,Beş sınıf,W,1779
+SC448,SC4481,Beş sınıf,N1,299
+SC448,SC4481,Beş sınıf,N2,471
+SC448,SC4481,Beş sınıf,N3,95
+SC448,SC4481,Beş sınıf,REM,236
+SC448,SC4481,Beş sınıf + 30 dk,W,926
+SC448,SC4481,Beş sınıf + 30 dk,N1,299
+SC448,SC4481,Beş sınıf + 30 dk,N2,471
+SC448,SC4481,Beş sınıf + 30 dk,N3,95
+SC448,SC4481,Beş sınıf + 30 dk,REM,236
+SC448,SC4481,Etiket geçerliliği,Evre atanmış,2880
+SC448,SC4482,Orijinal,Sleep stage W,1938
+SC448,SC4482,Orijinal,Sleep stage 1,146
+SC448,SC4482,Orijinal,Sleep stage 2,520
+SC448,SC4482,Orijinal,Sleep stage 3,104
+SC448,SC4482,Orijinal,Sleep stage R,160
+SC448,SC4482,Orijinal,Sleep stage 4,12
+SC448,SC4482,Beş sınıf,W,1938
+SC448,SC4482,Beş sınıf,N1,146
+SC448,SC4482,Beş sınıf,N2,520
+SC448,SC4482,Beş sınıf,N3,116
+SC448,SC4482,Beş sınıf,REM,160
+SC448,SC4482,Beş sınıf + 30 dk,W,968
+SC448,SC4482,Beş sınıf + 30 dk,N1,146
+SC448,SC4482,Beş sınıf + 30 dk,N2,520
+SC448,SC4482,Beş sınıf + 30 dk,N3,116
+SC448,SC4482,Beş sınıf + 30 dk,REM,160
+SC448,SC4482,Etiket geçerliliği,Evre atanmış,2880
+SC449,SC4491,Orijinal,Sleep stage W,1909
+SC449,SC4491,Orijinal,Sleep stage 1,149
+SC449,SC4491,Orijinal,Sleep stage 2,512
+SC449,SC4491,Orijinal,Sleep stage 3,14
+SC449,SC4491,Orijinal,Sleep stage R,216
+SC449,SC4491,Beş sınıf,W,1909
+SC449,SC4491,Beş sınıf,N1,149
+SC449,SC4491,Beş sınıf,N2,512
+SC449,SC4491,Beş sınıf,N3,14
+SC449,SC4491,Beş sınıf,REM,216
+SC449,SC4491,Beş sınıf + 30 dk,W,210
+SC449,SC4491,Beş sınıf + 30 dk,N1,149
+SC449,SC4491,Beş sınıf + 30 dk,N2,512
+SC449,SC4491,Beş sınıf + 30 dk,N3,14
+SC449,SC4491,Beş sınıf + 30 dk,REM,216
+SC449,SC4491,Etiket geçerliliği,Evre atanmış,2800
+SC449,SC4492,Orijinal,Sleep stage W,1402
+SC449,SC4492,Orijinal,Sleep stage 1,157
+SC449,SC4492,Orijinal,Sleep stage 2,416
+SC449,SC4492,Orijinal,Sleep stage 3,26
+SC449,SC4492,Orijinal,Sleep stage 4,1
+SC449,SC4492,Orijinal,Sleep stage R,133
+SC449,SC4492,Orijinal,Movement time,1
+SC449,SC4492,Beş sınıf,W,1402
+SC449,SC4492,Beş sınıf,N1,157
+SC449,SC4492,Beş sınıf,N2,416
+SC449,SC4492,Beş sınıf,N3,27
+SC449,SC4492,Beş sınıf,REM,133
+SC449,SC4492,Beş sınıf + 30 dk,W,307
+SC449,SC4492,Beş sınıf + 30 dk,N1,157
+SC449,SC4492,Beş sınıf + 30 dk,N2,416
+SC449,SC4492,Beş sınıf + 30 dk,N3,27
+SC449,SC4492,Beş sınıf + 30 dk,REM,133
+SC449,SC4492,Etiket geçerliliği,Evre atanmış,2135
+SC449,SC4492,Etiket geçerliliği,Movement time,1
+SC450,SC4501,Orijinal,Sleep stage W,1963
+SC450,SC4501,Orijinal,Sleep stage 1,190
+SC450,SC4501,Orijinal,Sleep stage 2,402
+SC450,SC4501,Orijinal,Sleep stage 3,2
+SC450,SC4501,Orijinal,Sleep stage R,193
+SC450,SC4501,Beş sınıf,W,1963
+SC450,SC4501,Beş sınıf,N1,190
+SC450,SC4501,Beş sınıf,N2,402
+SC450,SC4501,Beş sınıf,N3,2
+SC450,SC4501,Beş sınıf,REM,193
+SC450,SC4501,Beş sınıf + 30 dk,W,539
+SC450,SC4501,Beş sınıf + 30 dk,N1,190
+SC450,SC4501,Beş sınıf + 30 dk,N2,402
+SC450,SC4501,Beş sınıf + 30 dk,N3,2
+SC450,SC4501,Beş sınıf + 30 dk,REM,193
+SC450,SC4501,Etiket geçerliliği,Evre atanmış,2750
+SC450,SC4502,Orijinal,Sleep stage W,1966
+SC450,SC4502,Orijinal,Sleep stage 1,78
+SC450,SC4502,Orijinal,Sleep stage 2,493
+SC450,SC4502,Orijinal,Sleep stage 3,42
+SC450,SC4502,Orijinal,Sleep stage R,191
+SC450,SC4502,Beş sınıf,W,1966
+SC450,SC4502,Beş sınıf,N1,78
+SC450,SC4502,Beş sınıf,N2,493
+SC450,SC4502,Beş sınıf,N3,42
+SC450,SC4502,Beş sınıf,REM,191
+SC450,SC4502,Beş sınıf + 30 dk,W,299
+SC450,SC4502,Beş sınıf + 30 dk,N1,78
+SC450,SC4502,Beş sınıf + 30 dk,N2,493
+SC450,SC4502,Beş sınıf + 30 dk,N3,42
+SC450,SC4502,Beş sınıf + 30 dk,REM,191
+SC450,SC4502,Etiket geçerliliği,Evre atanmış,2770
+SC451,SC4511,Orijinal,Sleep stage W,1776
+SC451,SC4511,Orijinal,Sleep stage 1,409
+SC451,SC4511,Orijinal,Sleep stage 2,398
+SC451,SC4511,Orijinal,Sleep stage 3,3
+SC451,SC4511,Orijinal,Sleep stage R,126
+SC451,SC4511,Beş sınıf,W,1776
+SC451,SC4511,Beş sınıf,N1,409
+SC451,SC4511,Beş sınıf,N2,398
+SC451,SC4511,Beş sınıf,N3,3
+SC451,SC4511,Beş sınıf,REM,126
+SC451,SC4511,Beş sınıf + 30 dk,W,151
+SC451,SC4511,Beş sınıf + 30 dk,N1,409
+SC451,SC4511,Beş sınıf + 30 dk,N2,398
+SC451,SC4511,Beş sınıf + 30 dk,N3,3
+SC451,SC4511,Beş sınıf + 30 dk,REM,126
+SC451,SC4511,Etiket geçerliliği,Evre atanmış,2712
+SC451,SC4512,Orijinal,Sleep stage W,2022
+SC451,SC4512,Orijinal,Sleep stage 1,179
+SC451,SC4512,Orijinal,Sleep stage 2,435
+SC451,SC4512,Orijinal,Sleep stage R,112
+SC451,SC4512,Orijinal,Sleep stage 3,2
+SC451,SC4512,Beş sınıf,W,2022
+SC451,SC4512,Beş sınıf,N1,179
+SC451,SC4512,Beş sınıf,N2,435
+SC451,SC4512,Beş sınıf,REM,112
+SC451,SC4512,Beş sınıf,N3,2
+SC451,SC4512,Beş sınıf + 30 dk,W,226
+SC451,SC4512,Beş sınıf + 30 dk,N1,179
+SC451,SC4512,Beş sınıf + 30 dk,N2,435
+SC451,SC4512,Beş sınıf + 30 dk,REM,112
+SC451,SC4512,Beş sınıf + 30 dk,N3,2
+SC451,SC4512,Etiket geçerliliği,Evre atanmış,2750
+SC452,SC4522,Orijinal,Sleep stage W,2060
+SC452,SC4522,Orijinal,Sleep stage 1,89
+SC452,SC4522,Orijinal,Sleep stage 2,530
+SC452,SC4522,Orijinal,Sleep stage R,84
+SC452,SC4522,Orijinal,Sleep stage 3,11
+SC452,SC4522,Beş sınıf,W,2060
+SC452,SC4522,Beş sınıf,N1,89
+SC452,SC4522,Beş sınıf,N2,530
+SC452,SC4522,Beş sınıf,REM,84
+SC452,SC4522,Beş sınıf,N3,11
+SC452,SC4522,Beş sınıf + 30 dk,W,283
+SC452,SC4522,Beş sınıf + 30 dk,N1,89
+SC452,SC4522,Beş sınıf + 30 dk,N2,530
+SC452,SC4522,Beş sınıf + 30 dk,REM,84
+SC452,SC4522,Beş sınıf + 30 dk,N3,11
+SC452,SC4522,Etiket geçerliliği,Evre atanmış,2774
+SC453,SC4531,Orijinal,Sleep stage W,1748
+SC453,SC4531,Orijinal,Sleep stage 1,124
+SC453,SC4531,Orijinal,Sleep stage 2,465
+SC453,SC4531,Orijinal,Sleep stage 3,84
+SC453,SC4531,Orijinal,Sleep stage R,180
+SC453,SC4531,Orijinal,Sleep stage 4,1
+SC453,SC4531,Beş sınıf,W,1748
+SC453,SC4531,Beş sınıf,N1,124
+SC453,SC4531,Beş sınıf,N2,465
+SC453,SC4531,Beş sınıf,N3,85
+SC453,SC4531,Beş sınıf,REM,180
+SC453,SC4531,Beş sınıf + 30 dk,W,242
+SC453,SC4531,Beş sınıf + 30 dk,N1,124
+SC453,SC4531,Beş sınıf + 30 dk,N2,465
+SC453,SC4531,Beş sınıf + 30 dk,N3,85
+SC453,SC4531,Beş sınıf + 30 dk,REM,180
+SC453,SC4531,Etiket geçerliliği,Evre atanmış,2602
+SC453,SC4532,Orijinal,Sleep stage W,1863
+SC453,SC4532,Orijinal,Sleep stage 1,147
+SC453,SC4532,Orijinal,Sleep stage 2,543
+SC453,SC4532,Orijinal,Sleep stage 3,21
+SC453,SC4532,Orijinal,Sleep stage R,170
+SC453,SC4532,Beş sınıf,W,1863
+SC453,SC4532,Beş sınıf,N1,147
+SC453,SC4532,Beş sınıf,N2,543
+SC453,SC4532,Beş sınıf,N3,21
+SC453,SC4532,Beş sınıf,REM,170
+SC453,SC4532,Beş sınıf + 30 dk,W,175
+SC453,SC4532,Beş sınıf + 30 dk,N1,147
+SC453,SC4532,Beş sınıf + 30 dk,N2,543
+SC453,SC4532,Beş sınıf + 30 dk,N3,21
+SC453,SC4532,Beş sınıf + 30 dk,REM,170
+SC453,SC4532,Etiket geçerliliği,Evre atanmış,2744
+SC454,SC4541,Orijinal,Sleep stage W,1843
+SC454,SC4541,Orijinal,Sleep stage 1,199
+SC454,SC4541,Orijinal,Sleep stage 2,557
+SC454,SC4541,Orijinal,Sleep stage R,135
+SC454,SC4541,Orijinal,Sleep stage 3,5
+SC454,SC4541,Orijinal,Movement time,1
+SC454,SC4541,Beş sınıf,W,1843
+SC454,SC4541,Beş sınıf,N1,199
+SC454,SC4541,Beş sınıf,N2,557
+SC454,SC4541,Beş sınıf,REM,135
+SC454,SC4541,Beş sınıf,N3,5
+SC454,SC4541,Beş sınıf + 30 dk,W,820
+SC454,SC4541,Beş sınıf + 30 dk,N1,199
+SC454,SC4541,Beş sınıf + 30 dk,N2,557
+SC454,SC4541,Beş sınıf + 30 dk,REM,135
+SC454,SC4541,Beş sınıf + 30 dk,N3,5
+SC454,SC4541,Etiket geçerliliği,Evre atanmış,2739
+SC454,SC4541,Etiket geçerliliği,Movement time,1
+SC454,SC4542,Orijinal,Sleep stage W,1813
+SC454,SC4542,Orijinal,Sleep stage 1,208
+SC454,SC4542,Orijinal,Sleep stage 2,461
+SC454,SC4542,Orijinal,Sleep stage 3,76
+SC454,SC4542,Orijinal,Sleep stage R,120
+SC454,SC4542,Orijinal,Sleep stage 4,2
+SC454,SC4542,Beş sınıf,W,1813
+SC454,SC4542,Beş sınıf,N1,208
+SC454,SC4542,Beş sınıf,N2,461
+SC454,SC4542,Beş sınıf,N3,78
+SC454,SC4542,Beş sınıf,REM,120
+SC454,SC4542,Beş sınıf + 30 dk,W,281
+SC454,SC4542,Beş sınıf + 30 dk,N1,208
+SC454,SC4542,Beş sınıf + 30 dk,N2,461
+SC454,SC4542,Beş sınıf + 30 dk,N3,78
+SC454,SC4542,Beş sınıf + 30 dk,REM,120
+SC454,SC4542,Etiket geçerliliği,Evre atanmış,2680
+SC455,SC4551,Orijinal,Sleep stage W,2039
+SC455,SC4551,Orijinal,Sleep stage 1,91
+SC455,SC4551,Orijinal,Sleep stage 2,487
+SC455,SC4551,Orijinal,Sleep stage 3,48
+SC455,SC4551,Orijinal,Sleep stage R,107
+SC455,SC4551,Beş sınıf,W,2039
+SC455,SC4551,Beş sınıf,N1,91
+SC455,SC4551,Beş sınıf,N2,487
+SC455,SC4551,Beş sınıf,N3,48
+SC455,SC4551,Beş sınıf,REM,107
+SC455,SC4551,Beş sınıf + 30 dk,W,314
+SC455,SC4551,Beş sınıf + 30 dk,N1,91
+SC455,SC4551,Beş sınıf + 30 dk,N2,487
+SC455,SC4551,Beş sınıf + 30 dk,N3,48
+SC455,SC4551,Beş sınıf + 30 dk,REM,107
+SC455,SC4551,Etiket geçerliliği,Evre atanmış,2772
+SC455,SC4552,Orijinal,Sleep stage W,2054
+SC455,SC4552,Orijinal,Sleep stage 1,115
+SC455,SC4552,Orijinal,Sleep stage 2,395
+SC455,SC4552,Orijinal,Sleep stage R,245
+SC455,SC4552,Orijinal,Sleep stage 3,1
+SC455,SC4552,Beş sınıf,W,2054
+SC455,SC4552,Beş sınıf,N1,115
+SC455,SC4552,Beş sınıf,N2,395
+SC455,SC4552,Beş sınıf,REM,245
+SC455,SC4552,Beş sınıf,N3,1
+SC455,SC4552,Beş sınıf + 30 dk,W,334
+SC455,SC4552,Beş sınıf + 30 dk,N1,115
+SC455,SC4552,Beş sınıf + 30 dk,N2,395
+SC455,SC4552,Beş sınıf + 30 dk,REM,245
+SC455,SC4552,Beş sınıf + 30 dk,N3,1
+SC455,SC4552,Etiket geçerliliği,Evre atanmış,2810
+SC456,SC4561,Orijinal,Sleep stage W,1746
+SC456,SC4561,Orijinal,Sleep stage 1,521
+SC456,SC4561,Orijinal,Sleep stage 2,272
+SC456,SC4561,Orijinal,Sleep stage 3,49
+SC456,SC4561,Orijinal,Sleep stage R,113
+SC456,SC4561,Orijinal,Sleep stage 4,1
+SC456,SC4561,Orijinal,Movement time,2
+SC456,SC4561,Beş sınıf,W,1746
+SC456,SC4561,Beş sınıf,N1,521
+SC456,SC4561,Beş sınıf,N2,272
+SC456,SC4561,Beş sınıf,N3,50
+SC456,SC4561,Beş sınıf,REM,113
+SC456,SC4561,Beş sınıf + 30 dk,W,281
+SC456,SC4561,Beş sınıf + 30 dk,N1,521
+SC456,SC4561,Beş sınıf + 30 dk,N2,272
+SC456,SC4561,Beş sınıf + 30 dk,N3,50
+SC456,SC4561,Beş sınıf + 30 dk,REM,113
+SC456,SC4561,Etiket geçerliliği,Evre atanmış,2702
+SC456,SC4561,Etiket geçerliliği,Movement time,2
+SC456,SC4562,Orijinal,Sleep stage W,1935
+SC456,SC4562,Orijinal,Sleep stage 1,365
+SC456,SC4562,Orijinal,Sleep stage 2,335
+SC456,SC4562,Orijinal,Sleep stage 3,28
+SC456,SC4562,Orijinal,Sleep stage R,137
+SC456,SC4562,Beş sınıf,W,1935
+SC456,SC4562,Beş sınıf,N1,365
+SC456,SC4562,Beş sınıf,N2,335
+SC456,SC4562,Beş sınıf,N3,28
+SC456,SC4562,Beş sınıf,REM,137
+SC456,SC4562,Beş sınıf + 30 dk,W,283
+SC456,SC4562,Beş sınıf + 30 dk,N1,365
+SC456,SC4562,Beş sınıf + 30 dk,N2,335
+SC456,SC4562,Beş sınıf + 30 dk,N3,28
+SC456,SC4562,Beş sınıf + 30 dk,REM,137
+SC456,SC4562,Etiket geçerliliği,Evre atanmış,2800
+SC457,SC4571,Orijinal,Sleep stage W,1887
+SC457,SC4571,Orijinal,Sleep stage 1,186
+SC457,SC4571,Orijinal,Sleep stage 2,513
+SC457,SC4571,Orijinal,Sleep stage R,250
+SC457,SC4571,Orijinal,Sleep stage ?,14
+SC457,SC4571,Beş sınıf,W,1887
+SC457,SC4571,Beş sınıf,N1,186
+SC457,SC4571,Beş sınıf,N2,513
+SC457,SC4571,Beş sınıf,REM,250
+SC457,SC4571,Beş sınıf + 30 dk,W,278
+SC457,SC4571,Beş sınıf + 30 dk,N1,186
+SC457,SC4571,Beş sınıf + 30 dk,N2,513
+SC457,SC4571,Beş sınıf + 30 dk,REM,250
+SC457,SC4571,Etiket geçerliliği,Evre atanmış,2836
+SC457,SC4571,Etiket geçerliliği,Sleep stage ?,14
+SC457,SC4572,Orijinal,Sleep stage W,1953
+SC457,SC4572,Orijinal,Sleep stage 1,104
+SC457,SC4572,Orijinal,Sleep stage 2,569
+SC457,SC4572,Orijinal,Sleep stage 3,29
+SC457,SC4572,Orijinal,Sleep stage R,218
+SC457,SC4572,Orijinal,Movement time,7
+SC457,SC4572,Beş sınıf,W,1953
+SC457,SC4572,Beş sınıf,N1,104
+SC457,SC4572,Beş sınıf,N2,569
+SC457,SC4572,Beş sınıf,N3,29
+SC457,SC4572,Beş sınıf,REM,218
+SC457,SC4572,Beş sınıf + 30 dk,W,175
+SC457,SC4572,Beş sınıf + 30 dk,N1,104
+SC457,SC4572,Beş sınıf + 30 dk,N2,569
+SC457,SC4572,Beş sınıf + 30 dk,N3,29
+SC457,SC4572,Beş sınıf + 30 dk,REM,218
+SC457,SC4572,Etiket geçerliliği,Evre atanmış,2873
+SC457,SC4572,Etiket geçerliliği,Movement time,7
+SC458,SC4581,Orijinal,Sleep stage W,1837
+SC458,SC4581,Orijinal,Sleep stage 1,152
+SC458,SC4581,Orijinal,Sleep stage 2,578
+SC458,SC4581,Orijinal,Sleep stage 3,10
+SC458,SC4581,Orijinal,Sleep stage R,161
+SC458,SC4581,Beş sınıf,W,1837
+SC458,SC4581,Beş sınıf,N1,152
+SC458,SC4581,Beş sınıf,N2,578
+SC458,SC4581,Beş sınıf,N3,10
+SC458,SC4581,Beş sınıf,REM,161
+SC458,SC4581,Beş sınıf + 30 dk,W,194
+SC458,SC4581,Beş sınıf + 30 dk,N1,152
+SC458,SC4581,Beş sınıf + 30 dk,N2,578
+SC458,SC4581,Beş sınıf + 30 dk,N3,10
+SC458,SC4581,Beş sınıf + 30 dk,REM,161
+SC458,SC4581,Etiket geçerliliği,Evre atanmış,2738
+SC458,SC4582,Orijinal,Sleep stage W,1804
+SC458,SC4582,Orijinal,Sleep stage 1,195
+SC458,SC4582,Orijinal,Sleep stage 2,543
+SC458,SC4582,Orijinal,Sleep stage 3,6
+SC458,SC4582,Orijinal,Sleep stage R,86
+SC458,SC4582,Beş sınıf,W,1804
+SC458,SC4582,Beş sınıf,N1,195
+SC458,SC4582,Beş sınıf,N2,543
+SC458,SC4582,Beş sınıf,N3,6
+SC458,SC4582,Beş sınıf,REM,86
+SC458,SC4582,Beş sınıf + 30 dk,W,345
+SC458,SC4582,Beş sınıf + 30 dk,N1,195
+SC458,SC4582,Beş sınıf + 30 dk,N2,543
+SC458,SC4582,Beş sınıf + 30 dk,N3,6
+SC458,SC4582,Beş sınıf + 30 dk,REM,86
+SC458,SC4582,Etiket geçerliliği,Evre atanmış,2634
+SC459,SC4591,Orijinal,Sleep stage W,1842
+SC459,SC4591,Orijinal,Sleep stage 1,199
+SC459,SC4591,Orijinal,Sleep stage 2,363
+SC459,SC4591,Orijinal,Sleep stage 3,157
+SC459,SC4591,Orijinal,Sleep stage R,258
+SC459,SC4591,Orijinal,Movement time,1
+SC459,SC4591,Beş sınıf,W,1842
+SC459,SC4591,Beş sınıf,N1,199
+SC459,SC4591,Beş sınıf,N2,363
+SC459,SC4591,Beş sınıf,N3,157
+SC459,SC4591,Beş sınıf,REM,258
+SC459,SC4591,Beş sınıf + 30 dk,W,863
+SC459,SC4591,Beş sınıf + 30 dk,N1,199
+SC459,SC4591,Beş sınıf + 30 dk,N2,363
+SC459,SC4591,Beş sınıf + 30 dk,N3,157
+SC459,SC4591,Beş sınıf + 30 dk,REM,258
+SC459,SC4591,Etiket geçerliliği,Evre atanmış,2819
+SC459,SC4591,Etiket geçerliliği,Movement time,1
+SC459,SC4592,Orijinal,Sleep stage W,1313
+SC459,SC4592,Orijinal,Sleep stage 1,194
+SC459,SC4592,Orijinal,Sleep stage 2,277
+SC459,SC4592,Orijinal,Sleep stage R,155
+SC459,SC4592,Orijinal,Sleep stage 3,86
+SC459,SC4592,Orijinal,Sleep stage 4,15
+SC459,SC4592,Beş sınıf,W,1313
+SC459,SC4592,Beş sınıf,N1,194
+SC459,SC4592,Beş sınıf,N2,277
+SC459,SC4592,Beş sınıf,REM,155
+SC459,SC4592,Beş sınıf,N3,101
+SC459,SC4592,Beş sınıf + 30 dk,W,504
+SC459,SC4592,Beş sınıf + 30 dk,N1,194
+SC459,SC4592,Beş sınıf + 30 dk,N2,277
+SC459,SC4592,Beş sınıf + 30 dk,REM,155
+SC459,SC4592,Beş sınıf + 30 dk,N3,101
+SC459,SC4592,Etiket geçerliliği,Evre atanmış,2040
+SC460,SC4601,Orijinal,Sleep stage W,1982
+SC460,SC4601,Orijinal,Sleep stage 1,38
+SC460,SC4601,Orijinal,Sleep stage 2,252
+SC460,SC4601,Orijinal,Sleep stage 3,248
+SC460,SC4601,Orijinal,Sleep stage 4,40
+SC460,SC4601,Orijinal,Sleep stage R,170
+SC460,SC4601,Beş sınıf,W,1982
+SC460,SC4601,Beş sınıf,N1,38
+SC460,SC4601,Beş sınıf,N2,252
+SC460,SC4601,Beş sınıf,N3,288
+SC460,SC4601,Beş sınıf,REM,170
+SC460,SC4601,Beş sınıf + 30 dk,W,601
+SC460,SC4601,Beş sınıf + 30 dk,N1,38
+SC460,SC4601,Beş sınıf + 30 dk,N2,252
+SC460,SC4601,Beş sınıf + 30 dk,N3,288
+SC460,SC4601,Beş sınıf + 30 dk,REM,170
+SC460,SC4601,Etiket geçerliliği,Evre atanmış,2730
+SC460,SC4602,Orijinal,Sleep stage W,1868
+SC460,SC4602,Orijinal,Sleep stage 1,223
+SC460,SC4602,Orijinal,Sleep stage 2,264
+SC460,SC4602,Orijinal,Sleep stage 3,165
+SC460,SC4602,Orijinal,Sleep stage 4,31
+SC460,SC4602,Orijinal,Sleep stage R,249
+SC460,SC4602,Beş sınıf,W,1868
+SC460,SC4602,Beş sınıf,N1,223
+SC460,SC4602,Beş sınıf,N2,264
+SC460,SC4602,Beş sınıf,N3,196
+SC460,SC4602,Beş sınıf,REM,249
+SC460,SC4602,Beş sınıf + 30 dk,W,1111
+SC460,SC4602,Beş sınıf + 30 dk,N1,223
+SC460,SC4602,Beş sınıf + 30 dk,N2,264
+SC460,SC4602,Beş sınıf + 30 dk,N3,196
+SC460,SC4602,Beş sınıf + 30 dk,REM,249
+SC460,SC4602,Etiket geçerliliği,Evre atanmış,2800
+SC461,SC4611,Orijinal,Sleep stage W,1707
+SC461,SC4611,Orijinal,Sleep stage 1,123
+SC461,SC4611,Orijinal,Sleep stage 2,276
+SC461,SC4611,Orijinal,Sleep stage 3,113
+SC461,SC4611,Orijinal,Sleep stage R,399
+SC461,SC4611,Orijinal,Sleep stage 4,26
+SC461,SC4611,Orijinal,Sleep stage ?,6
+SC461,SC4611,Beş sınıf,W,1707
+SC461,SC4611,Beş sınıf,N1,123
+SC461,SC4611,Beş sınıf,N2,276
+SC461,SC4611,Beş sınıf,N3,139
+SC461,SC4611,Beş sınıf,REM,399
+SC461,SC4611,Beş sınıf + 30 dk,W,715
+SC461,SC4611,Beş sınıf + 30 dk,N1,123
+SC461,SC4611,Beş sınıf + 30 dk,N2,276
+SC461,SC4611,Beş sınıf + 30 dk,N3,139
+SC461,SC4611,Beş sınıf + 30 dk,REM,399
+SC461,SC4611,Etiket geçerliliği,Evre atanmış,2644
+SC461,SC4611,Etiket geçerliliği,Sleep stage ?,6
+SC461,SC4612,Orijinal,Sleep stage W,1876
+SC461,SC4612,Orijinal,Sleep stage 1,96
+SC461,SC4612,Orijinal,Sleep stage 2,479
+SC461,SC4612,Orijinal,Sleep stage 3,64
+SC461,SC4612,Orijinal,Sleep stage 4,1
+SC461,SC4612,Orijinal,Sleep stage R,214
+SC461,SC4612,Beş sınıf,W,1876
+SC461,SC4612,Beş sınıf,N1,96
+SC461,SC4612,Beş sınıf,N2,479
+SC461,SC4612,Beş sınıf,N3,65
+SC461,SC4612,Beş sınıf,REM,214
+SC461,SC4612,Beş sınıf + 30 dk,W,208
+SC461,SC4612,Beş sınıf + 30 dk,N1,96
+SC461,SC4612,Beş sınıf + 30 dk,N2,479
+SC461,SC4612,Beş sınıf + 30 dk,N3,65
+SC461,SC4612,Beş sınıf + 30 dk,REM,214
+SC461,SC4612,Etiket geçerliliği,Evre atanmış,2730
+SC462,SC4621,Orijinal,Sleep stage W,1499
+SC462,SC4621,Orijinal,Sleep stage 1,276
+SC462,SC4621,Orijinal,Sleep stage 2,745
+SC462,SC4621,Orijinal,Sleep stage R,78
+SC462,SC4621,Orijinal,Sleep stage 3,14
+SC462,SC4621,Beş sınıf,W,1499
+SC462,SC4621,Beş sınıf,N1,276
+SC462,SC4621,Beş sınıf,N2,745
+SC462,SC4621,Beş sınıf,REM,78
+SC462,SC4621,Beş sınıf,N3,14
+SC462,SC4621,Beş sınıf + 30 dk,W,332
+SC462,SC4621,Beş sınıf + 30 dk,N1,276
+SC462,SC4621,Beş sınıf + 30 dk,N2,745
+SC462,SC4621,Beş sınıf + 30 dk,REM,78
+SC462,SC4621,Beş sınıf + 30 dk,N3,14
+SC462,SC4621,Etiket geçerliliği,Evre atanmış,2612
+SC462,SC4622,Orijinal,Sleep stage W,1959
+SC462,SC4622,Orijinal,Sleep stage 1,347
+SC462,SC4622,Orijinal,Sleep stage 2,431
+SC462,SC4622,Orijinal,Sleep stage 3,4
+SC462,SC4622,Orijinal,Sleep stage R,115
+SC462,SC4622,Beş sınıf,W,1959
+SC462,SC4622,Beş sınıf,N1,347
+SC462,SC4622,Beş sınıf,N2,431
+SC462,SC4622,Beş sınıf,N3,4
+SC462,SC4622,Beş sınıf,REM,115
+SC462,SC4622,Beş sınıf + 30 dk,W,926
+SC462,SC4622,Beş sınıf + 30 dk,N1,347
+SC462,SC4622,Beş sınıf + 30 dk,N2,431
+SC462,SC4622,Beş sınıf + 30 dk,N3,4
+SC462,SC4622,Beş sınıf + 30 dk,REM,115
+SC462,SC4622,Etiket geçerliliği,Evre atanmış,2856
+SC463,SC4631,Orijinal,Sleep stage W,1987
+SC463,SC4631,Orijinal,Sleep stage 1,131
+SC463,SC4631,Orijinal,Sleep stage 2,481
+SC463,SC4631,Orijinal,Sleep stage 3,39
+SC463,SC4631,Orijinal,Sleep stage R,120
+SC463,SC4631,Beş sınıf,W,1987
+SC463,SC4631,Beş sınıf,N1,131
+SC463,SC4631,Beş sınıf,N2,481
+SC463,SC4631,Beş sınıf,N3,39
+SC463,SC4631,Beş sınıf,REM,120
+SC463,SC4631,Beş sınıf + 30 dk,W,292
+SC463,SC4631,Beş sınıf + 30 dk,N1,131
+SC463,SC4631,Beş sınıf + 30 dk,N2,481
+SC463,SC4631,Beş sınıf + 30 dk,N3,39
+SC463,SC4631,Beş sınıf + 30 dk,REM,120
+SC463,SC4631,Etiket geçerliliği,Evre atanmış,2758
+SC463,SC4632,Orijinal,Sleep stage W,1965
+SC463,SC4632,Orijinal,Sleep stage 1,157
+SC463,SC4632,Orijinal,Sleep stage 2,558
+SC463,SC4632,Orijinal,Sleep stage 3,28
+SC463,SC4632,Orijinal,Sleep stage R,140
+SC463,SC4632,Beş sınıf,W,1965
+SC463,SC4632,Beş sınıf,N1,157
+SC463,SC4632,Beş sınıf,N2,558
+SC463,SC4632,Beş sınıf,N3,28
+SC463,SC4632,Beş sınıf,REM,140
+SC463,SC4632,Beş sınıf + 30 dk,W,224
+SC463,SC4632,Beş sınıf + 30 dk,N1,157
+SC463,SC4632,Beş sınıf + 30 dk,N2,558
+SC463,SC4632,Beş sınıf + 30 dk,N3,28
+SC463,SC4632,Beş sınıf + 30 dk,REM,140
+SC463,SC4632,Etiket geçerliliği,Evre atanmış,2848
+SC464,SC4641,Orijinal,Sleep stage W,2041
+SC464,SC4641,Orijinal,Sleep stage 1,179
+SC464,SC4641,Orijinal,Sleep stage 2,382
+SC464,SC4641,Orijinal,Sleep stage R,78
+SC464,SC4641,Beş sınıf,W,2041
+SC464,SC4641,Beş sınıf,N1,179
+SC464,SC4641,Beş sınıf,N2,382
+SC464,SC4641,Beş sınıf,REM,78
+SC464,SC4641,Beş sınıf + 30 dk,W,632
+SC464,SC4641,Beş sınıf + 30 dk,N1,179
+SC464,SC4641,Beş sınıf + 30 dk,N2,382
+SC464,SC4641,Beş sınıf + 30 dk,REM,78
+SC464,SC4641,Etiket geçerliliği,Evre atanmış,2680
+SC464,SC4642,Orijinal,Sleep stage W,1902
+SC464,SC4642,Orijinal,Sleep stage 1,243
+SC464,SC4642,Orijinal,Sleep stage 2,518
+SC464,SC4642,Orijinal,Sleep stage R,127
+SC464,SC4642,Beş sınıf,W,1902
+SC464,SC4642,Beş sınıf,N1,243
+SC464,SC4642,Beş sınıf,N2,518
+SC464,SC4642,Beş sınıf,REM,127
+SC464,SC4642,Beş sınıf + 30 dk,W,1161
+SC464,SC4642,Beş sınıf + 30 dk,N1,243
+SC464,SC4642,Beş sınıf + 30 dk,N2,518
+SC464,SC4642,Beş sınıf + 30 dk,REM,127
+SC464,SC4642,Etiket geçerliliği,Evre atanmış,2790
+SC465,SC4651,Orijinal,Sleep stage W,1640
+SC465,SC4651,Orijinal,Sleep stage 2,821
+SC465,SC4651,Orijinal,Sleep stage 1,100
+SC465,SC4651,Orijinal,Sleep stage 3,124
+SC465,SC4651,Orijinal,Sleep stage 4,16
+SC465,SC4651,Orijinal,Sleep stage R,159
+SC465,SC4651,Beş sınıf,W,1640
+SC465,SC4651,Beş sınıf,N2,821
+SC465,SC4651,Beş sınıf,N1,100
+SC465,SC4651,Beş sınıf,N3,140
+SC465,SC4651,Beş sınıf,REM,159
+SC465,SC4651,Beş sınıf + 30 dk,W,1424
+SC465,SC4651,Beş sınıf + 30 dk,N2,821
+SC465,SC4651,Beş sınıf + 30 dk,N1,100
+SC465,SC4651,Beş sınıf + 30 dk,N3,140
+SC465,SC4651,Beş sınıf + 30 dk,REM,159
+SC465,SC4651,Etiket geçerliliği,Evre atanmış,2860
+SC465,SC4652,Orijinal,Sleep stage W,1774
+SC465,SC4652,Orijinal,Sleep stage 1,204
+SC465,SC4652,Orijinal,Sleep stage 2,463
+SC465,SC4652,Orijinal,Sleep stage 3,128
+SC465,SC4652,Orijinal,Sleep stage 4,58
+SC465,SC4652,Orijinal,Sleep stage R,211
+SC465,SC4652,Orijinal,Movement time,1
+SC465,SC4652,Orijinal,Sleep stage ?,1
+SC465,SC4652,Beş sınıf,W,1774
+SC465,SC4652,Beş sınıf,N1,204
+SC465,SC4652,Beş sınıf,N2,463
+SC465,SC4652,Beş sınıf,N3,186
+SC465,SC4652,Beş sınıf,REM,211
+SC465,SC4652,Beş sınıf + 30 dk,W,865
+SC465,SC4652,Beş sınıf + 30 dk,N1,204
+SC465,SC4652,Beş sınıf + 30 dk,N2,463
+SC465,SC4652,Beş sınıf + 30 dk,N3,186
+SC465,SC4652,Beş sınıf + 30 dk,REM,211
+SC465,SC4652,Etiket geçerliliği,Evre atanmış,2838
+SC465,SC4652,Etiket geçerliliği,Movement time,1
+SC465,SC4652,Etiket geçerliliği,Sleep stage ?,1
+SC466,SC4661,Orijinal,Sleep stage W,1717
+SC466,SC4661,Orijinal,Sleep stage 1,375
+SC466,SC4661,Orijinal,Sleep stage 2,422
+SC466,SC4661,Orijinal,Sleep stage 3,40
+SC466,SC4661,Orijinal,Sleep stage R,110
+SC466,SC4661,Orijinal,Sleep stage ?,76
+SC466,SC4661,Beş sınıf,W,1717
+SC466,SC4661,Beş sınıf,N1,375
+SC466,SC4661,Beş sınıf,N2,422
+SC466,SC4661,Beş sınıf,N3,40
+SC466,SC4661,Beş sınıf,REM,110
+SC466,SC4661,Beş sınıf + 30 dk,W,1079
+SC466,SC4661,Beş sınıf + 30 dk,N1,375
+SC466,SC4661,Beş sınıf + 30 dk,N2,422
+SC466,SC4661,Beş sınıf + 30 dk,N3,40
+SC466,SC4661,Beş sınıf + 30 dk,REM,110
+SC466,SC4661,Etiket geçerliliği,Evre atanmış,2664
+SC466,SC4661,Etiket geçerliliği,Sleep stage ?,76
+SC466,SC4662,Orijinal,Sleep stage W,1843
+SC466,SC4662,Orijinal,Sleep stage 1,235
+SC466,SC4662,Orijinal,Sleep stage 2,414
+SC466,SC4662,Orijinal,Sleep stage 3,74
+SC466,SC4662,Orijinal,Sleep stage 4,4
+SC466,SC4662,Orijinal,Sleep stage R,250
+SC466,SC4662,Beş sınıf,W,1843
+SC466,SC4662,Beş sınıf,N1,235
+SC466,SC4662,Beş sınıf,N2,414
+SC466,SC4662,Beş sınıf,N3,78
+SC466,SC4662,Beş sınıf,REM,250
+SC466,SC4662,Beş sınıf + 30 dk,W,1017
+SC466,SC4662,Beş sınıf + 30 dk,N1,235
+SC466,SC4662,Beş sınıf + 30 dk,N2,414
+SC466,SC4662,Beş sınıf + 30 dk,N3,78
+SC466,SC4662,Beş sınıf + 30 dk,REM,250
+SC466,SC4662,Etiket geçerliliği,Evre atanmış,2820
+SC467,SC4671,Orijinal,Sleep stage W,1751
+SC467,SC4671,Orijinal,Sleep stage 1,356
+SC467,SC4671,Orijinal,Sleep stage 2,507
+SC467,SC4671,Orijinal,Sleep stage R,149
+SC467,SC4671,Orijinal,Sleep stage 3,17
+SC467,SC4671,Beş sınıf,W,1751
+SC467,SC4671,Beş sınıf,N1,356
+SC467,SC4671,Beş sınıf,N2,507
+SC467,SC4671,Beş sınıf,REM,149
+SC467,SC4671,Beş sınıf,N3,17
+SC467,SC4671,Beş sınıf + 30 dk,W,939
+SC467,SC4671,Beş sınıf + 30 dk,N1,356
+SC467,SC4671,Beş sınıf + 30 dk,N2,507
+SC467,SC4671,Beş sınıf + 30 dk,REM,149
+SC467,SC4671,Beş sınıf + 30 dk,N3,17
+SC467,SC4671,Etiket geçerliliği,Evre atanmış,2780
+SC467,SC4672,Orijinal,Sleep stage W,1904
+SC467,SC4672,Orijinal,Sleep stage 1,213
+SC467,SC4672,Orijinal,Sleep stage 2,339
+SC467,SC4672,Orijinal,Sleep stage R,95
+SC467,SC4672,Orijinal,Sleep stage 3,28
+SC467,SC4672,Orijinal,Sleep stage 4,1
+SC467,SC4672,Beş sınıf,W,1904
+SC467,SC4672,Beş sınıf,N1,213
+SC467,SC4672,Beş sınıf,N2,339
+SC467,SC4672,Beş sınıf,REM,95
+SC467,SC4672,Beş sınıf,N3,29
+SC467,SC4672,Beş sınıf + 30 dk,W,345
+SC467,SC4672,Beş sınıf + 30 dk,N1,213
+SC467,SC4672,Beş sınıf + 30 dk,N2,339
+SC467,SC4672,Beş sınıf + 30 dk,REM,95
+SC467,SC4672,Beş sınıf + 30 dk,N3,29
+SC467,SC4672,Etiket geçerliliği,Evre atanmış,2580
+SC470,SC4701,Orijinal,Sleep stage W,1698
+SC470,SC4701,Orijinal,Sleep stage 1,143
+SC470,SC4701,Orijinal,Sleep stage 2,698
+SC470,SC4701,Orijinal,Sleep stage 3,35
+SC470,SC4701,Orijinal,Sleep stage R,105
+SC470,SC4701,Orijinal,Movement time,1
+SC470,SC4701,Beş sınıf,W,1698
+SC470,SC4701,Beş sınıf,N1,143
+SC470,SC4701,Beş sınıf,N2,698
+SC470,SC4701,Beş sınıf,N3,35
+SC470,SC4701,Beş sınıf,REM,105
+SC470,SC4701,Beş sınıf + 30 dk,W,736
+SC470,SC4701,Beş sınıf + 30 dk,N1,143
+SC470,SC4701,Beş sınıf + 30 dk,N2,698
+SC470,SC4701,Beş sınıf + 30 dk,N3,35
+SC470,SC4701,Beş sınıf + 30 dk,REM,105
+SC470,SC4701,Etiket geçerliliği,Evre atanmış,2679
+SC470,SC4701,Etiket geçerliliği,Movement time,1
+SC470,SC4702,Orijinal,Sleep stage W,1816
+SC470,SC4702,Orijinal,Sleep stage 1,233
+SC470,SC4702,Orijinal,Sleep stage 2,444
+SC470,SC4702,Orijinal,Sleep stage 3,33
+SC470,SC4702,Orijinal,Sleep stage R,98
+SC470,SC4702,Beş sınıf,W,1816
+SC470,SC4702,Beş sınıf,N1,233
+SC470,SC4702,Beş sınıf,N2,444
+SC470,SC4702,Beş sınıf,N3,33
+SC470,SC4702,Beş sınıf,REM,98
+SC470,SC4702,Beş sınıf + 30 dk,W,707
+SC470,SC4702,Beş sınıf + 30 dk,N1,233
+SC470,SC4702,Beş sınıf + 30 dk,N2,444
+SC470,SC4702,Beş sınıf + 30 dk,N3,33
+SC470,SC4702,Beş sınıf + 30 dk,REM,98
+SC470,SC4702,Etiket geçerliliği,Evre atanmış,2624
+SC471,SC4711,Orijinal,Sleep stage W,1769
+SC471,SC4711,Orijinal,Sleep stage 1,234
+SC471,SC4711,Orijinal,Sleep stage 2,605
+SC471,SC4711,Orijinal,Sleep stage 3,4
+SC471,SC4711,Orijinal,Sleep stage R,118
+SC471,SC4711,Beş sınıf,W,1769
+SC471,SC4711,Beş sınıf,N1,234
+SC471,SC4711,Beş sınıf,N2,605
+SC471,SC4711,Beş sınıf,N3,4
+SC471,SC4711,Beş sınıf,REM,118
+SC471,SC4711,Beş sınıf + 30 dk,W,452
+SC471,SC4711,Beş sınıf + 30 dk,N1,234
+SC471,SC4711,Beş sınıf + 30 dk,N2,605
+SC471,SC4711,Beş sınıf + 30 dk,N3,4
+SC471,SC4711,Beş sınıf + 30 dk,REM,118
+SC471,SC4711,Etiket geçerliliği,Evre atanmış,2730
+SC471,SC4712,Orijinal,Sleep stage W,2009
+SC471,SC4712,Orijinal,Sleep stage 1,230
+SC471,SC4712,Orijinal,Sleep stage 2,446
+SC471,SC4712,Orijinal,Sleep stage R,135
+SC471,SC4712,Beş sınıf,W,2009
+SC471,SC4712,Beş sınıf,N1,230
+SC471,SC4712,Beş sınıf,N2,446
+SC471,SC4712,Beş sınıf,REM,135
+SC471,SC4712,Beş sınıf + 30 dk,W,430
+SC471,SC4712,Beş sınıf + 30 dk,N1,230
+SC471,SC4712,Beş sınıf + 30 dk,N2,446
+SC471,SC4712,Beş sınıf + 30 dk,REM,135
+SC471,SC4712,Etiket geçerliliği,Evre atanmış,2820
+SC472,SC4721,Orijinal,Sleep stage W,1568
+SC472,SC4721,Orijinal,Sleep stage 1,259
+SC472,SC4721,Orijinal,Sleep stage 2,341
+SC472,SC4721,Orijinal,Sleep stage R,174
+SC472,SC4721,Beş sınıf,W,1568
+SC472,SC4721,Beş sınıf,N1,259
+SC472,SC4721,Beş sınıf,N2,341
+SC472,SC4721,Beş sınıf,REM,174
+SC472,SC4721,Beş sınıf + 30 dk,W,257
+SC472,SC4721,Beş sınıf + 30 dk,N1,259
+SC472,SC4721,Beş sınıf + 30 dk,N2,341
+SC472,SC4721,Beş sınıf + 30 dk,REM,174
+SC472,SC4721,Etiket geçerliliği,Evre atanmış,2342
+SC472,SC4722,Orijinal,Sleep stage W,1926
+SC472,SC4722,Orijinal,Sleep stage 1,240
+SC472,SC4722,Orijinal,Sleep stage 2,444
+SC472,SC4722,Orijinal,Sleep stage R,136
+SC472,SC4722,Beş sınıf,W,1926
+SC472,SC4722,Beş sınıf,N1,240
+SC472,SC4722,Beş sınıf,N2,444
+SC472,SC4722,Beş sınıf,REM,136
+SC472,SC4722,Beş sınıf + 30 dk,W,310
+SC472,SC4722,Beş sınıf + 30 dk,N1,240
+SC472,SC4722,Beş sınıf + 30 dk,N2,444
+SC472,SC4722,Beş sınıf + 30 dk,REM,136
+SC472,SC4722,Etiket geçerliliği,Evre atanmış,2746
+SC473,SC4731,Orijinal,Sleep stage W,1953
+SC473,SC4731,Orijinal,Sleep stage 1,222
+SC473,SC4731,Orijinal,Sleep stage 2,470
+SC473,SC4731,Orijinal,Sleep stage R,135
+SC473,SC4731,Beş sınıf,W,1953
+SC473,SC4731,Beş sınıf,N1,222
+SC473,SC4731,Beş sınıf,N2,470
+SC473,SC4731,Beş sınıf,REM,135
+SC473,SC4731,Beş sınıf + 30 dk,W,1840
+SC473,SC4731,Beş sınıf + 30 dk,N1,222
+SC473,SC4731,Beş sınıf + 30 dk,N2,470
+SC473,SC4731,Beş sınıf + 30 dk,REM,135
+SC473,SC4731,Etiket geçerliliği,Evre atanmış,2780
+SC473,SC4732,Orijinal,Sleep stage W,1550
+SC473,SC4732,Orijinal,Sleep stage 1,470
+SC473,SC4732,Orijinal,Sleep stage 2,363
+SC473,SC4732,Orijinal,Sleep stage R,136
+SC473,SC4732,Orijinal,Movement time,1
+SC473,SC4732,Beş sınıf,W,1550
+SC473,SC4732,Beş sınıf,N1,470
+SC473,SC4732,Beş sınıf,N2,363
+SC473,SC4732,Beş sınıf,REM,136
+SC473,SC4732,Beş sınıf + 30 dk,W,1349
+SC473,SC4732,Beş sınıf + 30 dk,N1,470
+SC473,SC4732,Beş sınıf + 30 dk,N2,363
+SC473,SC4732,Beş sınıf + 30 dk,REM,136
+SC473,SC4732,Etiket geçerliliği,Evre atanmış,2519
+SC473,SC4732,Etiket geçerliliği,Movement time,1
+SC474,SC4741,Orijinal,Sleep stage W,1708
+SC474,SC4741,Orijinal,Sleep stage 1,158
+SC474,SC4741,Orijinal,Sleep stage 2,610
+SC474,SC4741,Orijinal,Sleep stage R,213
+SC474,SC4741,Orijinal,Movement time,1
+SC474,SC4741,Beş sınıf,W,1708
+SC474,SC4741,Beş sınıf,N1,158
+SC474,SC4741,Beş sınıf,N2,610
+SC474,SC4741,Beş sınıf,REM,213
+SC474,SC4741,Beş sınıf + 30 dk,W,1229
+SC474,SC4741,Beş sınıf + 30 dk,N1,158
+SC474,SC4741,Beş sınıf + 30 dk,N2,610
+SC474,SC4741,Beş sınıf + 30 dk,REM,213
+SC474,SC4741,Etiket geçerliliği,Evre atanmış,2689
+SC474,SC4741,Etiket geçerliliği,Movement time,1
+SC474,SC4742,Orijinal,Sleep stage W,1895
+SC474,SC4742,Orijinal,Sleep stage 1,207
+SC474,SC4742,Orijinal,Sleep stage 2,340
+SC474,SC4742,Orijinal,Sleep stage R,208
+SC474,SC4742,Beş sınıf,W,1895
+SC474,SC4742,Beş sınıf,N1,207
+SC474,SC4742,Beş sınıf,N2,340
+SC474,SC4742,Beş sınıf,REM,208
+SC474,SC4742,Beş sınıf + 30 dk,W,308
+SC474,SC4742,Beş sınıf + 30 dk,N1,207
+SC474,SC4742,Beş sınıf + 30 dk,N2,340
+SC474,SC4742,Beş sınıf + 30 dk,REM,208
+SC474,SC4742,Etiket geçerliliği,Evre atanmış,2650
+SC475,SC4751,Orijinal,Sleep stage W,2064
+SC475,SC4751,Orijinal,Sleep stage 1,102
+SC475,SC4751,Orijinal,Sleep stage 2,467
+SC475,SC4751,Orijinal,Sleep stage R,47
+SC475,SC4751,Beş sınıf,W,2064
+SC475,SC4751,Beş sınıf,N1,102
+SC475,SC4751,Beş sınıf,N2,467
+SC475,SC4751,Beş sınıf,REM,47
+SC475,SC4751,Beş sınıf + 30 dk,W,1428
+SC475,SC4751,Beş sınıf + 30 dk,N1,102
+SC475,SC4751,Beş sınıf + 30 dk,N2,467
+SC475,SC4751,Beş sınıf + 30 dk,REM,47
+SC475,SC4751,Etiket geçerliliği,Evre atanmış,2680
+SC475,SC4752,Orijinal,Sleep stage W,1799
+SC475,SC4752,Orijinal,Sleep stage 1,143
+SC475,SC4752,Orijinal,Sleep stage 2,436
+SC475,SC4752,Orijinal,Sleep stage 3,20
+SC475,SC4752,Orijinal,Sleep stage R,72
+SC475,SC4752,Beş sınıf,W,1799
+SC475,SC4752,Beş sınıf,N1,143
+SC475,SC4752,Beş sınıf,N2,436
+SC475,SC4752,Beş sınıf,N3,20
+SC475,SC4752,Beş sınıf,REM,72
+SC475,SC4752,Beş sınıf + 30 dk,W,378
+SC475,SC4752,Beş sınıf + 30 dk,N1,143
+SC475,SC4752,Beş sınıf + 30 dk,N2,436
+SC475,SC4752,Beş sınıf + 30 dk,N3,20
+SC475,SC4752,Beş sınıf + 30 dk,REM,72
+SC475,SC4752,Etiket geçerliliği,Evre atanmış,2470
+SC476,SC4761,Orijinal,Sleep stage W,1996
+SC476,SC4761,Orijinal,Sleep stage 1,127
+SC476,SC4761,Orijinal,Sleep stage 2,425
+SC476,SC4761,Orijinal,Sleep stage ?,20
+SC476,SC4761,Orijinal,Sleep stage 3,27
+SC476,SC4761,Orijinal,Sleep stage R,35
+SC476,SC4761,Beş sınıf,W,1996
+SC476,SC4761,Beş sınıf,N1,127
+SC476,SC4761,Beş sınıf,N2,425
+SC476,SC4761,Beş sınıf,N3,27
+SC476,SC4761,Beş sınıf,REM,35
+SC476,SC4761,Beş sınıf + 30 dk,W,1069
+SC476,SC4761,Beş sınıf + 30 dk,N1,127
+SC476,SC4761,Beş sınıf + 30 dk,N2,425
+SC476,SC4761,Beş sınıf + 30 dk,N3,27
+SC476,SC4761,Beş sınıf + 30 dk,REM,35
+SC476,SC4761,Etiket geçerliliği,Evre atanmış,2610
+SC476,SC4761,Etiket geçerliliği,Sleep stage ?,20
+SC476,SC4762,Orijinal,Sleep stage W,1839
+SC476,SC4762,Orijinal,Sleep stage 1,161
+SC476,SC4762,Orijinal,Sleep stage 2,268
+SC476,SC4762,Orijinal,Sleep stage ?,133
+SC476,SC4762,Orijinal,Movement time,15
+SC476,SC4762,Orijinal,Sleep stage R,394
+SC476,SC4762,Beş sınıf,W,1839
+SC476,SC4762,Beş sınıf,N1,161
+SC476,SC4762,Beş sınıf,N2,268
+SC476,SC4762,Beş sınıf,REM,394
+SC476,SC4762,Beş sınıf + 30 dk,W,1839
+SC476,SC4762,Beş sınıf + 30 dk,N1,161
+SC476,SC4762,Beş sınıf + 30 dk,N2,268
+SC476,SC4762,Beş sınıf + 30 dk,REM,394
+SC476,SC4762,Etiket geçerliliği,Evre atanmış,2662
+SC476,SC4762,Etiket geçerliliği,Sleep stage ?,133
+SC476,SC4762,Etiket geçerliliği,Movement time,15
+SC477,SC4771,Orijinal,Sleep stage W,1833
+SC477,SC4771,Orijinal,Sleep stage 1,348
+SC477,SC4771,Orijinal,Sleep stage 2,461
+SC477,SC4771,Orijinal,Sleep stage 3,5
+SC477,SC4771,Orijinal,Sleep stage R,109
+SC477,SC4771,Beş sınıf,W,1833
+SC477,SC4771,Beş sınıf,N1,348
+SC477,SC4771,Beş sınıf,N2,461
+SC477,SC4771,Beş sınıf,N3,5
+SC477,SC4771,Beş sınıf,REM,109
+SC477,SC4771,Beş sınıf + 30 dk,W,402
+SC477,SC4771,Beş sınıf + 30 dk,N1,348
+SC477,SC4771,Beş sınıf + 30 dk,N2,461
+SC477,SC4771,Beş sınıf + 30 dk,N3,5
+SC477,SC4771,Beş sınıf + 30 dk,REM,109
+SC477,SC4771,Etiket geçerliliği,Evre atanmış,2756
+SC477,SC4772,Orijinal,Sleep stage W,1671
+SC477,SC4772,Orijinal,Sleep stage 1,111
+SC477,SC4772,Orijinal,Sleep stage 2,240
+SC477,SC4772,Orijinal,Sleep stage R,133
+SC477,SC4772,Orijinal,Sleep stage 3,78
+SC477,SC4772,Orijinal,Sleep stage 4,9
+SC477,SC4772,Beş sınıf,W,1671
+SC477,SC4772,Beş sınıf,N1,111
+SC477,SC4772,Beş sınıf,N2,240
+SC477,SC4772,Beş sınıf,REM,133
+SC477,SC4772,Beş sınıf,N3,87
+SC477,SC4772,Beş sınıf + 30 dk,W,753
+SC477,SC4772,Beş sınıf + 30 dk,N1,111
+SC477,SC4772,Beş sınıf + 30 dk,N2,240
+SC477,SC4772,Beş sınıf + 30 dk,REM,133
+SC477,SC4772,Beş sınıf + 30 dk,N3,87
+SC477,SC4772,Etiket geçerliliği,Evre atanmış,2242
+SC480,SC4801,Orijinal,Sleep stage W,1821
+SC480,SC4801,Orijinal,Sleep stage 1,203
+SC480,SC4801,Orijinal,Sleep stage 2,595
+SC480,SC4801,Orijinal,Sleep stage 3,13
+SC480,SC4801,Orijinal,Sleep stage R,142
+SC480,SC4801,Beş sınıf,W,1821
+SC480,SC4801,Beş sınıf,N1,203
+SC480,SC4801,Beş sınıf,N2,595
+SC480,SC4801,Beş sınıf,N3,13
+SC480,SC4801,Beş sınıf,REM,142
+SC480,SC4801,Beş sınıf + 30 dk,W,288
+SC480,SC4801,Beş sınıf + 30 dk,N1,203
+SC480,SC4801,Beş sınıf + 30 dk,N2,595
+SC480,SC4801,Beş sınıf + 30 dk,N3,13
+SC480,SC4801,Beş sınıf + 30 dk,REM,142
+SC480,SC4801,Etiket geçerliliği,Evre atanmış,2774
+SC480,SC4802,Orijinal,Sleep stage W,1923
+SC480,SC4802,Orijinal,Sleep stage 1,204
+SC480,SC4802,Orijinal,Sleep stage 2,541
+SC480,SC4802,Orijinal,Sleep stage R,136
+SC480,SC4802,Orijinal,Sleep stage 3,6
+SC480,SC4802,Beş sınıf,W,1923
+SC480,SC4802,Beş sınıf,N1,204
+SC480,SC4802,Beş sınıf,N2,541
+SC480,SC4802,Beş sınıf,REM,136
+SC480,SC4802,Beş sınıf,N3,6
+SC480,SC4802,Beş sınıf + 30 dk,W,342
+SC480,SC4802,Beş sınıf + 30 dk,N1,204
+SC480,SC4802,Beş sınıf + 30 dk,N2,541
+SC480,SC4802,Beş sınıf + 30 dk,REM,136
+SC480,SC4802,Beş sınıf + 30 dk,N3,6
+SC480,SC4802,Etiket geçerliliği,Evre atanmış,2810
+SC481,SC4811,Orijinal,Sleep stage W,1469
+SC481,SC4811,Orijinal,Sleep stage 2,528
+SC481,SC4811,Orijinal,Sleep stage 1,88
+SC481,SC4811,Orijinal,Sleep stage 3,89
+SC481,SC4811,Orijinal,Sleep stage 4,32
+SC481,SC4811,Orijinal,Sleep stage R,196
+SC481,SC4811,Beş sınıf,W,1469
+SC481,SC4811,Beş sınıf,N2,528
+SC481,SC4811,Beş sınıf,N1,88
+SC481,SC4811,Beş sınıf,N3,121
+SC481,SC4811,Beş sınıf,REM,196
+SC481,SC4811,Beş sınıf + 30 dk,W,360
+SC481,SC4811,Beş sınıf + 30 dk,N2,528
+SC481,SC4811,Beş sınıf + 30 dk,N1,88
+SC481,SC4811,Beş sınıf + 30 dk,N3,121
+SC481,SC4811,Beş sınıf + 30 dk,REM,196
+SC481,SC4811,Etiket geçerliliği,Evre atanmış,2402
+SC481,SC4812,Orijinal,Sleep stage W,1689
+SC481,SC4812,Orijinal,Sleep stage 1,138
+SC481,SC4812,Orijinal,Sleep stage 2,347
+SC481,SC4812,Orijinal,Sleep stage 3,79
+SC481,SC4812,Orijinal,Sleep stage R,138
+SC481,SC4812,Orijinal,Sleep stage 4,23
+SC481,SC4812,Orijinal,Movement time,2
+SC481,SC4812,Beş sınıf,W,1689
+SC481,SC4812,Beş sınıf,N1,138
+SC481,SC4812,Beş sınıf,N2,347
+SC481,SC4812,Beş sınıf,N3,102
+SC481,SC4812,Beş sınıf,REM,138
+SC481,SC4812,Beş sınıf + 30 dk,W,458
+SC481,SC4812,Beş sınıf + 30 dk,N1,138
+SC481,SC4812,Beş sınıf + 30 dk,N2,347
+SC481,SC4812,Beş sınıf + 30 dk,N3,102
+SC481,SC4812,Beş sınıf + 30 dk,REM,138
+SC481,SC4812,Etiket geçerliliği,Evre atanmış,2414
+SC481,SC4812,Etiket geçerliliği,Movement time,2
+SC482,SC4821,Orijinal,Sleep stage W,1858
+SC482,SC4821,Orijinal,Sleep stage 1,66
+SC482,SC4821,Orijinal,Sleep stage 2,407
+SC482,SC4821,Orijinal,Sleep stage 3,83
+SC482,SC4821,Orijinal,Sleep stage 4,79
+SC482,SC4821,Orijinal,Sleep stage R,228
+SC482,SC4821,Orijinal,Movement time,1
+SC482,SC4821,Beş sınıf,W,1858
+SC482,SC4821,Beş sınıf,N1,66
+SC482,SC4821,Beş sınıf,N2,407
+SC482,SC4821,Beş sınıf,N3,162
+SC482,SC4821,Beş sınıf,REM,228
+SC482,SC4821,Beş sınıf + 30 dk,W,841
+SC482,SC4821,Beş sınıf + 30 dk,N1,66
+SC482,SC4821,Beş sınıf + 30 dk,N2,407
+SC482,SC4821,Beş sınıf + 30 dk,N3,162
+SC482,SC4821,Beş sınıf + 30 dk,REM,228
+SC482,SC4821,Etiket geçerliliği,Evre atanmış,2721
+SC482,SC4821,Etiket geçerliliği,Movement time,1
+SC482,SC4822,Orijinal,Sleep stage W,1954
+SC482,SC4822,Orijinal,Sleep stage 1,121
+SC482,SC4822,Orijinal,Sleep stage 2,400
+SC482,SC4822,Orijinal,Sleep stage 3,107
+SC482,SC4822,Orijinal,Sleep stage 4,49
+SC482,SC4822,Orijinal,Sleep stage R,179
+SC482,SC4822,Beş sınıf,W,1954
+SC482,SC4822,Beş sınıf,N1,121
+SC482,SC4822,Beş sınıf,N2,400
+SC482,SC4822,Beş sınıf,N3,156
+SC482,SC4822,Beş sınıf,REM,179
+SC482,SC4822,Beş sınıf + 30 dk,W,510
+SC482,SC4822,Beş sınıf + 30 dk,N1,121
+SC482,SC4822,Beş sınıf + 30 dk,N2,400
+SC482,SC4822,Beş sınıf + 30 dk,N3,156
+SC482,SC4822,Beş sınıf + 30 dk,REM,179
+SC482,SC4822,Etiket geçerliliği,Evre atanmış,2810

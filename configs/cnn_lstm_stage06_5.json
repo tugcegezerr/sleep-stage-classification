@@ -1,0 +1,21 @@
+{
+  "selection": "experiments/cnn_lstm_stage06_4/selection.json",
+  "selection_sha256": "49c35c2cee31cc5167d048336e0033a022103b583e21644d1b62910edbc3a6f4",
+  "split_sha256": "b074bdc25c7a33d9f24d76df0f1dd3f78ba4fa8decb922f9cb47ceb9ebb56ac0",
+  "seeds": [20261210, 20261211, 20261212],
+  "arms": {"single": ["EEG Fpz-Cz"], "dual": ["EEG Fpz-Cz", "EEG Pz-Oz"]},
+  "scenario": "wake30",
+  "sequence_length": 5,
+  "hidden_size": 32,
+  "dropout": 0.15,
+  "cpu_threads": 4,
+  "batch_size": 32,
+  "validation_batch": 48,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "extra_epochs": 5,
+  "patience": 3,
+  "save_interval": 250,
+  "smoke": {"atol": 0.00001, "rtol": 0.00001, "timed_batches": 32, "validation_examples": 1200}
+}

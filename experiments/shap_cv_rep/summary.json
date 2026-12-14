@@ -1,0 +1,45 @@
+{
+  "method": "exact Shapley values over 6 frequency bands (64 coalitions), removal = zeroing FFT bins in all 5 context epochs; output = softmax probability",
+  "bands_hz": {
+    "delta": [
+      0.5,
+      4
+    ],
+    "theta": [
+      4,
+      8
+    ],
+    "alpha": [
+      8,
+      12
+    ],
+    "sigma": [
+      12,
+      15
+    ],
+    "beta": [
+      15,
+      30
+    ],
+    "gamma": [
+      30,
+      50.1
+    ]
+  },
+  "folds_explained": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "epochs_explained": 800,
+  "per_class_per_fold": 40,
+  "accuracy_on_explained": 0.75625,
+  "top_band_by_class": {
+    "W": "delta",
+    "N1": "beta",
+    "N2": "delta",
+    "N3": "delta",
+    "REM": "theta"
+  }
+}

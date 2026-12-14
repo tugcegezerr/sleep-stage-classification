@@ -1,0 +1,341 @@
+{
+  "protocol": {
+    "candidate": "experiments/cnn_lstm_stage06_5/candidate.json",
+    "candidate_sha256": "c156b26914348bce9d6e095da79f33b866071a75f09173fd850cd34318c43542",
+    "parent": "configs/cnn_lstm_stage06_5.json",
+    "parent_sha256": "6688f60e5aef069bd47dabfe369971da07fdd5315144929fecaeb889efbd76b6",
+    "contexts": [
+      5,
+      10
+    ],
+    "channel": "EEG Fpz-Cz",
+    "seeds": [
+      20261210,
+      20261211,
+      20261212
+    ],
+    "scenario": "wake30",
+    "hidden_size": 32,
+    "dropout": 0.15,
+    "cpu_threads": 4,
+    "batch_size": 32,
+    "validation_batch": 48,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "extra_epochs": 5,
+    "patience": 3,
+    "save_interval": 250,
+    "timed_batches": 32,
+    "validation_examples": 1200,
+    "stage06_7b": {
+      "parent_sha256": "e12e72e970c89ce9967e631b00be5a9701ccb51473c501c71b7f019c32255967",
+      "candidate": "experiments/cnn_lstm_stage06_7a/candidate.json",
+      "candidate_sha256": "502d778bc8b1f1c9b62606343030fa3f6436ef079574ff86c2664e1af015ee44",
+      "arms": [
+        "ce",
+        "focal"
+      ],
+      "gamma": 2,
+      "alpha": 1,
+      "formula": "mean(-alpha * (1-p_t)^gamma * log(p_t))",
+      "class_weight": false,
+      "weighted_sampling": false,
+      "scheduler": false,
+      "validation_loss": "ce",
+      "extra_epochs": 5,
+      "patience": 3
+    }
+  },
+  "data": {
+    "train": {
+      "count": 133309,
+      "ids": "d4123a1678b6da7536b6d8454089cb73f78d4e49c4613e87d99025d52f2080ec",
+      "labels": "8e2c9ec0cf17812a6587def55e5ad2dae7f4f1d674cf0b6f90d53d503d16ee94",
+      "nights": 105,
+      "subjects": 54,
+      "subject_changes": 53,
+      "night_changes": 104,
+      "first_in_recording": 2,
+      "one_valid": 230,
+      "contexts": {
+        "5": {
+          "short": 911,
+          "valid_positions": 664260,
+          "mask_sha256": "f01e033a2fd111bbd6bbe7b81166743cd3a3b2101cdaa0cd290786bc9ef65e75"
+        },
+        "10": {
+          "short": 2018,
+          "valid_positions": 1322906,
+          "mask_sha256": "a1dc85940e665f329e3c7f5c7c750b0d5984c0edf592e81495a5b91ae1d16917"
+        }
+      }
+    },
+    "validation": {
+      "count": 65082,
+      "ids": "1a3c36e8805c447040e59a38ed8e42173263319b36a5cb594f9938cea676d7bf",
+      "labels": "8238396076d8cff774b083a02fe65ce3c417655616a64fb80eed8095c73ad8f8",
+      "nights": 24,
+      "subjects": 12,
+      "subject_changes": 11,
+      "night_changes": 23,
+      "first_in_recording": 24,
+      "one_valid": 24,
+      "contexts": {
+        "5": {
+          "short": 96,
+          "valid_positions": 325170,
+          "mask_sha256": "17064960844179632a1539f4487fbadabd122c702cae5f5d263c53362ec41912"
+        },
+        "10": {
+          "short": 216,
+          "valid_positions": 649740,
+          "mask_sha256": "5faec0d96a102e3e8b814e5aceb2b72f4b4ddf04b3bc7056aea19ff5bee4ad1b"
+        }
+      }
+    },
+    "labels": [
+      "W",
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ],
+    "counts": [
+      44887,
+      14390,
+      47212,
+      9132,
+      17688
+    ]
+  },
+  "results": [
+    {
+      "seed": 20261210,
+      "source": {
+        "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261210/best.pt",
+        "sha256": "418ca942a51dcf48064e6b2bf07ff67e3c6140df54689c031f062319fcff82cb",
+        "source_epoch": 5,
+        "extra_epoch": 0,
+        "epoch": 5,
+        "macro_f1": 0.7708590388093157
+      },
+      "state": "490994b36ab6772c8f93b388f5df3905e37a52497e0eb7e9bdde3470f3343ca2",
+      "rng": "ed69f88b5357969faed1720de7c7f4bef73a009a66d8176cff20f5b84201f608",
+      "orders": [
+        "bca91851b7b2c31835ba31ca93a467da89c40f8ccc52ba660295f911953fde47",
+        "4781a9f0e011c2049267f479f726e95202dfbcc05df03bd4812b3258c335f282",
+        "76455fbbf7fb84626668339964183a03376431e74e8874eb2ff41f82a3046f1d",
+        "0d4c63614fda732e777c3399bb0acd3bc2133395610ee60fdc461a2bf7c4ca2a",
+        "d02e9f498f148c37f54e510fa63c5a3780a54765c8735486a6607873450b13d9"
+      ],
+      "validation": "cc04b70cda81a56f8cf4dd6863c9ce9817408524c803cc575f04b7e8e741431b",
+      "initial_f1": 0.7708590388093157,
+      "seconds": 8.267827099999977,
+      "probe": {
+        "gamma0_loss_error": 0.0,
+        "gamma0_grad_error": 0.0,
+        "manual": 0.15492718915684772,
+        "focal": 0.15492717921733856,
+        "ce": 0.30126073956489563,
+        "loss": 0.15492717921733856,
+        "tolerance": {
+          "atol": 1e-06,
+          "rtol": 1e-06
+        },
+        "logits": "aac84593c168f4683239612076e217d582507e4882a9640967f220fb1d2709d7",
+        "predictions": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          1,
+          4,
+          0,
+          2,
+          3,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          2,
+          3,
+          4,
+          0,
+          0,
+          0,
+          2,
+          4,
+          0,
+          0,
+          4,
+          4
+        ],
+        "grad_norm": 2.0347113609313965,
+        "max_update": 0.0010001659393310547
+      },
+      "step": 0.05696516874999702,
+      "short_loss": 0.05316380280070007,
+      "short_seconds": 0.19042250000006788
+    },
+    {
+      "seed": 20261211,
+      "source": {
+        "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261211/best.pt",
+        "sha256": "84e3d13a453bf690b07ad920badde267eec0070d6b525016c26ea607dcb42842",
+        "source_epoch": 8,
+        "extra_epoch": 0,
+        "epoch": 8,
+        "macro_f1": 0.7701807587426548
+      },
+      "state": "49fd614c8afc67a74a5eb7dd7ad2b656cf90a51f973c9db9db359c8bafbadcd6",
+      "rng": "7acdddf400ac91395ac6526efb273521dd8bb35a9072b28447170c49c181fc7d",
+      "orders": [
+        "6f6fad1d799e5bcf5b780f0bda2ea9108275e13c885c64dc9f9d24d3c729f133",
+        "439767b963deb0f99c98057349f5c620ce748cd7034f5711c15089e9d9f19b44",
+        "36c5ec0d92ae2fed2b6b9680d1e4453d6b74806da18158f60d16ac56473c50a0",
+        "07a8e4bb2be7cc7d8a80999a7dd9d9a61c61b95b1f6b50fa5fb24e88ddd4b347",
+        "c5b08a6299c03609c272589f109367cca133d9efa2cbca372c416c5c57212b72"
+      ],
+      "validation": "80ef636993ed686b99257772a588b77377784b256fbac153cfce2edc38ee252b",
+      "initial_f1": 0.7701807587426548,
+      "seconds": 8.585761699999921,
+      "probe": {
+        "gamma0_loss_error": 0.0,
+        "gamma0_grad_error": 0.0,
+        "manual": 0.15308580610902314,
+        "focal": 0.15308579802513123,
+        "ce": 0.2733314335346222,
+        "loss": 0.15308579802513123,
+        "tolerance": {
+          "atol": 1e-06,
+          "rtol": 1e-06
+        },
+        "logits": "61f54fb685045098f1702d702cf53322acb15ce5d7eeb17b853bf23100e57de6",
+        "predictions": [
+          2,
+          4,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          2,
+          3,
+          2,
+          4,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          4
+        ],
+        "grad_norm": 0.7446768879890442,
+        "max_update": 0.0010001659393310547
+      },
+      "step": 0.04862983124999687,
+      "short_loss": 0.049971836923311155,
+      "short_seconds": 0.15285949999997683
+    },
+    {
+      "seed": 20261212,
+      "source": {
+        "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261212/best.pt",
+        "sha256": "858ec738f879da77a0d5caf7a1cf895e60a8e3ee5b163bd642eb9dbbf5c59be4",
+        "source_epoch": 5,
+        "extra_epoch": 1,
+        "epoch": 6,
+        "macro_f1": 0.7768451165461037
+      },
+      "state": "15986d5c9bf083bc24d8945408b3faf768702b452e458355a0331370a6c96404",
+      "rng": "3f527680da4863d72b645919f80c38a88a56fe3d04f42ed6fb678fef0ee9f1ff",
+      "orders": [
+        "52b735784e27516c010e84780f8b84ba975cae600921b575741fcfcc7da348cd",
+        "bf497659b7ffa5b762d0a4ef17ff022dd298fce411e343f7598c217b2a11535d",
+        "47ef886eecff9f09a2d4afaad6b1c5aac1f912e0015ebfd4c63364beb5f34997",
+        "2b0d299dfcdaecff2e7f5ffb2a346bf6b527e98f0db0e25268d3d3e178238a6d",
+        "a0d31ec3fd4d384b4427250230bc25c3b1a01dad506c79f6f315fe97977c906d"
+      ],
+      "validation": "a08405c87d63cd5a0d135570627c1a729fecf96ec2440265285c923a13c19302",
+      "initial_f1": 0.7768451165461037,
+      "seconds": 8.24452139999994,
+      "probe": {
+        "gamma0_loss_error": 5.960464477539063e-08,
+        "gamma0_grad_error": 0.0,
+        "manual": 0.3131033633191779,
+        "focal": 0.3131033480167389,
+        "ce": 0.4553724229335785,
+        "loss": 0.3131033480167389,
+        "tolerance": {
+          "atol": 1e-06,
+          "rtol": 1e-06
+        },
+        "logits": "142bf670b4c51f34a0f4415d5def15f393f3ff6ba9ce240e218d81bec7624734",
+        "predictions": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          0,
+          0,
+          3,
+          2,
+          2,
+          0,
+          4,
+          0,
+          0,
+          0,
+          1,
+          1,
+          4,
+          2,
+          3,
+          0,
+          0,
+          4,
+          4,
+          2,
+          2,
+          0,
+          1,
+          1,
+          2,
+          0,
+          4
+        ],
+        "grad_norm": 1.325317621231079,
+        "max_update": 0.0010001659393310547
+      },
+      "step": 0.06133777500000548,
+      "short_loss": 0.059140459715078274,
+      "short_seconds": 0.12052029999995284
+    }
+  ],
+  "seconds": 34.07959580000011,
+  "peak": 1766543360
+}

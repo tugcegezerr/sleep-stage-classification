@@ -1,0 +1,25 @@
+{
+  "participants": {
+    "pilot": {
+      "train": 16,
+      "validation": 4
+    },
+    "final": {
+      "train": 54,
+      "validation": 12,
+      "test": 12
+    }
+  },
+  "participant_overlaps": 0,
+  "pilot_in_final_test": 0,
+  "trained_statistics_audited": 4,
+  "raw_sha256_after": 306,
+  "test_model_evaluated": false,
+  "signal_bytes": 9994176128,
+  "metadata_bytes": 62316934,
+  "free_disk_after_bytes": 185047142400,
+  "audit_rss_sample_bytes": 7273979904,
+  "batch32_sequential_seconds": 0.0007776890633977018,
+  "epoch_per_second": 41147.55048784265,
+  "batch_benchmark_windows": 64
+}

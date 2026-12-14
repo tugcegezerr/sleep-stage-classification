@@ -1,0 +1,14 @@
+{
+  "description": "Subject-level 4-fold cross-validation of the E06 c5 recipe over all 78 Sleep Cassette subjects (replication branch).",
+  "base_config": "configs/cnn_lstm_stage06.json",
+  "output": "experiments/cnn_lstm_cv_rep",
+  "folds": 4,
+  "split_seed": 20261213,
+  "inner_validation_subjects": 10,
+  "seed": 20261212,
+  "max_epochs": 5,
+  "patience": 2,
+  "cpu_threads": 2,
+  "evaluation_batch_size": 48,
+  "budget_note": "Reduced from the final model's budget (5 + extra epochs, patience 3) so four folds finish in one afternoon on a laptop CPU."
+}

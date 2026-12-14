@@ -1,0 +1,9 @@
+{
+  "prior_mixed_seconds": 13013.1831265997,
+  "stage06_6_process": 7402.4230132,
+  "cumulative_mixed_seconds": 20415.6061397997,
+  "stage06_6_train_seconds": 7027.482677200871,
+  "extra_epochs": 23,
+  "audit_only_seconds": 91.4478616000124,
+  "steps": 95818
+}

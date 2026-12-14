@@ -1,0 +1,85 @@
+{
+  "majority_class": "W",
+  "validation_row_sha256": "1a3c36e8805c447040e59a38ed8e42173263319b36a5cb594f9938cea676d7bf",
+  "metrics": {
+    "accuracy": 0.6875787468117145,
+    "macro_f1": 0.16297402372736294,
+    "weighted_f1": 0.5602873749866141,
+    "balanced_accuracy": 0.2,
+    "kappa": 0.0,
+    "classes": [
+      {
+        "label": "W",
+        "support": 44749,
+        "precision": 0.6875787468117145,
+        "recall": 1.0,
+        "f1": 0.8148701186368147
+      },
+      {
+        "label": "N1",
+        "support": 3600,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "label": "N2",
+        "support": 11054,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "label": "N3",
+        "support": 1927,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "label": "REM",
+        "support": 3752,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ],
+    "confusion": [
+      [
+        44749,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3600,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        11054,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1927,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3752,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "base_url": "https://physionet.org/files/sleep-edfx/1.0.0/",
+  "raw_dir": "data/raw/sleep_edf",
+  "subjects": 20,
+  "epoch_seconds": 30,
+  "wake_margin_minutes": 30,
+  "parallel_downloads": 5
+}

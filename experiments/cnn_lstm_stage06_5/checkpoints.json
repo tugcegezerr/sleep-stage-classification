@@ -1,0 +1,110 @@
+[
+  {
+    "seed": 20261210,
+    "arm": "single",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261210/best.pt",
+      "epoch": 5,
+      "sha256": "4ae2c7fb9491bd0bd5bdc37ef0d4562a1ddb6da8461e9c3dec0c49ecd56dbb2a"
+    },
+    "selected_extra_epoch": 0,
+    "selected_origin": "source",
+    "directory": "experiments/cnn_lstm_stage06_5/E06_single_s20261210",
+    "selected_path": "experiments/cnn_lstm_stage06_5/E06_single_s20261210/best.pt",
+    "hashes": {
+      "best.pt": "35739ee2c4149e0702dafad946abbc14c8c7696049f8097152503e56488a40c6",
+      "last.pt": "bc6c5c7d6dede05ef0318437d33193281249f3af3e06a6b95d5595afb9c4ab4c",
+      "resume.pt": "fca6193cbd66279c7fdecf0c0615c88959503a0dc6bf48d7d764fdaf399000ba"
+    }
+  },
+  {
+    "seed": 20261210,
+    "arm": "dual",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261210/best.pt",
+      "epoch": 5,
+      "sha256": "4ae2c7fb9491bd0bd5bdc37ef0d4562a1ddb6da8461e9c3dec0c49ecd56dbb2a"
+    },
+    "selected_extra_epoch": 0,
+    "selected_origin": "source",
+    "directory": "experiments/cnn_lstm_stage06_5/E06_dual_s20261210",
+    "selected_path": "experiments/cnn_lstm_stage06_5/E06_dual_s20261210/best.pt",
+    "hashes": {
+      "best.pt": "b99e432085a274714231e0010f26fb868d31a7f4f3ce908497fcb4daedc925df",
+      "last.pt": "7c8456c49686f6f0afe058244c127ecb094027c0eaa59301bc38be7227092d0b",
+      "resume.pt": "eae26d397286039257293cf43c63d6ce251572ec6f17a111250e2da8955d2a0d"
+    }
+  },
+  {
+    "seed": 20261211,
+    "arm": "single",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261211/best.pt",
+      "epoch": 8,
+      "sha256": "0315df835d4b0f3c82af94a8bd0dc74c7343009608fba7d12e9cafb8b557f392"
+    },
+    "selected_extra_epoch": 0,
+    "selected_origin": "source",
+    "directory": "experiments/cnn_lstm_stage06_5/E06_single_s20261211",
+    "selected_path": "experiments/cnn_lstm_stage06_5/E06_single_s20261211/best.pt",
+    "hashes": {
+      "best.pt": "c4fe37923f36456f6b351aa93902d6c200b7135c6ce2f1a1a086b8eff3d2a3c8",
+      "last.pt": "05799bc867893c5e5fa284a2e0abb72e1f6deeba487fda37260428e90fb260b3",
+      "resume.pt": "c2e092fbaeb7744f7733f45cccc93575376b794f04f55ba6e0124030f6e42a1f"
+    }
+  },
+  {
+    "seed": 20261211,
+    "arm": "dual",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261211/best.pt",
+      "epoch": 8,
+      "sha256": "0315df835d4b0f3c82af94a8bd0dc74c7343009608fba7d12e9cafb8b557f392"
+    },
+    "selected_extra_epoch": 0,
+    "selected_origin": "source",
+    "directory": "experiments/cnn_lstm_stage06_5/E06_dual_s20261211",
+    "selected_path": "experiments/cnn_lstm_stage06_5/E06_dual_s20261211/best.pt",
+    "hashes": {
+      "best.pt": "7a61e03a69f2e52683a9ff74c61ecb6b1cfbdb55a9f458b8f452f042144d8b6d",
+      "last.pt": "6f1bec16073f9e6a1dc299adcdff7d7f223ccf705a082c434a3d9fc3c5fb65b8",
+      "resume.pt": "c89ef4ac05f05dd9c9a89258ea571d251262c302e6f3659e536bf6e87637fda0"
+    }
+  },
+  {
+    "seed": 20261212,
+    "arm": "single",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261212/best.pt",
+      "epoch": 5,
+      "sha256": "e9d11d906443edbee37b5e903d91edbbfe9035dfccbe560555a6c1b71ad2316f"
+    },
+    "selected_extra_epoch": 0,
+    "selected_origin": "source",
+    "directory": "experiments/cnn_lstm_stage06_5/E06_single_s20261212",
+    "selected_path": "experiments/cnn_lstm_stage06_5/E06_single_s20261212/best.pt",
+    "hashes": {
+      "best.pt": "060dd86e01fed3d0ce1945c929c68164bd4452c9e1f1282145df1790552923de",
+      "last.pt": "72a5c1ad10763773a65e705fd07c080ec0ab3686313747fcf85a19e0a9e00a0d",
+      "resume.pt": "be8557f0a147387f2da8376e97452d0167d95af5487dc2929dc7d238325770f1"
+    }
+  },
+  {
+    "seed": 20261212,
+    "arm": "dual",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_4/E06_fixed_s20261212/best.pt",
+      "epoch": 5,
+      "sha256": "e9d11d906443edbee37b5e903d91edbbfe9035dfccbe560555a6c1b71ad2316f"
+    },
+    "selected_extra_epoch": 0,
+    "selected_origin": "source",
+    "directory": "experiments/cnn_lstm_stage06_5/E06_dual_s20261212",
+    "selected_path": "experiments/cnn_lstm_stage06_5/E06_dual_s20261212/best.pt",
+    "hashes": {
+      "best.pt": "fde4a684b7ef310340e6b457b730f76d11f8dae4ba55a6866fcd33b8da8b84ce",
+      "last.pt": "f108b39137458db865b996b6c9f7c0f8e35ea78431b96bc0d40d565570a61243",
+      "resume.pt": "68d6c6f17b5c81418b4e78b87b85bfd17d344b6d97e118efb2e7ed04a8641f21"
+    }
+  }
+]

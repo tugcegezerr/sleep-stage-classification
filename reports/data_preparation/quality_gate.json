@@ -1,0 +1,37 @@
+{
+  "completed_before_final_fit": true,
+  "verified_recordings": 153,
+  "duplicate_recording_epochs": 0,
+  "missing_or_range_epochs": 0,
+  "nonfinite_epochs": 0,
+  "flat_30s_epochs": 0,
+  "rejected_signal_epochs": 0,
+  "removed_valid_epochs": 0,
+  "before_valid": 414961,
+  "after_valid": 414961,
+  "before_wake30": 195469,
+  "after_wake30": 195469,
+  "seconds": 31.799638799857348,
+  "channels": [
+    {
+      "channel": "EEG Fpz-Cz",
+      "nan_samples": 0,
+      "inf_samples": 0,
+      "flat": 0,
+      "low_range": 0,
+      "large_amplitude": 45094,
+      "abrupt_step": 163065,
+      "rail_epochs": 12100
+    },
+    {
+      "channel": "EEG Pz-Oz",
+      "nan_samples": 0,
+      "inf_samples": 0,
+      "flat": 0,
+      "low_range": 0,
+      "large_amplitude": 5332,
+      "abrupt_step": 96631,
+      "rail_epochs": 1201
+    }
+  ]
+}

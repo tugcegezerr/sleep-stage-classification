@@ -1,0 +1,15 @@
+{
+  "shape": [
+    416424,
+    2,
+    3000
+  ],
+  "dtype": "float32",
+  "unit": "uV",
+  "valid_epochs": 414961,
+  "wake30_epochs": 195469,
+  "raw_sha256_verified": 306,
+  "free_before_bytes": 185358024704,
+  "record_end_rss_peak_bytes": 10263592960,
+  "preparation_seconds": 134.97149799996987
+}

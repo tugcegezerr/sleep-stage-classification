@@ -1,0 +1,254 @@
+[
+  {
+    "seed": 20261210,
+    "arm": "ce",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261210/best.pt",
+      "sha256": "418ca942a51dcf48064e6b2bf07ff67e3c6140df54689c031f062319fcff82cb",
+      "source_epoch": 5,
+      "extra_epoch": 0,
+      "epoch": 5,
+      "macro_f1": 0.7708590388093157
+    },
+    "selected_epoch": 0,
+    "selected_path": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261210/best.pt",
+    "paths": {
+      "best.pt": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261210/best.pt",
+      "last.pt": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261210/last.pt",
+      "resume.pt": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261210/resume.pt",
+      "evaluation.json": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261210/evaluation.json"
+    },
+    "hashes": {
+      "best.pt": "5575a48ba8708fb47a38cd0a4a9fbcdf3e6085b5495f2314490ab1e3322fdaa1",
+      "last.pt": "4c65bab31a064e440a2e9ee692173819d87e93fb656d145aeac8b84199ced9bd",
+      "resume.pt": "5f88d2a606dff3dfecfc24c59e882bd6bf2e112f781044aa06d39f22456f711d",
+      "evaluation.json": "bfdd50ced553b70704737c9741f34c4b770817964a803e4041511153485d224c"
+    },
+    "replay": {
+      "best": {
+        "matches": 65082,
+        "extra_epoch": 0,
+        "seconds": 6.3999988999999005,
+        "macro_f1": 0.7708590388093157,
+        "state": "490994b36ab6772c8f93b388f5df3905e37a52497e0eb7e9bdde3470f3343ca2"
+      },
+      "last": {
+        "matches": 65082,
+        "extra_epoch": 3,
+        "seconds": 6.0280744000001505,
+        "macro_f1": 0.7427740269628431,
+        "state": "84b2da5cf915882f2c21a2d2129effa75ad37594eaf251f410e21d84cdae2d4d"
+      }
+    }
+  },
+  {
+    "seed": 20261210,
+    "arm": "focal",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261210/best.pt",
+      "sha256": "418ca942a51dcf48064e6b2bf07ff67e3c6140df54689c031f062319fcff82cb",
+      "source_epoch": 5,
+      "extra_epoch": 0,
+      "epoch": 5,
+      "macro_f1": 0.7708590388093157
+    },
+    "selected_epoch": 0,
+    "selected_path": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261210/best.pt",
+    "paths": {
+      "best.pt": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261210/best.pt",
+      "last.pt": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261210/last.pt",
+      "resume.pt": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261210/resume.pt",
+      "evaluation.json": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261210/evaluation.json"
+    },
+    "hashes": {
+      "best.pt": "427d564a2828d8b349a6dca08875dd9c9bb37393841ec800535fe30485947550",
+      "last.pt": "deaaacf5ce3c38ece5dc1abef79afcd674e211e7af068791870e92b66835117e",
+      "resume.pt": "2289b91810aee3604e44b6dba52fdf96dfdeddd49e1cd1a08071f1a59be697bf",
+      "evaluation.json": "9d48530dbe9912f05e5efff063670402d8b975455bc3962ae1661fc024c4beae"
+    },
+    "replay": {
+      "best": {
+        "matches": 65082,
+        "extra_epoch": 0,
+        "seconds": 6.8286582000000635,
+        "macro_f1": 0.7708590388093157,
+        "state": "490994b36ab6772c8f93b388f5df3905e37a52497e0eb7e9bdde3470f3343ca2"
+      },
+      "last": {
+        "matches": 65082,
+        "extra_epoch": 3,
+        "seconds": 6.139294299999619,
+        "macro_f1": 0.7476247652293727,
+        "state": "0efb8a94b2b9eae52e3c09c641757ad8bbae567d88b447beb98eb3d3cde463a5"
+      }
+    }
+  },
+  {
+    "seed": 20261211,
+    "arm": "ce",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261211/best.pt",
+      "sha256": "84e3d13a453bf690b07ad920badde267eec0070d6b525016c26ea607dcb42842",
+      "source_epoch": 8,
+      "extra_epoch": 0,
+      "epoch": 8,
+      "macro_f1": 0.7701807587426548
+    },
+    "selected_epoch": 0,
+    "selected_path": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261211/best.pt",
+    "paths": {
+      "best.pt": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261211/best.pt",
+      "last.pt": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261211/last.pt",
+      "resume.pt": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261211/resume.pt",
+      "evaluation.json": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261211/evaluation.json"
+    },
+    "hashes": {
+      "best.pt": "547e25ac633ad83833eb64ad9dbad39b3f3d04e53e4fe6ffeb1aa2b45a24de19",
+      "last.pt": "249cfced9085747e793d084d84281e614283b391ccfa9faf87fbe89a4a8465f6",
+      "resume.pt": "e4f6ff5fdb7ea6f0bfc467da060331684d03ca782ebd7d5f6ae168e5c4de4380",
+      "evaluation.json": "508b2d9266547296345ed7df31ec75b24ecfa36bb8094f6b562b142561e5fb0b"
+    },
+    "replay": {
+      "best": {
+        "matches": 65082,
+        "extra_epoch": 0,
+        "seconds": 6.563367699999617,
+        "macro_f1": 0.7701807587426548,
+        "state": "49fd614c8afc67a74a5eb7dd7ad2b656cf90a51f973c9db9db359c8bafbadcd6"
+      },
+      "last": {
+        "matches": 65082,
+        "extra_epoch": 3,
+        "seconds": 6.112600800000109,
+        "macro_f1": 0.7536567495611282,
+        "state": "37118374194977f8303cc6643bbc7d9e12009b5300712607008db532fa203dd4"
+      }
+    }
+  },
+  {
+    "seed": 20261211,
+    "arm": "focal",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261211/best.pt",
+      "sha256": "84e3d13a453bf690b07ad920badde267eec0070d6b525016c26ea607dcb42842",
+      "source_epoch": 8,
+      "extra_epoch": 0,
+      "epoch": 8,
+      "macro_f1": 0.7701807587426548
+    },
+    "selected_epoch": 0,
+    "selected_path": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261211/best.pt",
+    "paths": {
+      "best.pt": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261211/best.pt",
+      "last.pt": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261211/last.pt",
+      "resume.pt": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261211/resume.pt",
+      "evaluation.json": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261211/evaluation.json"
+    },
+    "hashes": {
+      "best.pt": "123a14b8d0738246a24d435efed09aac37c181048b13b5c23d442ca159fae508",
+      "last.pt": "dcd99934a32b238217001dd5c9f57119482d8decf0bdfda4f12cbdf0f4de3ef3",
+      "resume.pt": "bb22e9415866d9c50b31a391876fe486c63cbee74c383abf5b963e47977de4fc",
+      "evaluation.json": "b6530184d168ac69fa4786175b650ed1c41083850022c61becaa72da9e33612c"
+    },
+    "replay": {
+      "best": {
+        "matches": 65082,
+        "extra_epoch": 0,
+        "seconds": 6.584207299999889,
+        "macro_f1": 0.7701807587426548,
+        "state": "49fd614c8afc67a74a5eb7dd7ad2b656cf90a51f973c9db9db359c8bafbadcd6"
+      },
+      "last": {
+        "matches": 65082,
+        "extra_epoch": 3,
+        "seconds": 6.330091000000266,
+        "macro_f1": 0.7609213501378571,
+        "state": "41b44c6ff541296ea14dee1c8c9183fa4e28fc6df3769beff7e3185e2d68baac"
+      }
+    }
+  },
+  {
+    "seed": 20261212,
+    "arm": "ce",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261212/best.pt",
+      "sha256": "858ec738f879da77a0d5caf7a1cf895e60a8e3ee5b163bd642eb9dbbf5c59be4",
+      "source_epoch": 5,
+      "extra_epoch": 1,
+      "epoch": 6,
+      "macro_f1": 0.7768451165461037
+    },
+    "selected_epoch": 0,
+    "selected_path": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261212/best.pt",
+    "paths": {
+      "best.pt": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261212/best.pt",
+      "last.pt": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261212/last.pt",
+      "resume.pt": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261212/resume.pt",
+      "evaluation.json": "experiments/cnn_lstm_stage06_7b/E06_ce_s20261212/evaluation.json"
+    },
+    "hashes": {
+      "best.pt": "520f9c1c8a6538575d6d3bd362ac11631a1c0123028e6007b85f1fb8e3b5946a",
+      "last.pt": "7cb56444a73ca8ffa5e753a49d07e69ae6cb5875bc2b2cc45195b4a11adaa543",
+      "resume.pt": "45312d3d7b8aaabb0abcb55bea303c47ef5ff2a685a0c56be73a278ca13ba043",
+      "evaluation.json": "64cc7c601ebd220c057784237aabfb188fb1aec6ace3f8dec3cd7e6c3cc6f096"
+    },
+    "replay": {
+      "best": {
+        "matches": 65082,
+        "extra_epoch": 0,
+        "seconds": 6.5058233999998265,
+        "macro_f1": 0.7768451165461037,
+        "state": "15986d5c9bf083bc24d8945408b3faf768702b452e458355a0331370a6c96404"
+      },
+      "last": {
+        "matches": 65082,
+        "extra_epoch": 3,
+        "seconds": 6.191450899999836,
+        "macro_f1": 0.7570960370545111,
+        "state": "e517a4fbd07137426d2f106ca200882e5bc981f02e9d2c1aaa377ffbe20f7568"
+      }
+    }
+  },
+  {
+    "seed": 20261212,
+    "arm": "focal",
+    "source": {
+      "path": "experiments/cnn_lstm_stage06_6/E06_c5_s20261212/best.pt",
+      "sha256": "858ec738f879da77a0d5caf7a1cf895e60a8e3ee5b163bd642eb9dbbf5c59be4",
+      "source_epoch": 5,
+      "extra_epoch": 1,
+      "epoch": 6,
+      "macro_f1": 0.7768451165461037
+    },
+    "selected_epoch": 0,
+    "selected_path": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261212/best.pt",
+    "paths": {
+      "best.pt": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261212/best.pt",
+      "last.pt": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261212/last.pt",
+      "resume.pt": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261212/resume.pt",
+      "evaluation.json": "experiments/cnn_lstm_stage06_7b/E06_focal_s20261212/evaluation.json"
+    },
+    "hashes": {
+      "best.pt": "60d6e6a014493ea2c906a4e9bc287ab8c0d22287049cc1a6d2de18938e49d8d6",
+      "last.pt": "fb2ee9791d3d9edadc1b52a902e4c82cd8a8bdb90243718e4ecb93ef5a0b3d44",
+      "resume.pt": "e8b2d2ce90a8279f75f2d847ba17b3e4fff94b3ed86959aad78b7540f35420ab",
+      "evaluation.json": "aaf5a6c4f7b017aadac2f6bbb450b2e86f7bcf1103d6159abc6c096833ce7986"
+    },
+    "replay": {
+      "best": {
+        "matches": 65082,
+        "extra_epoch": 0,
+        "seconds": 6.18532740000046,
+        "macro_f1": 0.7768451165461037,
+        "state": "15986d5c9bf083bc24d8945408b3faf768702b452e458355a0331370a6c96404"
+      },
+      "last": {
+        "matches": 65082,
+        "extra_epoch": 3,
+        "seconds": 5.8501714999993055,
+        "macro_f1": 0.7431879696005931,
+        "state": "d3ca3391255fa39530bc149c99f7a7abe96a0abf95b450e3d1daa9dfc14a4d56"
+      }
+    }
+  }
+]
